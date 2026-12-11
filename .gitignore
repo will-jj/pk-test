@@ -1,0 +1,12 @@
+# Dependencies / caches
+__pycache__/
+*.pyc
+
+# Local video files and scan logs (never committed)
+*.mp4
+*.mkv
+*.webm
+scan*.txt
+
+# Misc
+.DS_Store

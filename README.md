@@ -1,43 +1,84 @@
-# Website
+# PK Frontier — battle data generation
 
-This website is built using [Docusaurus](https://docusaurus.io/), a modern static website generator.
+Tooling that generates the website's battle data (`battleData.json`) from
+Battle Tower VODs. It reads the game's dialogue textbox frame-by-frame using
+glyph template matching against the HGSS bitmap font (no ML, no training),
+segments battles, and infers opponent sets from the trainer's roster narrowed
+by the moves observed on screen.
 
-## Installation
+The website itself lives on the `main` branch; this branch only produces its
+input data.
 
-```bash
-npm install
+## How it works
+
+```
+VOD (mp4) ──frame stream──▶ textbox detection ──▶ glyph OCR (font atlas)
+      ──▶ battle state machine ──▶ roster ∩ observed moves ──▶ battleData.json
 ```
 
-**Note**: feel free to use the package manager of your choice.
+- **Textbox detection** — the dialogue box is found as a large, wide, white
+  region in the game area; its position is cached and re-detected when lost,
+  so overlay/layout changes between videos are handled automatically.
+- **Glyph OCR** — every frame is hashed cheaply; full recognition only runs
+  when the text changes and is stable for 2 frames (handles very fast text
+  speed). Glyphs are matched by IoU against `data/glyph_atlas.json`, with
+  baseline-aware rules for lookalikes (`R/p`, `S/g`, `i/!`, `,/.’`).
+- **Battle parsing** — `You are challenged by <Class> <Name>!` starts a
+  battle (timestamp), `… sent out <SPECIES>!` adds team members, and
+  `The foe's <SPECIES> used <Move>!` narrows the candidate sets from the
+  trainer's roster (`data/trainers-en.json`) against `data/setData.json`.
+  When moves don't uniquely identify a set, all remaining candidates are
+  listed — same convention as manually curated data.
 
-## Local Development
+## Usage
 
-```bash
-npm run start
-```
-
-This command starts a local development server and opens up a browser window. Most changes are reflected live without having to restart the server.
-
-## Build
-
-```bash
-npm run build
-```
-
-This command generates static content into the `build` directory and can be served using any static contents hosting service.
-
-## Deployment
-
-Using SSH:
+Open the repo in the dev container (`.devcontainer/`) — it provides Python,
+OpenCV, ffmpeg, yt-dlp and Node (yt-dlp's JS runtime). Or install manually:
 
 ```bash
-USE_SSH=true npm run deploy
+pip install -r requirements.txt
 ```
-
-Not using SSH:
 
 ```bash
-GIT_USER=<Your GitHub username> npm run deploy
+# download a VOD (video stream only; audio is not needed)
+yt-dlp -f "bv*[height<=1080][ext=mp4]" -o vod.mp4 "https://youtu.be/XXXX"
+
+# preview without writing
+python generate_battle_data.py vod.mp4 --url "https://youtu.be/XXXX" --dry-run
+
+# merge into battleData.json (duplicate timestamps are skipped)
+python generate_battle_data.py vod.mp4 --url "https://youtu.be/XXXX"
 ```
 
-If you are using GitHub Pages for hosting, this command is a convenient way to build the website and push to the `gh-pages` branch.
+If you process a clipped section of a VOD, pass `--offset <seconds>` (the
+clip's start position in the published video) so timestamp links are correct.
+`--scan-log scan.txt` records every recognized text line for debugging.
+
+Scanning runs at roughly 2.5× realtime per core.
+
+## Data files
+
+| File | Role |
+|---|---|
+| `battleData.json` | Output: one entry per battle (trainer, timestamp link, `log` page reference, team with candidate sets) |
+| `logs/<video id>/t<sec>.md` | Output: per-battle text log; every line links to its moment in the VOD |
+| `data/setData.json` | All Battle Tower sets (moves, item, nature, EVs) |
+| `data/trainers-en.json` | Trainer rosters: which sets each trainer can use |
+| `data/glyph_atlas.json` | HGSS font glyph templates used by the OCR |
+| `data/hgss-font-sheet.png` | Font sheet the atlas is built from |
+
+Each `battleData.json` entry carries `"log": "logs/<video id>/t<sec>"` so the
+site's battle table can render a battle-log link column alongside the
+timestamp link.
+
+## Rebuilding the glyph atlas
+
+Only needed if the atlas format or labeling changes:
+
+```bash
+python build_atlas.py
+```
+
+The sheet is the "Game Text" rip from
+[The Spriters Resource](https://www.spriters-resource.com/ds_dsi/pokemonheartgoldsoulsilver/asset/27044/);
+`build_atlas.py` parses the white dialogue-font panel and labels the glyphs.
