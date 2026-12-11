@@ -19,12 +19,12 @@ const config: Config = {
   url: 'https://will-jj.github.io',
   // Set the /<baseUrl>/ pathname under which your site is served
   // For GitHub pages deployment, it is often '/<projectName>/'
-  baseUrl: '/pk-frontier-guide/',
+  baseUrl: '/pk-test/',
 
   // GitHub pages deployment config.
   // If you aren't using GitHub pages, you don't need these.
   organizationName: 'will-jj', // Usually your GitHub org/user name.
-  projectName: 'pk-frontier-guide', // Usually your repo name.
+  projectName: 'pk-test', // Usually your repo name.
 
   onBrokenLinks: 'throw',
 
@@ -45,7 +45,7 @@ const config: Config = {
           // Please change this to your repo.
           // Remove this to remove the "edit this page" links.
           editUrl:
-            'https://github.com/will-jj/pk-frontier-guide/tree/main/',
+            'https://github.com/will-jj/pk-test/tree/main/',
         },
 
         theme: {
@@ -72,7 +72,7 @@ const config: Config = {
           label: 'Guide',
         },
         {
-          href: 'https://github.com/will-jj/pk-frontier-guide/',
+          href: 'https://github.com/will-jj/pk-test/',
           label: 'GitHub',
           position: 'right',
         },
