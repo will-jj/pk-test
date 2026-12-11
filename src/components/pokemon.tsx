@@ -1,0 +1,181 @@
+import { useMemo } from 'react';
+import {
+    MaterialReactTable,
+    useMaterialReactTable,
+    type MRT_ColumnDef,
+} from 'material-react-table';
+
+
+
+import { sets } from './setData';
+import { data } from './battleData';
+//example data type
+
+//nested data is ok, see accessorKeys in ColumnDef below
+
+
+
+type Battle2 = {
+    trainerName: string;
+    trainerClass: string;
+    timestamp: string;
+    pokemon: Pokemon[];
+};
+
+type Pokemon = {
+    species: string;
+    sets: PokemonSet[];
+};
+
+type PokemonSet = {
+    setName: string;
+    species: string;
+    setNumber: number;
+    nature: string;
+    item: string;
+    move1: string;
+    move2: string;
+    move3: string;
+    move4: string;
+    EVs: string;
+    tier: string;
+};
+
+const pokemonSetMap2 = new Map(
+    sets.map((set) => [set.setName, set])
+);
+
+const tableData2: Battle2[] = data.map((battle) => ({
+    ...battle,
+    pokemon: battle.pokemon.map((pokemon) => ({
+        ...pokemon,
+        sets: pokemon.sets
+            .map((setName) => pokemonSetMap2.get(setName))
+            .filter((set): set is PokemonSet => set !== undefined),
+    })),
+}));
+
+
+const TowerTable = () => {
+    //should be memoized or stable
+    const columns = useMemo<MRT_ColumnDef<Battle2>[]>(
+        () => [
+            {
+                accessorKey: 'trainerClass', //access nested data with dot notation
+                header: 'Trainer Class',
+                size: 150,
+            },
+            {
+                accessorKey: 'trainerName', //access nested data with dot notation
+                header: 'Trainer Name',
+                size: 150,
+            },
+            {
+                accessorFn: (row) =>
+                    row.pokemon[0]?.sets.map((set) => set.setName).join(' '),
+                id: 'lead',
+                header: 'Lead',
+                size: 150,
+            },
+            {
+                accessorFn: (row) =>
+                    row.pokemon[0]?.sets.map((set) => set.item).join(' | '),
+                id: 'leadItems',
+                header: 'Lead Item',
+                size: 150,
+            },
+            {
+                accessorFn: (row) =>
+                    row.pokemon[0]?.sets.map((set) => ([set.move1, set.move2, set.move3, set.move4].join(', '))).join(' | '),
+                id: 'leadMoves',
+                header: 'Lead Moves',
+                size: 150,
+            },
+            {
+                accessorFn: (row) =>
+                    row.pokemon[1]?.sets.map((set) => set.setName).join(' '),
+                id: 'second',
+                header: 'Second',
+                size: 150,
+            },
+            {
+                accessorFn: (row) =>
+                    row.pokemon[1]?.sets.map((set) => set.item).join(' || '),
+                id: 'secondItems',
+                header: 'Second Item',
+                size: 150,
+            },
+            {
+                accessorFn: (row) =>
+                    row.pokemon[1]?.sets.map((set) => ([set.move1, set.move2, set.move3, set.move4].join(', '))).join(' || '),
+                id: 'secondMoves',
+                header: 'Second Moves',
+                size: 150,
+            },
+            {
+                accessorFn: (row) =>
+                    row.pokemon[2]?.sets.map((set) => set.setName).join(' '),
+                id: 'third',
+                header: 'Third',
+                size: 150,
+            },
+            {
+                accessorFn: (row) =>
+                    row.pokemon[2]?.sets.map((set) => set.item).join(' || '),
+                id: 'thirdItems',
+                header: 'Third Item',
+                size: 150,
+            },
+            {
+                accessorFn: (row) =>
+                    row.pokemon[2]?.sets.map((set) => ([set.move1, set.move2, set.move3, set.move4].join(', '))).join(' || '),
+                id: 'thirdMoves',
+                header: 'Third Moves',
+                size: 150,
+            },
+            {
+                accessorKey: 'timestamp',
+                header: 'Timestamp',
+                enableGlobalFilter: false,
+                Cell: ({ cell }) => {
+                    const url = cell.getValue<string>()
+
+                    const seconds = new URL(url).searchParams.get('t');
+
+                    return (
+                        <a
+                            href={url}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            {seconds}s
+                        </a>
+                    );
+                },
+            },
+        ],
+        [],
+    );
+
+    const table = useMaterialReactTable({
+        columns,
+        data: tableData2, //data must be memoized or stable (useState, useMemo, defined outside of this component, etc.)
+        enableRowNumbers: true,
+        rowNumberDisplayMode: 'original',
+        enableColumnFilterModes: true,
+        initialState: {
+            columnVisibility: {
+                second: false,
+                secondItems: false,
+                secondMoves: false,
+                third: false,
+                thirdItems: false,
+                thirdMoves: false,
+            },
+        },
+    });
+
+    return <MaterialReactTable table={table} />;
+};
+
+export default TowerTable;
