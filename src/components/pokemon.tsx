@@ -4,21 +4,29 @@ import {
     useMaterialReactTable,
     type MRT_ColumnDef,
 } from 'material-react-table';
+import useBaseUrl from '@docusaurus/useBaseUrl';
 
-
-
-import { sets } from './setData';
-import { data } from './battleData';
+import setsJson from '@site/src/data/setData.json';
+import battlesJson from '@site/src/data/battleData.json';
 //example data type
 
 //nested data is ok, see accessorKeys in ColumnDef below
 
 
 
+type BattleRaw = {
+    trainerName: string;
+    trainerClass: string;
+    timestamp: string;
+    log?: string;
+    pokemon: { species: string; sets: string[] }[];
+};
+
 type Battle2 = {
     trainerName: string;
     trainerClass: string;
     timestamp: string;
+    log?: string;
     pokemon: Pokemon[];
 };
 
@@ -41,6 +49,9 @@ type PokemonSet = {
     tier: string;
 };
 
+const sets: PokemonSet[] = setsJson;
+const data: BattleRaw[] = battlesJson;
+
 const pokemonSetMap2 = new Map(
     sets.map((set) => [set.setName, set])
 );
@@ -56,7 +67,14 @@ const tableData2: Battle2[] = data.map((battle) => ({
 }));
 
 
-const TowerTable = () => {
+const TowerTable = ({ video }: { video?: string }) => {
+    const logBase = useBaseUrl('/');
+    const tableData = useMemo(
+        () => (video
+            ? tableData2.filter((battle) => battle.timestamp.includes(video))
+            : tableData2),
+        [video],
+    );
     //should be memoized or stable
     const columns = useMemo<MRT_ColumnDef<Battle2>[]>(
         () => [
@@ -153,13 +171,23 @@ const TowerTable = () => {
                     );
                 },
             },
+            {
+                accessorKey: 'log',
+                header: 'Battle Log',
+                enableGlobalFilter: false,
+                Cell: ({ cell }) => {
+                    const log = cell.getValue<string | undefined>();
+                    if (!log) return null;
+                    return <a href={`${logBase}${log}`}>Log</a>;
+                },
+            },
         ],
-        [],
+        [logBase],
     );
 
     const table = useMaterialReactTable({
         columns,
-        data: tableData2, //data must be memoized or stable (useState, useMemo, defined outside of this component, etc.)
+        data: tableData, //data must be memoized or stable (useState, useMemo, defined outside of this component, etc.)
         enableRowNumbers: true,
         rowNumberDisplayMode: 'original',
         enableColumnFilterModes: true,
