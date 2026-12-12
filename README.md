@@ -50,9 +50,14 @@ python generate_battle_data.py vod.mp4 --url "https://youtu.be/XXXX" --dry-run
 python generate_battle_data.py vod.mp4 --url "https://youtu.be/XXXX"
 ```
 
-If you process a clipped section of a VOD, pass `--offset <seconds>` (the
-clip's start position in the published video) so timestamp links are correct.
+To scan only part of a full VOD (e.g. the tower section of a mixed video),
+pass `--start <seconds>`; scanning seeks there and timestamps stay absolute.
+For a file that is itself a clip cut from a VOD, pass `--offset <seconds>`
+(the clip's start position in the published video) instead.
 `--scan-log scan.txt` records every recognized text line for debugging.
+
+For the full streak: `./download_vods.sh` fetches every VOD listed in
+`vods.tsv`, then `./process_vods.sh` runs the generator over each in order.
 
 Scanning runs at roughly 2.5× realtime per core.
 

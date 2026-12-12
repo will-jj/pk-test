@@ -7,8 +7,12 @@ import numpy as np
 from .reader import find_textbox_bbox, box_is_valid, read_lines
 
 
-def scan_video(path, atlas_flat, progress=True):
+def scan_video(path, atlas_flat, progress=True, start=0.0):
     """Yield (seconds, text) for every distinct textbox text in the video.
+
+    `start` seeks before scanning (seconds). Yielded times are the decoder's
+    absolute position in the file, so for a full VOD they equal the published
+    video's time regardless of where scanning started.
 
     Every frame is examined (fast hash of the binarized textbox); full glyph
     recognition only runs when the text changes and is stable for 2 frames,
@@ -18,9 +22,11 @@ def scan_video(path, atlas_flat, progress=True):
     if not cap.isOpened():
         raise SystemExit(f'cannot open video: {path}')
     fps = cap.get(cv2.CAP_PROP_FPS) or 60.0
+    if start > 0:
+        cap.set(cv2.CAP_PROP_POS_MSEC, start * 1000.0)
     bbox = None
     last_hash, last_text = None, None
-    pending = None  # (hash, frame_idx) awaiting a second identical frame
+    pending = None  # (hash, seconds) awaiting a second identical frame
     idx = -1
     while True:
         ok, frame = cap.read()
@@ -30,7 +36,7 @@ def scan_video(path, atlas_flat, progress=True):
         # decoder's actual frame time: robust against variable-framerate
         # recordings, unlike idx / nominal_fps
         msec = cap.get(cv2.CAP_PROP_POS_MSEC)
-        sec = msec / 1000.0 if msec > 0 else idx / fps
+        sec = msec / 1000.0 if msec > 0 else start + idx / fps
         if progress and idx % 18000 == 0 and idx:
             print(f'  ... {sec / 60:.1f} min scanned', file=sys.stderr)
         crop = None

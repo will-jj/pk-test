@@ -1,0 +1,14 @@
+# Battle Tower VODs in streak order.
+# Columns: name, video id, tower section start (hh:mm:ss, "-" = scan from 0).
+# Videos are downloaded in full; the start column only tells the scanner
+# where to seek, so timestamp links stay frame-exact.
+tower-000-021   _WfDh1YOoWc   -
+tower-021-091   VhJWp_HNna4   02:35:58
+tower-091-182   pSjujcEO-AU   -
+tower-182-301   JhP89MwRhmA   -
+tower-301-406   fMnDfcWo5RI   00:48:06
+tower-406-476   5uuo59cidnc   -
+tower-476-567   Wj_vbD5jaXo   -
+tower-567-644   FPVCjtmD8gg   -
+tower-644-749   DrK-Cq76yzM   -
+tower-749-798   80_ppz4kTq8   -

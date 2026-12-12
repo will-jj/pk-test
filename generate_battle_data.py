@@ -33,8 +33,12 @@ def main():
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument('video', help='video file (download with yt-dlp)')
     ap.add_argument('--url', required=True, help='public video URL for timestamp links')
+    ap.add_argument('--start', type=float, default=0.0,
+                    help='seek to this position (seconds) in a full VOD before '
+                         'scanning; timestamps stay absolute')
     ap.add_argument('--offset', type=float, default=0.0,
-                    help='seconds to add to clip timestamps (clip start within the VOD)')
+                    help='seconds to add to timestamps when the file is a clip '
+                         'cut from the published VOD (not needed with --start)')
     ap.add_argument('--out', default=BATTLE_DATA, help='battleData.json to update')
     ap.add_argument('--logs-dir', default=LOGS_DIR, help='directory for battle log pages')
     ap.add_argument('--dry-run', action='store_true', help='print result, do not write')
@@ -44,7 +48,7 @@ def main():
     atlas = load_atlas()
     parser = BattleParser(load_sets(), load_trainers())
     log = open(args.scan_log, 'w', encoding='utf-8') if args.scan_log else None
-    for sec, text in scan_video(args.video, atlas):
+    for sec, text in scan_video(args.video, atlas, start=args.start):
         if log:
             log.write(f'{sec:9.2f}s  {text}\n')
         parser.feed(sec + args.offset, text)
