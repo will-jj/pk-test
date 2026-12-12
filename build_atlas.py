@@ -14,6 +14,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 from pkocr.atlas import norm_glyph, save_atlas, DATA_DIR  # noqa: E402
 
 SHEET = os.path.join(DATA_DIR, 'hgss-font-sheet.png')
+TEXTBOX_GLYPHS = os.path.join(DATA_DIR, 'glyphs_textbox')
 
 # (y0, y1) bands within the white panel and how to label their glyph groups
 ROW0 = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklm"
@@ -37,6 +38,31 @@ def glyph_groups(band):
     if in_g:
         out.append((x0, len(cols)))
     return [(a, b) for a, b in out if a >= 8]  # drop the panel border bar
+
+
+def add_textbox_glyphs(atlas):
+    """Add glyphs cropped from actual textbox renders (data/glyphs_textbox,
+    filenames are character codepoints). Rendering: core gray 82, shadow 163,
+    white background. Each glyph is added core-only and core+shadow, since
+    video binarization may capture either depending on encoding brightness."""
+    if not os.path.isdir(TEXTBOX_GLYPHS):
+        return 0
+    n = 0
+    for name in sorted(os.listdir(TEXTBOX_GLYPHS)):
+        stem = os.path.splitext(name)[0].split(' ')[0]
+        if not stem.isdigit():
+            continue
+        ch = chr(int(stem))
+        if ch == ' ':
+            continue
+        img = cv2.imread(os.path.join(TEXTBOX_GLYPHS, name))
+        gray = cv2.cvtColor(img, cv2.COLOR_BGR2GRAY)
+        for thresh in (150, 200):
+            mask = (gray < thresh).astype('uint8')
+            if mask.sum():
+                atlas.setdefault(ch, []).append(norm_glyph(mask))
+                n += 1
+    return n
 
 
 def main():
@@ -70,7 +96,10 @@ def main():
         add(ch, band, x0, x1)
 
     save_atlas(atlas)
-    print(f'atlas written: {len(atlas)} characters')
+    extra = add_textbox_glyphs(atlas)
+    save_atlas(atlas)
+    print(f'atlas written: {len(atlas)} characters '
+          f'({extra} textbox-render references added)')
 
 
 if __name__ == '__main__':
