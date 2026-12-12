@@ -48,6 +48,14 @@ const config: Config = {
             'https://github.com/will-jj/pk-test/tree/main/',
         },
 
+        pages: {
+          // By default Docusaurus ignores src/pages paths starting with "_"
+          // (partials). Battle log folders are named after YouTube video ids,
+          // which can start with "_" (e.g. logs/_WfDh1YOoWc), so only keep
+          // the test-file exclusions.
+          exclude: ['**/*.test.{js,jsx,ts,tsx}', '**/__tests__/**'],
+        },
+
         theme: {
           customCss: './src/css/custom.css',
         },
