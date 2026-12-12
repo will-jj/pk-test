@@ -67,12 +67,15 @@ const tableData2: Battle2[] = data.map((battle) => ({
 }));
 
 
-const TowerTable = ({ video }: { video?: string }) => {
+const TowerTable = ({ video }: { video?: string | string[] }) => {
     const logBase = useBaseUrl('/');
     const tableData = useMemo(
-        () => (video
-            ? tableData2.filter((battle) => battle.timestamp.includes(video))
-            : tableData2),
+        () => {
+            if (!video) return tableData2;
+            const ids = Array.isArray(video) ? video : [video];
+            return tableData2.filter((battle) =>
+                ids.some((id) => battle.timestamp.includes(id)));
+        },
         [video],
     );
     //should be memoized or stable

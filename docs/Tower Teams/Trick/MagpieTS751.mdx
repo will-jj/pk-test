@@ -1,18 +1,30 @@
 ---
-title: Magpie Trick Scarf [751]
+title: Magpie Trick Scarf [798]
 ---
 
 import YouTubeLogo from '/img/yt_logo_rgb_light.png';
 import TwitchLogo from '/img/twitch_wordmark_extruded_purple.png';
 import TowerTable from '@site/src/components/pokemon';
 
+export const vods = [
+  '_WfDh1YOoWc', // 0-21
+  'VhJWp_HNna4', // 21-91
+  'pSjujcEO-AU', // 91-182
+  'JhP89MwRhmA', // 182-301
+  'fMnDfcWo5RI', // 301-406
+  '5uuo59cidnc', // 406-476
+  'Wj_vbD5jaXo', // 476-567
+  'FPVCjtmD8gg', // 567-644
+  'DrK-Cq76yzM', // 644-749
+  '80_ppz4kTq8', // 749-798
+];
 
 [<img src={YouTubeLogo} width="100" />](https://www.youtube.com/@magpielabs)
 
 [<img src={TwitchLogo} width="100" />](https://www.twitch.tv/magpielabs)
 
 
-[<img src={YouTubeLogo} width="100" />](https://www.youtube.com/watch?v=80_ppz4kTq8)
+[<img src={YouTubeLogo} width="100" />](https://www.youtube.com/playlist?list=PL07Pg6iILwrJahBU5Jk7QLswROXL-8rjd)
 
 
 Pokepastes - todo
@@ -23,6 +35,7 @@ Sets - todo
 
 ## Battles
 
-Use filters to show second, and third pokemon, timestamps link to VOD, logs
-show the parsed battle text:
-<TowerTable video="80_ppz4kTq8" />
+Streak 0–798 across all VODs. Use filters to show second, and third pokemon,
+timestamps link to the VOD, logs show the parsed battle text:
+
+<TowerTable video={vods} />
