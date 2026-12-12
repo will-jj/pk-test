@@ -1,7 +1,7 @@
 {
   "name": "pk-battle-data",
   "image": "mcr.microsoft.com/devcontainers/python:2-3.13-trixie",
-  "postCreateCommand": "sudo apt-get update && sudo apt-get install -y --no-install-recommends ffmpeg nodejs && pip install --user -r requirements.txt",
+  "postCreateCommand": "sudo rm -f /etc/apt/sources.list.d/yarn*.list /etc/apt/sources.list.d/yarn*.sources && sudo apt-get update && sudo apt-get install -y --no-install-recommends ffmpeg nodejs && pip install --user -r requirements.txt",
   "customizations": {
     "vscode": {
       "extensions": [
