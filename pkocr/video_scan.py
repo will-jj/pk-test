@@ -27,6 +27,8 @@ def scan_video(path, atlas_flat, progress=True):
         if not ok:
             break
         idx += 1
+        if progress and idx % 18000 == 0 and idx:
+            print(f'  ... {idx / fps / 60:.1f} min scanned', file=sys.stderr)
         crop = None
         if bbox is not None:
             x, y, w, h = bbox
@@ -54,6 +56,4 @@ def scan_video(path, atlas_flat, progress=True):
             pending = None
         else:
             pending = (hsh, idx)
-        if progress and idx % 18000 == 0 and idx:
-            print(f'  ... {idx / fps / 60:.1f} min scanned', file=sys.stderr)
     cap.release()
