@@ -178,7 +178,15 @@ const TowerTable = ({ video }: { video?: string }) => {
                 Cell: ({ cell }) => {
                     const log = cell.getValue<string | undefined>();
                     if (!log) return null;
-                    return <a href={`${logBase}${log}`}>Log</a>;
+                    return (
+                        <a
+                            href={`${logBase}${log}`}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            Log
+                        </a>
+                    );
                 },
             },
         ],
