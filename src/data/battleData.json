@@ -514,6 +514,32 @@
     ]
   },
   {
+    "trainerName": "Palmer",
+    "trainerClass": "Tower Tycoon",
+    "timestamp": "https://www.youtube.com/watch?v=_WfDh1YOoWc&t=762",
+    "log": "logs/_WfDh1YOoWc/t762",
+    "pokemon": [
+      {
+        "species": "Dragonite",
+        "sets": [
+          "Dragonite-1"
+        ]
+      },
+      {
+        "species": "Milotic",
+        "sets": [
+          "Milotic-1"
+        ]
+      },
+      {
+        "species": "Rhyperior",
+        "sets": [
+          "Rhyperior-1"
+        ]
+      }
+    ]
+  },
+  {
     "trainerName": "Mercy",
     "trainerClass": "PKMN Ranger",
     "timestamp": "https://www.youtube.com/watch?v=VhJWp_HNna4&t=9418",
@@ -1161,6 +1187,32 @@
         "species": "Salamence",
         "sets": [
           "Salamence-3"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Quincy",
+    "trainerClass": "Policeman",
+    "timestamp": "https://www.youtube.com/watch?v=VhJWp_HNna4&t=11247",
+    "log": "logs/VhJWp_HNna4/t11247",
+    "pokemon": [
+      {
+        "species": "Blaziken",
+        "sets": [
+          "Blaziken-3"
+        ]
+      },
+      {
+        "species": "Tauros",
+        "sets": [
+          "Tauros-3"
+        ]
+      },
+      {
+        "species": "Porygon2",
+        "sets": [
+          "Porygon2-3"
         ]
       }
     ]
@@ -2173,8 +2225,8 @@
   {
     "trainerName": "Tonya",
     "trainerClass": "Picnicker",
-    "timestamp": "https://www.youtube.com/watch?v=VhJWp_HNna4&t=14455",
-    "log": "logs/VhJWp_HNna4/t14455",
+    "timestamp": "https://www.youtube.com/watch?v=VhJWp_HNna4&t=14454",
+    "log": "logs/VhJWp_HNna4/t14454",
     "pokemon": [
       {
         "species": "Lapras",
@@ -5191,6 +5243,26 @@
         "species": "Ambipom",
         "sets": [
           "Ambipom-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Karston",
+    "trainerClass": "Gentleman",
+    "timestamp": "https://www.youtube.com/watch?v=JhP89MwRhmA&t=2990",
+    "log": "logs/JhP89MwRhmA/t2990",
+    "pokemon": [
+      {
+        "species": "Drapion",
+        "sets": [
+          "Drapion-4"
+        ]
+      },
+      {
+        "species": "Houndoom",
+        "sets": [
+          "Houndoom-4"
         ]
       }
     ]
@@ -9445,7 +9517,15 @@
           "Glalie-3",
           "Glalie-4"
         ]
-      },
+      }
+    ]
+  },
+  {
+    "trainerName": "Lew",
+    "trainerClass": "Ace Trainer",
+    "timestamp": "https://www.youtube.com/watch?v=fMnDfcWo5RI&t=7523",
+    "log": "logs/fMnDfcWo5RI/t7523",
+    "pokemon": [
       {
         "species": "Walrein",
         "sets": [
@@ -14051,7 +14131,15 @@
         "sets": [
           "Cradily-1"
         ]
-      },
+      }
+    ]
+  },
+  {
+    "trainerName": "Leroy",
+    "trainerClass": "Collector",
+    "timestamp": "https://www.youtube.com/watch?v=Wj_vbD5jaXo&t=6838",
+    "log": "logs/Wj_vbD5jaXo/t6838",
+    "pokemon": [
       {
         "species": "Skuntank",
         "sets": [
@@ -14701,6 +14789,26 @@
     ]
   },
   {
+    "trainerName": "Gunther",
+    "trainerClass": "PKMN Ranger",
+    "timestamp": "https://www.youtube.com/watch?v=Wj_vbD5jaXo&t=9256",
+    "log": "logs/Wj_vbD5jaXo/t9256",
+    "pokemon": [
+      {
+        "species": "Hippowdon",
+        "sets": [
+          "Hippowdon-4"
+        ]
+      },
+      {
+        "species": "Snorlax",
+        "sets": [
+          "Snorlax-4"
+        ]
+      }
+    ]
+  },
+  {
     "trainerName": "Rioha",
     "trainerClass": "Socialite",
     "timestamp": "https://www.youtube.com/watch?v=Wj_vbD5jaXo&t=9339",
@@ -14948,6 +15056,26 @@
         "species": "Shuckle",
         "sets": [
           "Shuckle-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Boris",
+    "trainerClass": "Rancher",
+    "timestamp": "https://www.youtube.com/watch?v=Wj_vbD5jaXo&t=9951",
+    "log": "logs/Wj_vbD5jaXo/t9951",
+    "pokemon": [
+      {
+        "species": "Forretress",
+        "sets": [
+          "Forretress-4"
+        ]
+      },
+      {
+        "species": "Kangaskhan",
+        "sets": [
+          "Kangaskhan-4"
         ]
       }
     ]
