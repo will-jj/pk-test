@@ -15,6 +15,7 @@ src/data/battleData.json (existing timestamps are kept, duplicates skipped).
 import argparse
 import json
 import os
+import re
 import sys
 
 sys.path.insert(0, os.path.dirname(__file__))
@@ -31,8 +32,11 @@ LOGS_DIR = os.path.join(os.path.dirname(__file__), 'logs')
 def main():
     ap = argparse.ArgumentParser(description=__doc__,
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument('video', help='video file (download with yt-dlp)')
+    ap.add_argument('video', nargs='?', help='video file (download with yt-dlp)')
     ap.add_argument('--url', required=True, help='public video URL for timestamp links')
+    ap.add_argument('--from-scan', metavar='FILE',
+                    help='re-parse a previously written --scan-log file instead '
+                         'of scanning a video (fast; no OCR)')
     ap.add_argument('--start', type=float, default=0.0,
                     help='seek to this position (seconds) in a full VOD before '
                          'scanning; timestamps stay absolute')
@@ -45,19 +49,31 @@ def main():
     ap.add_argument('--scan-log', help='also write every recognized text line to this file')
     args = ap.parse_args()
 
-    atlas = load_atlas()
     parser = BattleParser(load_sets(), load_trainers())
-    log = open(args.scan_log, 'w', encoding='utf-8') if args.scan_log else None
-    for sec, text in scan_video(args.video, atlas, start=args.start):
+    if args.from_scan:
+        with open(args.from_scan, encoding='utf-8') as f:
+            for line in f:
+                m = re.match(r'\s*([\d.]+)s\s\s(.*)', line.rstrip('\n'))
+                if m:
+                    parser.feed(float(m.group(1)) + args.offset, m.group(2))
+    else:
+        if not args.video:
+            ap.error('a video file is required unless --from-scan is used')
+        atlas = load_atlas()
+        log = open(args.scan_log, 'w', encoding='utf-8') if args.scan_log else None
+        for sec, text in scan_video(args.video, atlas, start=args.start):
+            if log:
+                log.write(f'{sec:9.2f}s  {text}\n')
+            parser.feed(sec + args.offset, text)
         if log:
-            log.write(f'{sec:9.2f}s  {text}\n')
-        parser.feed(sec + args.offset, text)
-    if log:
-        log.close()
+            log.close()
 
     raw_battles = parser.finish()
     battles = to_battle_data(raw_battles, parser, args.url)
     print(f'{len(battles)} battles parsed', file=sys.stderr)
+    for sec, msg in parser.warnings:
+        m, s = int(sec) // 60, int(sec) % 60
+        print(f'WARNING @ {m}:{s:02d} ({int(sec)}s): {msg}', file=sys.stderr)
 
     if args.dry_run:
         json.dump(battles, sys.stdout, indent=2, ensure_ascii=False)

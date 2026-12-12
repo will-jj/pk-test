@@ -19,9 +19,16 @@ def load_trainers(path=TRAINERS_PATH):
         data = json.load(f)
     out = {}
     for t in data['trainers']:
-        key = f"{t['class']} {t['name']}".lower()
+        # variant teams are suffixed like "Palmer (21)": same trainer, so
+        # normalize the name and merge rosters under one key
+        name = re.sub(r'\s*\(\d+\)$', '', t['name']).strip()
+        key = f"{t['class']} {name}".lower()
         roster = [r.strip() for r in t['roster'].split(',') if r.strip()]
-        out[key] = {'class': t['class'], 'name': t['name'], 'roster': roster}
+        if key in out:
+            seen = set(out[key]['roster'])
+            out[key]['roster'].extend(r for r in roster if r not in seen)
+        else:
+            out[key] = {'class': t['class'], 'name': name, 'roster': roster}
     return out
 
 
@@ -32,9 +39,10 @@ def norm_text(s):
     return s.strip()
 
 
-RE_CHALLENGE = re.compile(r'^You are challenged by (?P<trainer>.+?)!')
+RE_CHALLENGE = re.compile(r'^You are challenged by (?P<trainer>.+)!')
 RE_SENT_OUT = re.compile(r"^(?P<trainer>.+?) sent out (?P<species>[A-Z0-9É'.♀♂: -]+?)!")
 RE_FOE_USED = re.compile(r"^The foe's (?P<species>[A-Z0-9É'.♀♂: -]+?) used (?P<move>.+?)!")
+RE_PLAYER_WON = re.compile(r'^Player defeated ')
 RE_BOUNDARY = re.compile(r'restored to full health|You will be facing|was defeated|beat the challenge')
 
 
@@ -90,6 +98,7 @@ class BattleParser:
         self.trainers = trainers
         self.battles = []
         self.cur = None
+        self.warnings = []
         self.move_vocab = sorted({s[k] for s in sets.values()
                                   for k in ('move1', 'move2', 'move3', 'move4')})
         self.species_vocab = sorted({s['species'].upper() for s in sets.values()})
@@ -110,37 +119,44 @@ class BattleParser:
         return close[0] if close else raw
 
     def _close(self):
-        if self.cur and self.cur['pokemon']:
-            log = clean_log(self.cur['log'])
-            # repair OCR-corrupted move and species names
-            fixed = []
-            for sec, text in log:
-                m = re.match(r'^(.+ used )(.+?)!$', text)
-                if m:
-                    text = f"{m.group(1)}{self._fix_move(m.group(2))}!"
-                # species repair only on foe/send-out lines, so all-caps
-                # player nicknames are never rewritten
-                if "foe's" in text or ' sent out ' in text:
-                    text = re.sub(
-                        r"[A-ZÉ'’.♀♂-]{4,}",
-                        lambda m2: self._fix_species_token(m2.group(0)) or m2.group(0),
-                        text)
-                fixed.append((sec, text))
-            self.cur['log'] = fixed
-            self.battles.append(self.cur)
+        if self.cur:
+            if not self.cur['pokemon']:
+                t = self.cur['trainer']
+                self.warnings.append(
+                    (self.cur['sec'],
+                     f"dropped battle vs {t['class']} {t['name']}: no pokemon recognized"))
+            else:
+                log = clean_log(self.cur['log'])
+                # repair OCR-corrupted move and species names
+                fixed = []
+                for sec, text in log:
+                    m = re.match(r'^(.+ used )(.+?)!$', text)
+                    if m:
+                        text = f"{m.group(1)}{self._fix_move(m.group(2))}!"
+                    # species repair only on foe/send-out lines, so all-caps
+                    # player nicknames are never rewritten
+                    if "foe's" in text or ' sent out ' in text:
+                        text = re.sub(
+                            r"[A-ZÉ'’.♀♂-]{4,}",
+                            lambda m2: self._fix_species_token(m2.group(0)) or m2.group(0),
+                            text)
+                    fixed.append((sec, text))
+                self.cur['log'] = fixed
+                self.battles.append(self.cur)
         self.cur = None
 
     def _match_trainer(self, raw):
         key = raw.lower().strip()
+        # drop leading overlay debris before the class name
+        key = re.sub(r"^[^a-z]+", '', key)
         if key in self.trainers:
             return self.trainers[key]
-        # tolerate small OCR noise: best trainer by positional char overlap
+        # tolerate OCR noise (misread or dropped characters)
         best, bs = None, 0.0
         for k, t in self.trainers.items():
-            if abs(len(k) - len(key)) > 3:
+            if abs(len(k) - len(key)) > 4:
                 continue
-            same = sum(1 for a, b in zip(k, key) if a == b)
-            score = same / max(len(k), len(key))
+            score = difflib.SequenceMatcher(None, k, key).ratio()
             if score > bs:
                 bs, best = score, t
         return best if bs >= 0.8 else None
@@ -168,7 +184,13 @@ class BattleParser:
         m = RE_CHALLENGE.match(text)
         if m:
             trainer = self._match_trainer(m.group('trainer'))
-            if trainer and not (self.cur and self.cur['trainer'] is trainer):
+            if trainer is None:
+                self.warnings.append(
+                    (sec, f"unmatched trainer in challenge line: {text!r}"))
+            elif not (self.cur and self.cur['trainer'] is trainer
+                      and not self.cur.get('ended')):
+                # same trainer with the current battle ended = a genuine
+                # back-to-back rematch, not a re-read of the same intro
                 self._close()
                 intro = f"You are challenged by {trainer['class']} {trainer['name']}!"
                 self.cur = {'trainer': trainer, 'sec': sec, 'pokemon': [],
@@ -179,15 +201,32 @@ class BattleParser:
             self._close()
             return
 
+        m = RE_SENT_OUT.match(text)
+        if m:
+            # a send-out names the trainer: recover battles whose challenge
+            # intro was missed, or correct the active trainer
+            sender = self._match_trainer(m.group('trainer'))
+            if sender and not (self.cur and self.cur['trainer'] is sender):
+                self._close()
+                self.warnings.append(
+                    (sec, f"battle started from send-out (challenge intro missed): "
+                          f"{sender['class']} {sender['name']}"))
+                self.cur = {'trainer': sender, 'sec': sec, 'pokemon': [],
+                            'moves': {}, 'log': []}
+            if not self.cur:
+                return
+            self.cur['log'].append((sec, text))
+            species = self._species_canonical(m.group('species'))
+            if species and species not in self.cur['pokemon']:
+                self.cur['pokemon'].append(species)
+            return
+
         if not self.cur:
             return
         self.cur['log'].append((sec, text))
 
-        m = RE_SENT_OUT.match(text)
-        if m:
-            species = self._species_canonical(m.group('species'))
-            if species and species not in self.cur['pokemon']:
-                self.cur['pokemon'].append(species)
+        if RE_PLAYER_WON.match(text):
+            self.cur['ended'] = True
             return
 
         m = RE_FOE_USED.match(text)
