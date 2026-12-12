@@ -27,13 +27,17 @@ def scan_video(path, atlas_flat, progress=True):
         if not ok:
             break
         idx += 1
+        # decoder's actual frame time: robust against variable-framerate
+        # recordings, unlike idx / nominal_fps
+        msec = cap.get(cv2.CAP_PROP_POS_MSEC)
+        sec = msec / 1000.0 if msec > 0 else idx / fps
         if progress and idx % 18000 == 0 and idx:
-            print(f'  ... {idx / fps / 60:.1f} min scanned', file=sys.stderr)
+            print(f'  ... {sec / 60:.1f} min scanned', file=sys.stderr)
         crop = None
         if bbox is not None:
             x, y, w, h = bbox
-            crop = cv2.cvtColor(frame[y:y + h, x:x + w], cv2.COLOR_BGR2GRAY)
-            if not box_is_valid(crop):
+            crop = frame[y:y + h, x:x + w]
+            if not box_is_valid(cv2.cvtColor(crop, cv2.COLOR_BGR2GRAY)):
                 bbox, crop = None, None
         if bbox is None:
             bbox = find_textbox_bbox(frame)
@@ -41,9 +45,11 @@ def scan_video(path, atlas_flat, progress=True):
                 last_hash = None
                 continue
             x, y, w, h = bbox
-            crop = cv2.cvtColor(frame[y:y + h, x:x + w], cv2.COLOR_BGR2GRAY)
+            crop = frame[y:y + h, x:x + w]
 
-        hsh = hash(np.packbits(crop < 150).tobytes())
+        gray = cv2.cvtColor(crop, cv2.COLOR_BGR2GRAY)
+        chroma = crop.max(axis=2).astype(np.int16) - crop.min(axis=2).astype(np.int16)
+        hsh = hash(np.packbits((gray < 150) & (chroma < 40)).tobytes())
         if hsh == last_hash:
             pending = None
             continue
@@ -52,8 +58,8 @@ def scan_video(path, atlas_flat, progress=True):
             text = ' '.join(read_lines(crop, atlas_flat))
             if text and text != last_text:
                 last_text = text
-                yield (pending[1] / fps, text)
+                yield (pending[1], text)
             pending = None
         else:
-            pending = (hsh, idx)
+            pending = (hsh, sec)
     cap.release()

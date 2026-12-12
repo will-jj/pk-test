@@ -179,7 +179,7 @@ def to_battle_data(battles, parser, video_url):
 
 def battle_log_markdown(battle, video_url):
     """Render one battle's text log as a markdown page; every line links to
-    its exact moment in the VOD."""
+    its moment in the VOD."""
     sep = '&' if '?' in video_url else '?'
     t = battle['trainer']
     sec = int(battle['sec'])

@@ -39,8 +39,16 @@ def box_is_valid(gray_crop):
 
 
 def read_lines(inner, atlas_flat):
-    """Read text lines from a grayscale textbox crop via glyph matching."""
-    text = (inner < 150).astype(np.uint8)
+    """Read text lines from a textbox crop (BGR or grayscale) via glyph
+    matching. With a color crop, only dark *achromatic* pixels count as text,
+    which excludes colored UI such as the red blinking advance arrow."""
+    if inner.ndim == 3:
+        gray = cv2.cvtColor(inner, cv2.COLOR_BGR2GRAY)
+        chroma = inner.max(axis=2).astype(np.int16) - inner.min(axis=2).astype(np.int16)
+        text = ((gray < 150) & (chroma < 40)).astype(np.uint8)
+        inner = gray
+    else:
+        text = (inner < 150).astype(np.uint8)
     text = cv2.morphologyEx(text, cv2.MORPH_OPEN, np.ones((2, 2), np.uint8))
     # remove UI artifacts taller than any glyph (scroll bars, borders)
     n, lab, stats, _ = cv2.connectedComponentsWithStats(text)
