@@ -14,9 +14,11 @@ def scan_video(path, atlas_flat, progress=True, start=0.0):
     absolute position in the file, so for a full VOD they equal the published
     video's time regardless of where scanning started.
 
-    Every frame is examined (fast hash of the binarized textbox); full glyph
-    recognition only runs when the text changes and is stable for 2 frames,
-    which copes with very fast text-speed settings.
+    Every frame is examined; full glyph recognition runs when the textbox
+    content changes and is stable for 2 frames, and additionally for
+    single-frame candidates that read as a complete sentence — so messages
+    that flash by in one frame (fast text speed, battle animations off) are
+    still captured, while partial scroll renders are rejected.
     """
     cap = cv2.VideoCapture(path)
     if not cap.isOpened():
@@ -25,9 +27,27 @@ def scan_video(path, atlas_flat, progress=True, start=0.0):
     if start > 0:
         cap.set(cv2.CAP_PROP_POS_MSEC, start * 1000.0)
     bbox = None
-    last_hash, last_text = None, None
-    pending = None  # (hash, seconds) awaiting a second identical frame
+    last_mask, last_text = None, None
+    pending = None  # (mask, seconds, crop) awaiting a confirming frame
     idx = -1
+    TERMINAL = ('.', '!', '?', '…')
+
+    def same(a, b):
+        # tolerate compression-noise flicker: a real text change moves
+        # hundreds of pixels, noise moves a handful
+        if a is None or b is None or a.shape != b.shape:
+            return False
+        return int(np.count_nonzero(a != b)) < max(16, a.size // 4000)
+
+    def salvage(cand):
+        """OCR a candidate that was visible for only a single frame; accept
+        it only when it reads as a complete message (handles messages that
+        flash by in one frame with battle animations off)."""
+        text = ' '.join(read_lines(cand[2], atlas_flat))
+        if text and text != last_text and text.rstrip().endswith(TERMINAL):
+            return text
+        return None
+
     while True:
         ok, frame = cap.read()
         if not ok:
@@ -48,24 +68,34 @@ def scan_video(path, atlas_flat, progress=True, start=0.0):
         if bbox is None:
             bbox = find_textbox_bbox(frame)
             if bbox is None:
-                last_hash = None
+                if pending is not None:
+                    text = salvage(pending)
+                    if text:
+                        yield (pending[1], text)
+                last_mask, last_text, pending = None, None, None
                 continue
             x, y, w, h = bbox
             crop = frame[y:y + h, x:x + w]
 
         gray = cv2.cvtColor(crop, cv2.COLOR_BGR2GRAY)
         chroma = crop.max(axis=2).astype(np.int16) - crop.min(axis=2).astype(np.int16)
-        hsh = hash(np.packbits((gray < 150) & (chroma < 40)).tobytes())
-        if hsh == last_hash:
+        mask = ((gray < 150) & (chroma < 40)).astype(np.uint8)
+        if same(mask, last_mask):
             pending = None
             continue
-        if pending and pending[0] == hsh:
-            last_hash = hsh
+        if pending is not None and same(mask, pending[0]):
+            last_mask = mask
             text = ' '.join(read_lines(crop, atlas_flat))
             if text and text != last_text:
                 last_text = text
                 yield (pending[1], text)
             pending = None
         else:
-            pending = (hsh, sec)
+            if pending is not None:
+                # candidate replaced after one frame: keep it if complete
+                text = salvage(pending)
+                if text:
+                    last_text = text
+                    yield (pending[1], text)
+            pending = (mask, sec, crop.copy())
     cap.release()

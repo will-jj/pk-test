@@ -121,6 +121,10 @@ def read_lines(inner, atlas_flat):
                 iou = np.logical_and(bm, ref).sum() / union if union else 0.0
                 if iou > best:
                     best, bc = iou, ch
+            # nothing in the font matches: UI debris (e.g. mouse cursor)
+            if best < 0.30:
+                prev = x1
+                continue
             # small marks share a shape; separate by vertical position
             if bc in SMALL_MARKS:
                 center = (ys.min() + ys.max()) / 2 / bh

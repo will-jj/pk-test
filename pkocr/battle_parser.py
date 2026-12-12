@@ -1,4 +1,5 @@
 """Battle event parsing and set inference from textbox text streams."""
+import difflib
 import json
 import os
 import re
@@ -37,18 +38,47 @@ RE_FOE_USED = re.compile(r"^The foe's (?P<species>[A-Z0-9É'.♀♂: -]+?) used 
 RE_BOUNDARY = re.compile(r'restored to full health|You will be facing|was defeated|beat the challenge')
 
 
+def _near_duplicate(a, b):
+    """True when two lines differ only by OCR noise (a corrupted character,
+    overlay debris), not by content. 0.95 keeps genuinely different messages
+    like 'Attack harshly fell' vs 'Sp. Atk harshly fell' apart (~0.89)."""
+    if abs(len(a) - len(b)) > 4:
+        return False
+    return difflib.SequenceMatcher(None, a, b).ratio() > 0.95
+
+
 def clean_log(entries):
-    """Drop partially-scrolled text renders, keeping only complete messages:
-    a line that is a prefix of the next line, or that does not end a
-    sentence, is an artifact of the text scroll animation."""
+    """Keep only complete, stable messages.
+
+    Pass 1 drops lines that don't end a sentence (partial scroll renders).
+    Pass 2 drops a line when one of the next few lines (within 5s) is a
+    cleaned variant of it — a prefix/extension or near-duplicate caused by
+    overlay debris; the last read of a message is the confirmed one. Exact
+    repeats are kept: the scanner already dedupes consecutive identical
+    reads, so an identical later line is a genuine new occurrence."""
+    kept = [(sec, text) for sec, text in entries
+            if text.rstrip().endswith(('.', '!', '?', '…'))]
     out = []
-    for i, (sec, text) in enumerate(entries):
-        nxt = entries[i + 1][1] if i + 1 < len(entries) else None
-        if nxt and nxt.startswith(text):
-            continue
-        if not text.rstrip().endswith(('.', '!', '?', '…')):
-            continue
-        out.append((sec, text))
+    for i, (sec, text) in enumerate(kept):
+        # a message cannot genuinely repeat back-to-back within seconds; the
+        # duplicate comes from a textbox context reset (flash, overlay)
+        if i + 1 < len(kept):
+            nsec, ntext = kept[i + 1]
+            if ntext == text and nsec - sec <= 3:
+                continue
+        drop = False
+        for j in range(i + 1, min(i + 4, len(kept))):
+            nsec, ntext = kept[j]
+            if nsec - sec > 5:
+                break
+            if ntext == text:
+                continue
+            if (ntext.startswith(text) or text.startswith(ntext)
+                    or _near_duplicate(text, ntext)):
+                drop = True
+                break
+        if not drop:
+            out.append((sec, text))
     return out
 
 
@@ -60,10 +90,43 @@ class BattleParser:
         self.trainers = trainers
         self.battles = []
         self.cur = None
+        self.move_vocab = sorted({s[k] for s in sets.values()
+                                  for k in ('move1', 'move2', 'move3', 'move4')})
+        self.species_vocab = sorted({s['species'].upper() for s in sets.values()})
+
+    def _fix_species_token(self, token):
+        """Repair an OCR'd all-caps species name; None when ambiguous."""
+        if token in self.species_vocab:
+            return token
+        close = difflib.get_close_matches(token, self.species_vocab, n=2, cutoff=0.75)
+        return close[0] if len(close) == 1 else None
+
+    def _fix_move(self, raw):
+        """Repair an OCR'd move name against the known move vocabulary."""
+        raw = raw.strip()
+        if raw in self.move_vocab:
+            return raw
+        close = difflib.get_close_matches(raw, self.move_vocab, n=1, cutoff=0.75)
+        return close[0] if close else raw
 
     def _close(self):
         if self.cur and self.cur['pokemon']:
-            self.cur['log'] = clean_log(self.cur['log'])
+            log = clean_log(self.cur['log'])
+            # repair OCR-corrupted move and species names
+            fixed = []
+            for sec, text in log:
+                m = re.match(r'^(.+ used )(.+?)!$', text)
+                if m:
+                    text = f"{m.group(1)}{self._fix_move(m.group(2))}!"
+                # species repair only on foe/send-out lines, so all-caps
+                # player nicknames are never rewritten
+                if "foe's" in text or ' sent out ' in text:
+                    text = re.sub(
+                        r"[A-ZÉ'’.♀♂-]{4,}",
+                        lambda m2: self._fix_species_token(m2.group(0)) or m2.group(0),
+                        text)
+                fixed.append((sec, text))
+            self.cur['log'] = fixed
             self.battles.append(self.cur)
         self.cur = None
 
@@ -87,12 +150,17 @@ class BattleParser:
         if not self.cur:
             return None
         target = caps.upper().replace(' ', '')
+        roster_species = []
         for set_name in self.cur['trainer']['roster']:
             s = self.sets.get(set_name)
             species = s['species'] if s else set_name.rsplit('-', 1)[0]
             if species.upper().replace(' ', '') == target:
                 return species
-        return None
+            roster_species.append(species)
+        # tolerate OCR noise: unique close match within the roster
+        by_upper = {sp.upper().replace(' ', ''): sp for sp in roster_species}
+        close = difflib.get_close_matches(target, by_upper.keys(), n=2, cutoff=0.75)
+        return by_upper[close[0]] if len(close) == 1 else None
 
     def feed(self, sec, text):
         text = norm_text(text)
@@ -126,25 +194,28 @@ class BattleParser:
         if m:
             species = self._species_canonical(m.group('species'))
             if species:
-                self.cur['moves'].setdefault(species, set()).add(m.group('move').strip())
+                self.cur['moves'].setdefault(species, set()).add(
+                    self._fix_move(m.group('move')))
 
     def finish(self):
         self._close()
         return self.battles
 
     def infer_sets(self, battle, species):
-        """Roster candidates for the species, narrowed by observed moves."""
+        """Roster candidates for the species, narrowed per observed move.
+        Moves that match no candidate (OCR noise, unknown) are ignored
+        instead of invalidating the narrowing."""
         cands = []
         for set_name in battle['trainer']['roster']:
             s = self.sets.get(set_name)
             if s and s['species'] == species:
                 cands.append(s)
-        moves = {m.lower() for m in battle['moves'].get(species, set())}
-        if moves:
-            narrowed = [s for s in cands
-                        if moves <= {s[k].lower() for k in ('move1', 'move2', 'move3', 'move4')}]
-            if narrowed:
-                cands = narrowed
+        for mv in battle['moves'].get(species, set()):
+            mv = mv.lower()
+            matching = [s for s in cands
+                        if mv in {s[k].lower() for k in ('move1', 'move2', 'move3', 'move4')}]
+            if matching:
+                cands = matching
         return [s['setName'] for s in cands]
 
 
