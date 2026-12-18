@@ -27444,5 +27444,9586 @@
         ]
       }
     ]
+  },
+  {
+    "trainerName": "Frank",
+    "trainerClass": "Clown",
+    "timestamp": "https://www.youtube.com/watch?v=VezzWCWYFgw&t=95",
+    "log": "logs/VezzWCWYFgw/t95",
+    "pokemon": [
+      {
+        "species": "Jynx",
+        "sets": [
+          "Jynx-1",
+          "Jynx-2"
+        ]
+      },
+      {
+        "species": "Claydol",
+        "sets": [
+          "Claydol-2",
+          "Claydol-3"
+        ]
+      },
+      {
+        "species": "Dusknoir",
+        "sets": [
+          "Dusknoir-1"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Ronni",
+    "trainerClass": "Black Belt",
+    "timestamp": "https://www.youtube.com/watch?v=VezzWCWYFgw&t=394",
+    "log": "logs/VezzWCWYFgw/t394",
+    "pokemon": [
+      {
+        "species": "Poliwrath",
+        "sets": [
+          "Poliwrath-4"
+        ]
+      },
+      {
+        "species": "Hitmonchan",
+        "sets": [
+          "Hitmonchan-2"
+        ]
+      },
+      {
+        "species": "Medicham",
+        "sets": [
+          "Medicham-2",
+          "Medicham-3",
+          "Medicham-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Boris",
+    "trainerClass": "Rancher",
+    "timestamp": "https://www.youtube.com/watch?v=VezzWCWYFgw&t=484",
+    "log": "logs/VezzWCWYFgw/t484",
+    "pokemon": [
+      {
+        "species": "Rapidash",
+        "sets": [
+          "Rapidash-4"
+        ]
+      },
+      {
+        "species": "Forretress",
+        "sets": [
+          "Forretress-4"
+        ]
+      },
+      {
+        "species": "Charizard",
+        "sets": [
+          "Charizard-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Horatio",
+    "trainerClass": "Sailor",
+    "timestamp": "https://www.youtube.com/watch?v=VezzWCWYFgw&t=587",
+    "log": "logs/VezzWCWYFgw/t587",
+    "pokemon": [
+      {
+        "species": "Blaziken",
+        "sets": [
+          "Blaziken-2"
+        ]
+      },
+      {
+        "species": "Gyarados",
+        "sets": [
+          "Gyarados-4"
+        ]
+      },
+      {
+        "species": "Heracross",
+        "sets": [
+          "Heracross-1",
+          "Heracross-3",
+          "Heracross-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Nadia",
+    "trainerClass": "Beauty",
+    "timestamp": "https://www.youtube.com/watch?v=VezzWCWYFgw&t=718",
+    "log": "logs/VezzWCWYFgw/t718",
+    "pokemon": [
+      {
+        "species": "Raticate",
+        "sets": [
+          "Raticate-2"
+        ]
+      },
+      {
+        "species": "Luxio",
+        "sets": [
+          "Luxio-2"
+        ]
+      },
+      {
+        "species": "Tangela",
+        "sets": [
+          "Tangela-2"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Carly",
+    "trainerClass": "Cowgirl",
+    "timestamp": "https://www.youtube.com/watch?v=VezzWCWYFgw&t=814",
+    "log": "logs/VezzWCWYFgw/t814",
+    "pokemon": [
+      {
+        "species": "Rhydon",
+        "sets": [
+          "Rhydon-4"
+        ]
+      },
+      {
+        "species": "Gastrodon",
+        "sets": [
+          "Gastrodon-4"
+        ]
+      },
+      {
+        "species": "Jynx",
+        "sets": [
+          "Jynx-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Kira",
+    "trainerClass": "Bird Keeper",
+    "timestamp": "https://www.youtube.com/watch?v=VezzWCWYFgw&t=965",
+    "log": "logs/VezzWCWYFgw/t965",
+    "pokemon": [
+      {
+        "species": "Dragonite",
+        "sets": [
+          "Dragonite-4"
+        ]
+      },
+      {
+        "species": "Crobat",
+        "sets": [
+          "Crobat-1",
+          "Crobat-2",
+          "Crobat-3",
+          "Crobat-4"
+        ]
+      },
+      {
+        "species": "Salamence",
+        "sets": [
+          "Salamence-3"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Ross",
+    "trainerClass": "Roughneck",
+    "timestamp": "https://www.youtube.com/watch?v=VezzWCWYFgw&t=1087",
+    "log": "logs/VezzWCWYFgw/t1087",
+    "pokemon": [
+      {
+        "species": "Crobat",
+        "sets": [
+          "Crobat-4"
+        ]
+      },
+      {
+        "species": "Nidoking",
+        "sets": [
+          "Nidoking-1",
+          "Nidoking-2",
+          "Nidoking-3",
+          "Nidoking-4"
+        ]
+      },
+      {
+        "species": "Honchkrow",
+        "sets": [
+          "Honchkrow-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Skip",
+    "trainerClass": "Cameraman",
+    "timestamp": "https://www.youtube.com/watch?v=VezzWCWYFgw&t=1137",
+    "log": "logs/VezzWCWYFgw/t1137",
+    "pokemon": [
+      {
+        "species": "Electivire",
+        "sets": [
+          "Electivire-2"
+        ]
+      },
+      {
+        "species": "Slowbro",
+        "sets": [
+          "Slowbro-1",
+          "Slowbro-2",
+          "Slowbro-3",
+          "Slowbro-4"
+        ]
+      },
+      {
+        "species": "Metagross",
+        "sets": [
+          "Metagross-2"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Inga",
+    "trainerClass": "Picnicker",
+    "timestamp": "https://www.youtube.com/watch?v=VezzWCWYFgw&t=1198",
+    "log": "logs/VezzWCWYFgw/t1198",
+    "pokemon": [
+      {
+        "species": "Yanmega",
+        "sets": [
+          "Yanmega-4"
+        ]
+      },
+      {
+        "species": "Gyarados",
+        "sets": [
+          "Gyarados-4"
+        ]
+      },
+      {
+        "species": "Milotic",
+        "sets": [
+          "Milotic-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Frank",
+    "trainerClass": "Clown",
+    "timestamp": "https://www.youtube.com/watch?v=VezzWCWYFgw&t=1285",
+    "log": "logs/VezzWCWYFgw/t1285",
+    "pokemon": [
+      {
+        "species": "Dusknoir",
+        "sets": [
+          "Dusknoir-4"
+        ]
+      },
+      {
+        "species": "Metagross",
+        "sets": [
+          "Metagross-1"
+        ]
+      },
+      {
+        "species": "Slowking",
+        "sets": [
+          "Slowking-1",
+          "Slowking-2",
+          "Slowking-3",
+          "Slowking-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Denver",
+    "trainerClass": "Psychic",
+    "timestamp": "https://www.youtube.com/watch?v=VezzWCWYFgw&t=1343",
+    "log": "logs/VezzWCWYFgw/t1343",
+    "pokemon": [
+      {
+        "species": "Starmie",
+        "sets": [
+          "Starmie-4"
+        ]
+      },
+      {
+        "species": "Exeggutor",
+        "sets": [
+          "Exeggutor-3"
+        ]
+      },
+      {
+        "species": "Slowking",
+        "sets": [
+          "Slowking-1"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Maranda",
+    "trainerClass": "Idol",
+    "timestamp": "https://www.youtube.com/watch?v=VezzWCWYFgw&t=1401",
+    "log": "logs/VezzWCWYFgw/t1401",
+    "pokemon": [
+      {
+        "species": "Ursaring",
+        "sets": [
+          "Ursaring-4"
+        ]
+      },
+      {
+        "species": "Electivire",
+        "sets": [
+          "Electivire-4"
+        ]
+      },
+      {
+        "species": "Lanturn",
+        "sets": [
+          "Lanturn-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Angie",
+    "trainerClass": "Parasol Lady",
+    "timestamp": "https://www.youtube.com/watch?v=VezzWCWYFgw&t=1464",
+    "log": "logs/VezzWCWYFgw/t1464",
+    "pokemon": [
+      {
+        "species": "Chansey",
+        "sets": [
+          "Chansey-2"
+        ]
+      },
+      {
+        "species": "Gorebyss",
+        "sets": [
+          "Gorebyss-2"
+        ]
+      },
+      {
+        "species": "Banette",
+        "sets": [
+          "Banette-2"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Lyle",
+    "trainerClass": "Hiker",
+    "timestamp": "https://www.youtube.com/watch?v=VezzWCWYFgw&t=1609",
+    "log": "logs/VezzWCWYFgw/t1609",
+    "pokemon": [
+      {
+        "species": "Probopass",
+        "sets": [
+          "Probopass-3"
+        ]
+      },
+      {
+        "species": "Mamoswine",
+        "sets": [
+          "Mamoswine-1",
+          "Mamoswine-2",
+          "Mamoswine-3",
+          "Mamoswine-4"
+        ]
+      },
+      {
+        "species": "Aerodactyl",
+        "sets": [
+          "Aerodactyl-1",
+          "Aerodactyl-2",
+          "Aerodactyl-3",
+          "Aerodactyl-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Charlie",
+    "trainerClass": "Ace Trainer",
+    "timestamp": "https://www.youtube.com/watch?v=VezzWCWYFgw&t=1714",
+    "log": "logs/VezzWCWYFgw/t1714",
+    "pokemon": [
+      {
+        "species": "Rhyperior",
+        "sets": [
+          "Rhyperior-4"
+        ]
+      },
+      {
+        "species": "Jolteon",
+        "sets": [
+          "Jolteon-4"
+        ]
+      },
+      {
+        "species": "Lapras",
+        "sets": [
+          "Lapras-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Glen",
+    "trainerClass": "Hiker",
+    "timestamp": "https://www.youtube.com/watch?v=VezzWCWYFgw&t=1854",
+    "log": "logs/VezzWCWYFgw/t1854",
+    "pokemon": [
+      {
+        "species": "Rampardos",
+        "sets": [
+          "Rampardos-2"
+        ]
+      },
+      {
+        "species": "Hippowdon",
+        "sets": [
+          "Hippowdon-1",
+          "Hippowdon-2",
+          "Hippowdon-4"
+        ]
+      },
+      {
+        "species": "Bastiodon",
+        "sets": [
+          "Bastiodon-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Sylvie",
+    "trainerClass": "Psychic",
+    "timestamp": "https://www.youtube.com/watch?v=VezzWCWYFgw&t=2019",
+    "log": "logs/VezzWCWYFgw/t2019",
+    "pokemon": [
+      {
+        "species": "Mr. Mime",
+        "sets": [
+          "Mr. Mime-1"
+        ]
+      },
+      {
+        "species": "Exeggutor",
+        "sets": [
+          "Exeggutor-1",
+          "Exeggutor-2",
+          "Exeggutor-3",
+          "Exeggutor-4"
+        ]
+      },
+      {
+        "species": "Espeon",
+        "sets": [
+          "Espeon-1",
+          "Espeon-2",
+          "Espeon-3",
+          "Espeon-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Sami",
+    "trainerClass": "Parasol Lady",
+    "timestamp": "https://www.youtube.com/watch?v=VezzWCWYFgw&t=2091",
+    "log": "logs/VezzWCWYFgw/t2091",
+    "pokemon": [
+      {
+        "species": "Crobat",
+        "sets": [
+          "Crobat-3"
+        ]
+      },
+      {
+        "species": "Rhyperior",
+        "sets": [
+          "Rhyperior-3"
+        ]
+      },
+      {
+        "species": "Tyranitar",
+        "sets": [
+          "Tyranitar-3"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Frank",
+    "trainerClass": "Clown",
+    "timestamp": "https://www.youtube.com/watch?v=VezzWCWYFgw&t=2145",
+    "log": "logs/VezzWCWYFgw/t2145",
+    "pokemon": [
+      {
+        "species": "Slowbro",
+        "sets": [
+          "Slowbro-2"
+        ]
+      },
+      {
+        "species": "Gardevoir",
+        "sets": [
+          "Gardevoir-1",
+          "Gardevoir-2",
+          "Gardevoir-3",
+          "Gardevoir-4"
+        ]
+      },
+      {
+        "species": "Alakazam",
+        "sets": [
+          "Alakazam-1",
+          "Alakazam-2",
+          "Alakazam-3",
+          "Alakazam-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Conway",
+    "trainerClass": "PI",
+    "timestamp": "https://www.youtube.com/watch?v=VezzWCWYFgw&t=2200",
+    "log": "logs/VezzWCWYFgw/t2200",
+    "pokemon": [
+      {
+        "species": "Heatran",
+        "sets": [
+          "Heatran-4"
+        ]
+      },
+      {
+        "species": "Shiftry",
+        "sets": [
+          "Shiftry-4"
+        ]
+      },
+      {
+        "species": "Drifblim",
+        "sets": [
+          "Drifblim-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Karston",
+    "trainerClass": "Gentleman",
+    "timestamp": "https://www.youtube.com/watch?v=VezzWCWYFgw&t=2441",
+    "log": "logs/VezzWCWYFgw/t2441",
+    "pokemon": [
+      {
+        "species": "Politoed",
+        "sets": [
+          "Politoed-4"
+        ]
+      },
+      {
+        "species": "Lapras",
+        "sets": [
+          "Lapras-4"
+        ]
+      },
+      {
+        "species": "Honchkrow",
+        "sets": [
+          "Honchkrow-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Helene",
+    "trainerClass": "Idol",
+    "timestamp": "https://www.youtube.com/watch?v=VezzWCWYFgw&t=2512",
+    "log": "logs/VezzWCWYFgw/t2512",
+    "pokemon": [
+      {
+        "species": "Kangaskhan",
+        "sets": [
+          "Kangaskhan-4"
+        ]
+      },
+      {
+        "species": "Tauros",
+        "sets": [
+          "Tauros-4"
+        ]
+      },
+      {
+        "species": "Lanturn",
+        "sets": [
+          "Lanturn-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Tyrell",
+    "trainerClass": "Worker",
+    "timestamp": "https://www.youtube.com/watch?v=VezzWCWYFgw&t=2575",
+    "log": "logs/VezzWCWYFgw/t2575",
+    "pokemon": [
+      {
+        "species": "Gallade",
+        "sets": [
+          "Gallade-4"
+        ]
+      },
+      {
+        "species": "Breloom",
+        "sets": [
+          "Breloom-1",
+          "Breloom-2",
+          "Breloom-3",
+          "Breloom-4"
+        ]
+      },
+      {
+        "species": "Toxicroak",
+        "sets": [
+          "Toxicroak-3"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Glen",
+    "trainerClass": "Hiker",
+    "timestamp": "https://www.youtube.com/watch?v=VezzWCWYFgw&t=2630",
+    "log": "logs/VezzWCWYFgw/t2630",
+    "pokemon": [
+      {
+        "species": "Hippowdon",
+        "sets": [
+          "Hippowdon-2"
+        ]
+      },
+      {
+        "species": "Marowak",
+        "sets": [
+          "Marowak-1",
+          "Marowak-2",
+          "Marowak-3",
+          "Marowak-4"
+        ]
+      },
+      {
+        "species": "Cradily",
+        "sets": [
+          "Cradily-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Ralph",
+    "trainerClass": "PI",
+    "timestamp": "https://www.youtube.com/watch?v=VezzWCWYFgw&t=2904",
+    "log": "logs/VezzWCWYFgw/t2904",
+    "pokemon": [
+      {
+        "species": "Heatran",
+        "sets": [
+          "Heatran-4"
+        ]
+      },
+      {
+        "species": "Skuntank",
+        "sets": [
+          "Skuntank-4"
+        ]
+      },
+      {
+        "species": "Rapidash",
+        "sets": [
+          "Rapidash-3"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Nicolas",
+    "trainerClass": "Dragon Tamer",
+    "timestamp": "https://www.youtube.com/watch?v=VezzWCWYFgw&t=3011",
+    "log": "logs/VezzWCWYFgw/t3011",
+    "pokemon": [
+      {
+        "species": "Latios",
+        "sets": [
+          "Latios-1"
+        ]
+      },
+      {
+        "species": "Charizard",
+        "sets": [
+          "Charizard-1",
+          "Charizard-2",
+          "Charizard-3",
+          "Charizard-4"
+        ]
+      },
+      {
+        "species": "Rampardos",
+        "sets": [
+          "Rampardos-1",
+          "Rampardos-2",
+          "Rampardos-3",
+          "Rampardos-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Irene",
+    "trainerClass": "Psychic",
+    "timestamp": "https://www.youtube.com/watch?v=VezzWCWYFgw&t=3073",
+    "log": "logs/VezzWCWYFgw/t3073",
+    "pokemon": [
+      {
+        "species": "Espeon",
+        "sets": [
+          "Espeon-2"
+        ]
+      },
+      {
+        "species": "Exeggutor",
+        "sets": [
+          "Exeggutor-1",
+          "Exeggutor-2",
+          "Exeggutor-3",
+          "Exeggutor-4"
+        ]
+      },
+      {
+        "species": "Mr. Mime",
+        "sets": [
+          "Mr. Mime-1",
+          "Mr. Mime-2",
+          "Mr. Mime-3",
+          "Mr. Mime-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Antonia",
+    "trainerClass": "PKMN Breeder",
+    "timestamp": "https://www.youtube.com/watch?v=VezzWCWYFgw&t=3179",
+    "log": "logs/VezzWCWYFgw/t3179",
+    "pokemon": [
+      {
+        "species": "Arcanine",
+        "sets": [
+          "Arcanine-4"
+        ]
+      },
+      {
+        "species": "Crobat",
+        "sets": [
+          "Crobat-4"
+        ]
+      },
+      {
+        "species": "Ninetales",
+        "sets": [
+          "Ninetales-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Ward",
+    "trainerClass": "Cyclist",
+    "timestamp": "https://www.youtube.com/watch?v=VezzWCWYFgw&t=3245",
+    "log": "logs/VezzWCWYFgw/t3245",
+    "pokemon": [
+      {
+        "species": "Charizard",
+        "sets": [
+          "Charizard-1"
+        ]
+      },
+      {
+        "species": "Yanmega",
+        "sets": [
+          "Yanmega-1",
+          "Yanmega-2",
+          "Yanmega-3",
+          "Yanmega-4"
+        ]
+      },
+      {
+        "species": "Heracross",
+        "sets": [
+          "Heracross-2"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Chloe",
+    "trainerClass": "Ace Trainer",
+    "timestamp": "https://www.youtube.com/watch?v=VezzWCWYFgw&t=3352",
+    "log": "logs/VezzWCWYFgw/t3352",
+    "pokemon": [
+      {
+        "species": "Zapdos",
+        "sets": [
+          "Zapdos-2"
+        ]
+      },
+      {
+        "species": "Regice",
+        "sets": [
+          "Regice-1",
+          "Regice-3",
+          "Regice-4"
+        ]
+      },
+      {
+        "species": "Latias",
+        "sets": [
+          "Latias-1",
+          "Latias-2",
+          "Latias-3",
+          "Latias-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Leda",
+    "trainerClass": "Ace Trainer",
+    "timestamp": "https://www.youtube.com/watch?v=VezzWCWYFgw&t=3412",
+    "log": "logs/VezzWCWYFgw/t3412",
+    "pokemon": [
+      {
+        "species": "Froslass",
+        "sets": [
+          "Froslass-3"
+        ]
+      },
+      {
+        "species": "Regice",
+        "sets": [
+          "Regice-2"
+        ]
+      },
+      {
+        "species": "Jynx",
+        "sets": [
+          "Jynx-1",
+          "Jynx-2",
+          "Jynx-3",
+          "Jynx-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Fergus",
+    "trainerClass": "Black Belt",
+    "timestamp": "https://www.youtube.com/watch?v=VezzWCWYFgw&t=3490",
+    "log": "logs/VezzWCWYFgw/t3490",
+    "pokemon": [
+      {
+        "species": "Hitmontop",
+        "sets": [
+          "Hitmontop-2"
+        ]
+      },
+      {
+        "species": "Toxicroak",
+        "sets": [
+          "Toxicroak-4"
+        ]
+      },
+      {
+        "species": "Heracross",
+        "sets": [
+          "Heracross-2"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Ron",
+    "trainerClass": "Roughneck",
+    "timestamp": "https://www.youtube.com/watch?v=VezzWCWYFgw&t=3547",
+    "log": "logs/VezzWCWYFgw/t3547",
+    "pokemon": [
+      {
+        "species": "Houndoom",
+        "sets": [
+          "Houndoom-4"
+        ]
+      },
+      {
+        "species": "Cacturne",
+        "sets": [
+          "Cacturne-2"
+        ]
+      },
+      {
+        "species": "Muk",
+        "sets": [
+          "Muk-1",
+          "Muk-2",
+          "Muk-3",
+          "Muk-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Dimitri",
+    "trainerClass": "Jogger",
+    "timestamp": "https://www.youtube.com/watch?v=VezzWCWYFgw&t=3616",
+    "log": "logs/VezzWCWYFgw/t3616",
+    "pokemon": [
+      {
+        "species": "Dragonite",
+        "sets": [
+          "Dragonite-3"
+        ]
+      },
+      {
+        "species": "Flygon",
+        "sets": [
+          "Flygon-3"
+        ]
+      },
+      {
+        "species": "Mamoswine",
+        "sets": [
+          "Mamoswine-3"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Trista",
+    "trainerClass": "Idol",
+    "timestamp": "https://www.youtube.com/watch?v=VezzWCWYFgw&t=3690",
+    "log": "logs/VezzWCWYFgw/t3690",
+    "pokemon": [
+      {
+        "species": "Typhlosion",
+        "sets": [
+          "Typhlosion-3"
+        ]
+      },
+      {
+        "species": "Infernape",
+        "sets": [
+          "Infernape-1",
+          "Infernape-2",
+          "Infernape-3",
+          "Infernape-4"
+        ]
+      },
+      {
+        "species": "Empoleon",
+        "sets": [
+          "Empoleon-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Tobias",
+    "trainerClass": "Guitarist",
+    "timestamp": "https://www.youtube.com/watch?v=VezzWCWYFgw&t=3784",
+    "log": "logs/VezzWCWYFgw/t3784",
+    "pokemon": [
+      {
+        "species": "Dusknoir",
+        "sets": [
+          "Dusknoir-4"
+        ]
+      },
+      {
+        "species": "Heracross",
+        "sets": [
+          "Heracross-4"
+        ]
+      },
+      {
+        "species": "Gengar",
+        "sets": [
+          "Gengar-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Conway",
+    "trainerClass": "PI",
+    "timestamp": "https://www.youtube.com/watch?v=VezzWCWYFgw&t=3855",
+    "log": "logs/VezzWCWYFgw/t3855",
+    "pokemon": [
+      {
+        "species": "Skuntank",
+        "sets": [
+          "Skuntank-4"
+        ]
+      },
+      {
+        "species": "Gastrodon",
+        "sets": [
+          "Gastrodon-3"
+        ]
+      },
+      {
+        "species": "Wailord",
+        "sets": [
+          "Wailord-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Janice",
+    "trainerClass": "Socialite",
+    "timestamp": "https://www.youtube.com/watch?v=VezzWCWYFgw&t=4175",
+    "log": "logs/VezzWCWYFgw/t4175",
+    "pokemon": [
+      {
+        "species": "Poliwrath",
+        "sets": [
+          "Poliwrath-3"
+        ]
+      },
+      {
+        "species": "Charizard",
+        "sets": [
+          "Charizard-3"
+        ]
+      },
+      {
+        "species": "Breloom",
+        "sets": [
+          "Breloom-3"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Joachim",
+    "trainerClass": "Gentleman",
+    "timestamp": "https://www.youtube.com/watch?v=VezzWCWYFgw&t=4242",
+    "log": "logs/VezzWCWYFgw/t4242",
+    "pokemon": [
+      {
+        "species": "Moltres",
+        "sets": [
+          "Moltres-2"
+        ]
+      },
+      {
+        "species": "Regirock",
+        "sets": [
+          "Regirock-1",
+          "Regirock-4"
+        ]
+      },
+      {
+        "species": "Latias",
+        "sets": [
+          "Latias-1",
+          "Latias-2",
+          "Latias-3",
+          "Latias-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Chester",
+    "trainerClass": "PI",
+    "timestamp": "https://www.youtube.com/watch?v=VezzWCWYFgw&t=4330",
+    "log": "logs/VezzWCWYFgw/t4330",
+    "pokemon": [
+      {
+        "species": "Rapidash",
+        "sets": [
+          "Rapidash-3"
+        ]
+      },
+      {
+        "species": "Claydol",
+        "sets": [
+          "Claydol-4"
+        ]
+      },
+      {
+        "species": "Lapras",
+        "sets": [
+          "Lapras-2"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Rioha",
+    "trainerClass": "Socialite",
+    "timestamp": "https://www.youtube.com/watch?v=VezzWCWYFgw&t=4459",
+    "log": "logs/VezzWCWYFgw/t4459",
+    "pokemon": [
+      {
+        "species": "Articuno",
+        "sets": [
+          "Articuno-4"
+        ]
+      },
+      {
+        "species": "Entei",
+        "sets": [
+          "Entei-1",
+          "Entei-2",
+          "Entei-3",
+          "Entei-4"
+        ]
+      },
+      {
+        "species": "Suicune",
+        "sets": [
+          "Suicune-1"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Pandora",
+    "trainerClass": "Pokéfan",
+    "timestamp": "https://www.youtube.com/watch?v=VezzWCWYFgw&t=4726",
+    "log": "logs/VezzWCWYFgw/t4726",
+    "pokemon": [
+      {
+        "species": "Lanturn",
+        "sets": [
+          "Lanturn-4"
+        ]
+      },
+      {
+        "species": "Staraptor",
+        "sets": [
+          "Staraptor-4"
+        ]
+      },
+      {
+        "species": "Victreebel",
+        "sets": [
+          "Victreebel-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Ginger",
+    "trainerClass": "Cowgirl",
+    "timestamp": "https://www.youtube.com/watch?v=VezzWCWYFgw&t=4796",
+    "log": "logs/VezzWCWYFgw/t4796",
+    "pokemon": [
+      {
+        "species": "Victreebel",
+        "sets": [
+          "Victreebel-4"
+        ]
+      },
+      {
+        "species": "Tauros",
+        "sets": [
+          "Tauros-4"
+        ]
+      },
+      {
+        "species": "Ludicolo",
+        "sets": [
+          "Ludicolo-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Cocoa",
+    "trainerClass": "Idol",
+    "timestamp": "https://www.youtube.com/watch?v=VezzWCWYFgw&t=4844",
+    "log": "logs/VezzWCWYFgw/t4844",
+    "pokemon": [
+      {
+        "species": "Umbreon",
+        "sets": [
+          "Umbreon-4"
+        ]
+      },
+      {
+        "species": "Jolteon",
+        "sets": [
+          "Jolteon-1",
+          "Jolteon-2",
+          "Jolteon-3",
+          "Jolteon-4"
+        ]
+      },
+      {
+        "species": "Vaporeon",
+        "sets": [
+          "Vaporeon-1",
+          "Vaporeon-2",
+          "Vaporeon-3",
+          "Vaporeon-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Ross",
+    "trainerClass": "Roughneck",
+    "timestamp": "https://www.youtube.com/watch?v=VezzWCWYFgw&t=4933",
+    "log": "logs/VezzWCWYFgw/t4933",
+    "pokemon": [
+      {
+        "species": "Honchkrow",
+        "sets": [
+          "Honchkrow-2"
+        ]
+      },
+      {
+        "species": "Skuntank",
+        "sets": [
+          "Skuntank-3"
+        ]
+      },
+      {
+        "species": "Mismagius",
+        "sets": [
+          "Mismagius-1",
+          "Mismagius-2",
+          "Mismagius-3",
+          "Mismagius-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Kathy",
+    "trainerClass": "Waitress",
+    "timestamp": "https://www.youtube.com/watch?v=VezzWCWYFgw&t=5019",
+    "log": "logs/VezzWCWYFgw/t5019",
+    "pokemon": [
+      {
+        "species": "Feraligatr",
+        "sets": [
+          "Feraligatr-2"
+        ]
+      },
+      {
+        "species": "Froslass",
+        "sets": [
+          "Froslass-2"
+        ]
+      },
+      {
+        "species": "Granbull",
+        "sets": [
+          "Granbull-2"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Antonia",
+    "trainerClass": "PKMN Breeder",
+    "timestamp": "https://www.youtube.com/watch?v=VezzWCWYFgw&t=5099",
+    "log": "logs/VezzWCWYFgw/t5099",
+    "pokemon": [
+      {
+        "species": "Vaporeon",
+        "sets": [
+          "Vaporeon-4"
+        ]
+      },
+      {
+        "species": "Lickilicky",
+        "sets": [
+          "Lickilicky-4"
+        ]
+      },
+      {
+        "species": "Houndoom",
+        "sets": [
+          "Houndoom-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Denver",
+    "trainerClass": "Psychic",
+    "timestamp": "https://www.youtube.com/watch?v=VezzWCWYFgw&t=5150",
+    "log": "logs/VezzWCWYFgw/t5150",
+    "pokemon": [
+      {
+        "species": "Slowbro",
+        "sets": [
+          "Slowbro-2"
+        ]
+      },
+      {
+        "species": "Latios",
+        "sets": [
+          "Latios-1",
+          "Latios-2",
+          "Latios-3",
+          "Latios-4"
+        ]
+      },
+      {
+        "species": "Exeggutor",
+        "sets": [
+          "Exeggutor-1",
+          "Exeggutor-2",
+          "Exeggutor-3",
+          "Exeggutor-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Sylvie",
+    "trainerClass": "Psychic",
+    "timestamp": "https://www.youtube.com/watch?v=VezzWCWYFgw&t=5220",
+    "log": "logs/VezzWCWYFgw/t5220",
+    "pokemon": [
+      {
+        "species": "Mr. Mime",
+        "sets": [
+          "Mr. Mime-4"
+        ]
+      },
+      {
+        "species": "Gardevoir",
+        "sets": [
+          "Gardevoir-1",
+          "Gardevoir-2",
+          "Gardevoir-3",
+          "Gardevoir-4"
+        ]
+      },
+      {
+        "species": "Bronzong",
+        "sets": [
+          "Bronzong-2",
+          "Bronzong-3"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Ward",
+    "trainerClass": "Cyclist",
+    "timestamp": "https://www.youtube.com/watch?v=VezzWCWYFgw&t=5266",
+    "log": "logs/VezzWCWYFgw/t5266",
+    "pokemon": [
+      {
+        "species": "Skarmory",
+        "sets": [
+          "Skarmory-3"
+        ]
+      },
+      {
+        "species": "Articuno",
+        "sets": [
+          "Articuno-1",
+          "Articuno-2",
+          "Articuno-3",
+          "Articuno-4"
+        ]
+      },
+      {
+        "species": "Breloom",
+        "sets": [
+          "Breloom-3"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Trista",
+    "trainerClass": "Idol",
+    "timestamp": "https://www.youtube.com/watch?v=VezzWCWYFgw&t=5315",
+    "log": "logs/VezzWCWYFgw/t5315",
+    "pokemon": [
+      {
+        "species": "Empoleon",
+        "sets": [
+          "Empoleon-2"
+        ]
+      },
+      {
+        "species": "Charizard",
+        "sets": [
+          "Charizard-1",
+          "Charizard-2",
+          "Charizard-3",
+          "Charizard-4"
+        ]
+      },
+      {
+        "species": "Typhlosion",
+        "sets": [
+          "Typhlosion-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Opal",
+    "trainerClass": "Ace Trainer",
+    "timestamp": "https://www.youtube.com/watch?v=VezzWCWYFgw&t=5360",
+    "log": "logs/VezzWCWYFgw/t5360",
+    "pokemon": [
+      {
+        "species": "Glaceon",
+        "sets": [
+          "Glaceon-1",
+          "Glaceon-2"
+        ]
+      },
+      {
+        "species": "Dewgong",
+        "sets": [
+          "Dewgong-3"
+        ]
+      },
+      {
+        "species": "Regice",
+        "sets": [
+          "Regice-3"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Kathy",
+    "trainerClass": "Waitress",
+    "timestamp": "https://www.youtube.com/watch?v=VezzWCWYFgw&t=5439",
+    "log": "logs/VezzWCWYFgw/t5439",
+    "pokemon": [
+      {
+        "species": "Whiscash",
+        "sets": [
+          "Whiscash-2"
+        ]
+      },
+      {
+        "species": "Miltank",
+        "sets": [
+          "Miltank-2"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Antonia",
+    "trainerClass": "PKMN Breeder",
+    "timestamp": "https://www.youtube.com/watch?v=VezzWCWYFgw&t=5505",
+    "log": "logs/VezzWCWYFgw/t5505",
+    "pokemon": [
+      {
+        "species": "Umbreon",
+        "sets": [
+          "Umbreon-4"
+        ]
+      },
+      {
+        "species": "Kingdra",
+        "sets": [
+          "Kingdra-4"
+        ]
+      },
+      {
+        "species": "Blissey",
+        "sets": [
+          "Blissey-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Keaton",
+    "trainerClass": "Fisherman",
+    "timestamp": "https://www.youtube.com/watch?v=VezzWCWYFgw&t=5602",
+    "log": "logs/VezzWCWYFgw/t5602",
+    "pokemon": [
+      {
+        "species": "Whiscash",
+        "sets": [
+          "Whiscash-1"
+        ]
+      },
+      {
+        "species": "Starmie",
+        "sets": [
+          "Starmie-1",
+          "Starmie-2",
+          "Starmie-3",
+          "Starmie-4"
+        ]
+      },
+      {
+        "species": "Floatzel",
+        "sets": [
+          "Floatzel-1",
+          "Floatzel-2",
+          "Floatzel-3",
+          "Floatzel-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Janice",
+    "trainerClass": "Socialite",
+    "timestamp": "https://www.youtube.com/watch?v=VezzWCWYFgw&t=5780",
+    "log": "logs/VezzWCWYFgw/t5780",
+    "pokemon": [
+      {
+        "species": "Breloom",
+        "sets": [
+          "Breloom-3"
+        ]
+      },
+      {
+        "species": "Golem",
+        "sets": [
+          "Golem-3"
+        ]
+      },
+      {
+        "species": "Glalie",
+        "sets": [
+          "Glalie-3"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "River",
+    "trainerClass": "PI",
+    "timestamp": "https://www.youtube.com/watch?v=VezzWCWYFgw&t=5841",
+    "log": "logs/VezzWCWYFgw/t5841",
+    "pokemon": [
+      {
+        "species": "Shiftry",
+        "sets": [
+          "Shiftry-4"
+        ]
+      },
+      {
+        "species": "Flygon",
+        "sets": [
+          "Flygon-2"
+        ]
+      },
+      {
+        "species": "Kingler",
+        "sets": [
+          "Kingler-2"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Alma",
+    "trainerClass": "PKMN Ranger",
+    "timestamp": "https://www.youtube.com/watch?v=VezzWCWYFgw&t=5905",
+    "log": "logs/VezzWCWYFgw/t5905",
+    "pokemon": [
+      {
+        "species": "Regigigas",
+        "sets": [
+          "Regigigas-2"
+        ]
+      },
+      {
+        "species": "Entei",
+        "sets": [
+          "Entei-2"
+        ]
+      },
+      {
+        "species": "Cresselia",
+        "sets": [
+          "Cresselia-1"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Carly",
+    "trainerClass": "Cowgirl",
+    "timestamp": "https://www.youtube.com/watch?v=VezzWCWYFgw&t=6000",
+    "log": "logs/VezzWCWYFgw/t6000",
+    "pokemon": [
+      {
+        "species": "Poliwrath",
+        "sets": [
+          "Poliwrath-4"
+        ]
+      },
+      {
+        "species": "Exploud",
+        "sets": [
+          "Exploud-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Darren",
+    "trainerClass": "Cameraman",
+    "timestamp": "https://www.youtube.com/watch?v=VezzWCWYFgw&t=6077",
+    "log": "logs/VezzWCWYFgw/t6077",
+    "pokemon": [
+      {
+        "species": "Luxray",
+        "sets": [
+          "Luxray-4"
+        ]
+      },
+      {
+        "species": "Manectric",
+        "sets": [
+          "Manectric-1",
+          "Manectric-2",
+          "Manectric-3",
+          "Manectric-4"
+        ]
+      },
+      {
+        "species": "Jynx",
+        "sets": [
+          "Jynx-1",
+          "Jynx-2",
+          "Jynx-3",
+          "Jynx-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Elisha",
+    "trainerClass": "Aroma Lady",
+    "timestamp": "https://www.youtube.com/watch?v=VezzWCWYFgw&t=6146",
+    "log": "logs/VezzWCWYFgw/t6146",
+    "pokemon": [
+      {
+        "species": "Tangrowth",
+        "sets": [
+          "Tangrowth-4"
+        ]
+      },
+      {
+        "species": "Ludicolo",
+        "sets": [
+          "Ludicolo-2",
+          "Ludicolo-3",
+          "Ludicolo-4"
+        ]
+      },
+      {
+        "species": "Venusaur",
+        "sets": [
+          "Venusaur-2"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Elise",
+    "trainerClass": "PKMN Ranger",
+    "timestamp": "https://www.youtube.com/watch?v=VezzWCWYFgw&t=6210",
+    "log": "logs/VezzWCWYFgw/t6210",
+    "pokemon": [
+      {
+        "species": "Golduck",
+        "sets": [
+          "Golduck-4"
+        ]
+      },
+      {
+        "species": "Floatzel",
+        "sets": [
+          "Floatzel-4"
+        ]
+      },
+      {
+        "species": "Victreebel",
+        "sets": [
+          "Victreebel-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Joachim",
+    "trainerClass": "Gentleman",
+    "timestamp": "https://www.youtube.com/watch?v=VezzWCWYFgw&t=6291",
+    "log": "logs/VezzWCWYFgw/t6291",
+    "pokemon": [
+      {
+        "species": "Articuno",
+        "sets": [
+          "Articuno-2"
+        ]
+      },
+      {
+        "species": "Latias",
+        "sets": [
+          "Latias-1",
+          "Latias-2",
+          "Latias-3",
+          "Latias-4"
+        ]
+      },
+      {
+        "species": "Regigigas",
+        "sets": [
+          "Regigigas-1",
+          "Regigigas-2",
+          "Regigigas-3",
+          "Regigigas-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Trista",
+    "trainerClass": "Idol",
+    "timestamp": "https://www.youtube.com/watch?v=VezzWCWYFgw&t=6342",
+    "log": "logs/VezzWCWYFgw/t6342",
+    "pokemon": [
+      {
+        "species": "Meganium",
+        "sets": [
+          "Meganium-3"
+        ]
+      },
+      {
+        "species": "Swampert",
+        "sets": [
+          "Swampert-1",
+          "Swampert-2",
+          "Swampert-4"
+        ]
+      },
+      {
+        "species": "Empoleon",
+        "sets": [
+          "Empoleon-1",
+          "Empoleon-2",
+          "Empoleon-3",
+          "Empoleon-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Zorya",
+    "trainerClass": "PKMN Breeder",
+    "timestamp": "https://www.youtube.com/watch?v=VezzWCWYFgw&t=6387",
+    "log": "logs/VezzWCWYFgw/t6387",
+    "pokemon": [
+      {
+        "species": "Probopass",
+        "sets": [
+          "Probopass-4"
+        ]
+      },
+      {
+        "species": "Milotic",
+        "sets": [
+          "Milotic-4"
+        ]
+      },
+      {
+        "species": "Gallade",
+        "sets": [
+          "Gallade-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Kegan",
+    "trainerClass": "Policeman",
+    "timestamp": "https://www.youtube.com/watch?v=VezzWCWYFgw&t=6504",
+    "log": "logs/VezzWCWYFgw/t6504",
+    "pokemon": [
+      {
+        "species": "Breloom",
+        "sets": [
+          "Breloom-3"
+        ]
+      },
+      {
+        "species": "Lucario",
+        "sets": [
+          "Lucario-2"
+        ]
+      },
+      {
+        "species": "Poliwrath",
+        "sets": [
+          "Poliwrath-1"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Irwin",
+    "trainerClass": "Scientist",
+    "timestamp": "https://www.youtube.com/watch?v=VezzWCWYFgw&t=6581",
+    "log": "logs/VezzWCWYFgw/t6581",
+    "pokemon": [
+      {
+        "species": "Staraptor",
+        "sets": [
+          "Staraptor-2"
+        ]
+      },
+      {
+        "species": "Swampert",
+        "sets": [
+          "Swampert-2"
+        ]
+      },
+      {
+        "species": "Dewgong",
+        "sets": [
+          "Dewgong-2"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Carly",
+    "trainerClass": "Cowgirl",
+    "timestamp": "https://www.youtube.com/watch?v=VezzWCWYFgw&t=6661",
+    "log": "logs/VezzWCWYFgw/t6661",
+    "pokemon": [
+      {
+        "species": "Hypno",
+        "sets": [
+          "Hypno-4"
+        ]
+      },
+      {
+        "species": "Shiftry",
+        "sets": [
+          "Shiftry-4"
+        ]
+      },
+      {
+        "species": "Slowking",
+        "sets": [
+          "Slowking-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Chester",
+    "trainerClass": "PI",
+    "timestamp": "https://www.youtube.com/watch?v=VezzWCWYFgw&t=6728",
+    "log": "logs/VezzWCWYFgw/t6728",
+    "pokemon": [
+      {
+        "species": "Donphan",
+        "sets": [
+          "Donphan-4"
+        ]
+      },
+      {
+        "species": "Lickilicky",
+        "sets": [
+          "Lickilicky-4"
+        ]
+      },
+      {
+        "species": "Dewgong",
+        "sets": [
+          "Dewgong-3"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Freddy",
+    "trainerClass": "Camper",
+    "timestamp": "https://www.youtube.com/watch?v=VezzWCWYFgw&t=6952",
+    "log": "logs/VezzWCWYFgw/t6952",
+    "pokemon": [
+      {
+        "species": "Weavile",
+        "sets": [
+          "Weavile-4"
+        ]
+      },
+      {
+        "species": "Garchomp",
+        "sets": [
+          "Garchomp-4"
+        ]
+      },
+      {
+        "species": "Espeon",
+        "sets": [
+          "Espeon-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Inga",
+    "trainerClass": "Picnicker",
+    "timestamp": "https://www.youtube.com/watch?v=VezzWCWYFgw&t=7024",
+    "log": "logs/VezzWCWYFgw/t7024",
+    "pokemon": [
+      {
+        "species": "Ampharos",
+        "sets": [
+          "Ampharos-4"
+        ]
+      },
+      {
+        "species": "Slaking",
+        "sets": [
+          "Slaking-4"
+        ]
+      },
+      {
+        "species": "Kingdra",
+        "sets": [
+          "Kingdra-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Ronni",
+    "trainerClass": "Black Belt",
+    "timestamp": "https://www.youtube.com/watch?v=VezzWCWYFgw&t=7106",
+    "log": "logs/VezzWCWYFgw/t7106",
+    "pokemon": [
+      {
+        "species": "Heracross",
+        "sets": [
+          "Heracross-2"
+        ]
+      },
+      {
+        "species": "Entei",
+        "sets": [
+          "Entei-1",
+          "Entei-2"
+        ]
+      },
+      {
+        "species": "Breloom",
+        "sets": [
+          "Breloom-2"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Denver",
+    "trainerClass": "Psychic",
+    "timestamp": "https://www.youtube.com/watch?v=VezzWCWYFgw&t=7176",
+    "log": "logs/VezzWCWYFgw/t7176",
+    "pokemon": [
+      {
+        "species": "Girafarig",
+        "sets": [
+          "Girafarig-2"
+        ]
+      },
+      {
+        "species": "Claydol",
+        "sets": [
+          "Claydol-1",
+          "Claydol-2",
+          "Claydol-3",
+          "Claydol-4"
+        ]
+      },
+      {
+        "species": "Metagross",
+        "sets": [
+          "Metagross-3"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Delaney",
+    "trainerClass": "Fisherman",
+    "timestamp": "https://www.youtube.com/watch?v=VezzWCWYFgw&t=7245",
+    "log": "logs/VezzWCWYFgw/t7245",
+    "pokemon": [
+      {
+        "species": "Walrein",
+        "sets": [
+          "Walrein-1"
+        ]
+      },
+      {
+        "species": "Gastrodon",
+        "sets": [
+          "Gastrodon-4"
+        ]
+      },
+      {
+        "species": "Poliwrath",
+        "sets": [
+          "Poliwrath-2"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Tyrell",
+    "trainerClass": "Worker",
+    "timestamp": "https://www.youtube.com/watch?v=VezzWCWYFgw&t=7337",
+    "log": "logs/VezzWCWYFgw/t7337",
+    "pokemon": [
+      {
+        "species": "Rhydon",
+        "sets": [
+          "Rhydon-2"
+        ]
+      },
+      {
+        "species": "Lucario",
+        "sets": [
+          "Lucario-3"
+        ]
+      },
+      {
+        "species": "Probopass",
+        "sets": [
+          "Probopass-1"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Charlie",
+    "trainerClass": "Ace Trainer",
+    "timestamp": "https://www.youtube.com/watch?v=VezzWCWYFgw&t=7535",
+    "log": "logs/VezzWCWYFgw/t7535",
+    "pokemon": [
+      {
+        "species": "Gyarados",
+        "sets": [
+          "Gyarados-4"
+        ]
+      },
+      {
+        "species": "Pinsir",
+        "sets": [
+          "Pinsir-4"
+        ]
+      },
+      {
+        "species": "Ursaring",
+        "sets": [
+          "Ursaring-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Daphne",
+    "trainerClass": "Ace Trainer",
+    "timestamp": "https://www.youtube.com/watch?v=VezzWCWYFgw&t=7634",
+    "log": "logs/VezzWCWYFgw/t7634",
+    "pokemon": [
+      {
+        "species": "Porygon2",
+        "sets": [
+          "Porygon2-4"
+        ]
+      },
+      {
+        "species": "Lickilicky",
+        "sets": [
+          "Lickilicky-4"
+        ]
+      },
+      {
+        "species": "Bronzong",
+        "sets": [
+          "Bronzong-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Sylvie",
+    "trainerClass": "Psychic",
+    "timestamp": "https://www.youtube.com/watch?v=VezzWCWYFgw&t=7717",
+    "log": "logs/VezzWCWYFgw/t7717",
+    "pokemon": [
+      {
+        "species": "Latias",
+        "sets": [
+          "Latias-2"
+        ]
+      },
+      {
+        "species": "Claydol",
+        "sets": [
+          "Claydol-1",
+          "Claydol-2",
+          "Claydol-3",
+          "Claydol-4"
+        ]
+      },
+      {
+        "species": "Medicham",
+        "sets": [
+          "Medicham-1"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Ronni",
+    "trainerClass": "Black Belt",
+    "timestamp": "https://www.youtube.com/watch?v=VezzWCWYFgw&t=7776",
+    "log": "logs/VezzWCWYFgw/t7776",
+    "pokemon": [
+      {
+        "species": "Lucario",
+        "sets": [
+          "Lucario-2"
+        ]
+      },
+      {
+        "species": "Breloom",
+        "sets": [
+          "Breloom-2"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Clive",
+    "trainerClass": "Cyclist",
+    "timestamp": "https://www.youtube.com/watch?v=VezzWCWYFgw&t=7839",
+    "log": "logs/VezzWCWYFgw/t7839",
+    "pokemon": [
+      {
+        "species": "Poliwrath",
+        "sets": [
+          "Poliwrath-2"
+        ]
+      },
+      {
+        "species": "Blaziken",
+        "sets": [
+          "Blaziken-4"
+        ]
+      },
+      {
+        "species": "Staraptor",
+        "sets": [
+          "Staraptor-1",
+          "Staraptor-2",
+          "Staraptor-3",
+          "Staraptor-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Keaton",
+    "trainerClass": "Fisherman",
+    "timestamp": "https://www.youtube.com/watch?v=VezzWCWYFgw&t=7903",
+    "log": "logs/VezzWCWYFgw/t7903",
+    "pokemon": [
+      {
+        "species": "Floatzel",
+        "sets": [
+          "Floatzel-1",
+          "Floatzel-2",
+          "Floatzel-3",
+          "Floatzel-4"
+        ]
+      },
+      {
+        "species": "Starmie",
+        "sets": [
+          "Starmie-1",
+          "Starmie-2",
+          "Starmie-3",
+          "Starmie-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Hugh",
+    "trainerClass": "Policeman",
+    "timestamp": "https://www.youtube.com/watch?v=VezzWCWYFgw&t=7961",
+    "log": "logs/VezzWCWYFgw/t7961",
+    "pokemon": [
+      {
+        "species": "Forretress",
+        "sets": [
+          "Forretress-2"
+        ]
+      },
+      {
+        "species": "Bastiodon",
+        "sets": [
+          "Bastiodon-1",
+          "Bastiodon-2",
+          "Bastiodon-3",
+          "Bastiodon-4"
+        ]
+      },
+      {
+        "species": "Empoleon",
+        "sets": [
+          "Empoleon-2",
+          "Empoleon-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Leslie",
+    "trainerClass": "Waitress",
+    "timestamp": "https://www.youtube.com/watch?v=VezzWCWYFgw&t=8009",
+    "log": "logs/VezzWCWYFgw/t8009",
+    "pokemon": [
+      {
+        "species": "Pinsir",
+        "sets": [
+          "Pinsir-2"
+        ]
+      },
+      {
+        "species": "Magnezone",
+        "sets": [
+          "Magnezone-2"
+        ]
+      },
+      {
+        "species": "Umbreon",
+        "sets": [
+          "Umbreon-2"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Elise",
+    "trainerClass": "PKMN Ranger",
+    "timestamp": "https://www.youtube.com/watch?v=J-XJbeAZKZs&t=51",
+    "log": "logs/J-XJbeAZKZs/t51",
+    "pokemon": [
+      {
+        "species": "Victreebel",
+        "sets": [
+          "Victreebel-4"
+        ]
+      },
+      {
+        "species": "Toxicroak",
+        "sets": [
+          "Toxicroak-4"
+        ]
+      },
+      {
+        "species": "Staraptor",
+        "sets": [
+          "Staraptor-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Austin",
+    "trainerClass": "Jogger",
+    "timestamp": "https://www.youtube.com/watch?v=J-XJbeAZKZs&t=125",
+    "log": "logs/J-XJbeAZKZs/t125",
+    "pokemon": [
+      {
+        "species": "Froslass",
+        "sets": [
+          "Froslass-3"
+        ]
+      },
+      {
+        "species": "Venusaur",
+        "sets": [
+          "Venusaur-3"
+        ]
+      },
+      {
+        "species": "Feraligatr",
+        "sets": [
+          "Feraligatr-3"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Berkley",
+    "trainerClass": "Psychic",
+    "timestamp": "https://www.youtube.com/watch?v=J-XJbeAZKZs&t=202",
+    "log": "logs/J-XJbeAZKZs/t202",
+    "pokemon": [
+      {
+        "species": "Latios",
+        "sets": [
+          "Latios-2"
+        ]
+      },
+      {
+        "species": "Claydol",
+        "sets": [
+          "Claydol-1",
+          "Claydol-2",
+          "Claydol-3",
+          "Claydol-4"
+        ]
+      },
+      {
+        "species": "Bronzong",
+        "sets": [
+          "Bronzong-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Thad",
+    "trainerClass": "Ace Trainer",
+    "timestamp": "https://www.youtube.com/watch?v=J-XJbeAZKZs&t=288",
+    "log": "logs/J-XJbeAZKZs/t288",
+    "pokemon": [
+      {
+        "species": "Abomasnow",
+        "sets": [
+          "Abomasnow-2"
+        ]
+      },
+      {
+        "species": "Glalie",
+        "sets": [
+          "Glalie-4"
+        ]
+      },
+      {
+        "species": "Articuno",
+        "sets": [
+          "Articuno-3",
+          "Articuno-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "River",
+    "trainerClass": "PI",
+    "timestamp": "https://www.youtube.com/watch?v=J-XJbeAZKZs&t=395",
+    "log": "logs/J-XJbeAZKZs/t395",
+    "pokemon": [
+      {
+        "species": "Bronzong",
+        "sets": [
+          "Bronzong-4"
+        ]
+      },
+      {
+        "species": "Whiscash",
+        "sets": [
+          "Whiscash-3"
+        ]
+      },
+      {
+        "species": "Drifblim",
+        "sets": [
+          "Drifblim-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Tyron",
+    "trainerClass": "PKMN Breeder",
+    "timestamp": "https://www.youtube.com/watch?v=J-XJbeAZKZs&t=517",
+    "log": "logs/J-XJbeAZKZs/t517",
+    "pokemon": [
+      {
+        "species": "Togekiss",
+        "sets": [
+          "Togekiss-4"
+        ]
+      },
+      {
+        "species": "Garchomp",
+        "sets": [
+          "Garchomp-4"
+        ]
+      },
+      {
+        "species": "Slaking",
+        "sets": [
+          "Slaking-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Sawyer",
+    "trainerClass": "Ace Trainer",
+    "timestamp": "https://www.youtube.com/watch?v=J-XJbeAZKZs&t=560",
+    "log": "logs/J-XJbeAZKZs/t560",
+    "pokemon": [
+      {
+        "species": "Entei",
+        "sets": [
+          "Entei-3"
+        ]
+      },
+      {
+        "species": "Regice",
+        "sets": [
+          "Regice-2"
+        ]
+      },
+      {
+        "species": "Raikou",
+        "sets": [
+          "Raikou-2"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Harvey",
+    "trainerClass": "Dragon Tamer",
+    "timestamp": "https://www.youtube.com/watch?v=J-XJbeAZKZs&t=633",
+    "log": "logs/J-XJbeAZKZs/t633",
+    "pokemon": [
+      {
+        "species": "Feraligatr",
+        "sets": [
+          "Feraligatr-3"
+        ]
+      },
+      {
+        "species": "Garchomp",
+        "sets": [
+          "Garchomp-1",
+          "Garchomp-2",
+          "Garchomp-3",
+          "Garchomp-4"
+        ]
+      },
+      {
+        "species": "Tyranitar",
+        "sets": [
+          "Tyranitar-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Sawyer",
+    "trainerClass": "Ace Trainer",
+    "timestamp": "https://www.youtube.com/watch?v=J-XJbeAZKZs&t=711",
+    "log": "logs/J-XJbeAZKZs/t711",
+    "pokemon": [
+      {
+        "species": "Latias",
+        "sets": [
+          "Latias-3"
+        ]
+      },
+      {
+        "species": "Regirock",
+        "sets": [
+          "Regirock-1",
+          "Regirock-2",
+          "Regirock-3",
+          "Regirock-4"
+        ]
+      },
+      {
+        "species": "Registeel",
+        "sets": [
+          "Registeel-3"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Darren",
+    "trainerClass": "Cameraman",
+    "timestamp": "https://www.youtube.com/watch?v=J-XJbeAZKZs&t=785",
+    "log": "logs/J-XJbeAZKZs/t785",
+    "pokemon": [
+      {
+        "species": "Starmie",
+        "sets": [
+          "Starmie-4"
+        ]
+      },
+      {
+        "species": "Metagross",
+        "sets": [
+          "Metagross-2"
+        ]
+      },
+      {
+        "species": "Medicham",
+        "sets": [
+          "Medicham-1",
+          "Medicham-2",
+          "Medicham-3",
+          "Medicham-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Geoff",
+    "trainerClass": "PKMN Ranger",
+    "timestamp": "https://www.youtube.com/watch?v=J-XJbeAZKZs&t=864",
+    "log": "logs/J-XJbeAZKZs/t864",
+    "pokemon": [
+      {
+        "species": "Regigigas",
+        "sets": [
+          "Regigigas-2"
+        ]
+      },
+      {
+        "species": "Suicune",
+        "sets": [
+          "Suicune-2"
+        ]
+      },
+      {
+        "species": "Entei",
+        "sets": [
+          "Entei-1"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "River",
+    "trainerClass": "PI",
+    "timestamp": "https://www.youtube.com/watch?v=J-XJbeAZKZs&t=917",
+    "log": "logs/J-XJbeAZKZs/t917",
+    "pokemon": [
+      {
+        "species": "Abomasnow",
+        "sets": [
+          "Abomasnow-2"
+        ]
+      },
+      {
+        "species": "Skuntank",
+        "sets": [
+          "Skuntank-4"
+        ]
+      },
+      {
+        "species": "Dewgong",
+        "sets": [
+          "Dewgong-3"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Nicolas",
+    "trainerClass": "Dragon Tamer",
+    "timestamp": "https://www.youtube.com/watch?v=J-XJbeAZKZs&t=1065",
+    "log": "logs/J-XJbeAZKZs/t1065",
+    "pokemon": [
+      {
+        "species": "Steelix",
+        "sets": [
+          "Steelix-2"
+        ]
+      },
+      {
+        "species": "Bastiodon",
+        "sets": [
+          "Bastiodon-4"
+        ]
+      },
+      {
+        "species": "Dragonite",
+        "sets": [
+          "Dragonite-2"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Fergus",
+    "trainerClass": "Black Belt",
+    "timestamp": "https://www.youtube.com/watch?v=J-XJbeAZKZs&t=1245",
+    "log": "logs/J-XJbeAZKZs/t1245",
+    "pokemon": [
+      {
+        "species": "Moltres",
+        "sets": [
+          "Moltres-1"
+        ]
+      },
+      {
+        "species": "Machamp",
+        "sets": [
+          "Machamp-2",
+          "Machamp-3",
+          "Machamp-4"
+        ]
+      },
+      {
+        "species": "Typhlosion",
+        "sets": [
+          "Typhlosion-2",
+          "Typhlosion-3",
+          "Typhlosion-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Karston",
+    "trainerClass": "Gentleman",
+    "timestamp": "https://www.youtube.com/watch?v=J-XJbeAZKZs&t=1303",
+    "log": "logs/J-XJbeAZKZs/t1303",
+    "pokemon": [
+      {
+        "species": "Scizor",
+        "sets": [
+          "Scizor-4"
+        ]
+      },
+      {
+        "species": "Heracross",
+        "sets": [
+          "Heracross-4"
+        ]
+      },
+      {
+        "species": "Vaporeon",
+        "sets": [
+          "Vaporeon-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Carlo",
+    "trainerClass": "Sailor",
+    "timestamp": "https://www.youtube.com/watch?v=J-XJbeAZKZs&t=1360",
+    "log": "logs/J-XJbeAZKZs/t1360",
+    "pokemon": [
+      {
+        "species": "Hariyama",
+        "sets": [
+          "Hariyama-2"
+        ]
+      },
+      {
+        "species": "Blaziken",
+        "sets": [
+          "Blaziken-1",
+          "Blaziken-2",
+          "Blaziken-3",
+          "Blaziken-4"
+        ]
+      },
+      {
+        "species": "Ludicolo",
+        "sets": [
+          "Ludicolo-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Elaine",
+    "trainerClass": "Reporter",
+    "timestamp": "https://www.youtube.com/watch?v=J-XJbeAZKZs&t=1433",
+    "log": "logs/J-XJbeAZKZs/t1433",
+    "pokemon": [
+      {
+        "species": "Medicham",
+        "sets": [
+          "Medicham-2"
+        ]
+      },
+      {
+        "species": "Hypno",
+        "sets": [
+          "Hypno-1",
+          "Hypno-2",
+          "Hypno-3",
+          "Hypno-4"
+        ]
+      },
+      {
+        "species": "Starmie",
+        "sets": [
+          "Starmie-1",
+          "Starmie-2",
+          "Starmie-3",
+          "Starmie-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Lew",
+    "trainerClass": "Ace Trainer",
+    "timestamp": "https://www.youtube.com/watch?v=J-XJbeAZKZs&t=1483",
+    "log": "logs/J-XJbeAZKZs/t1483",
+    "pokemon": [
+      {
+        "species": "Jynx",
+        "sets": [
+          "Jynx-2"
+        ]
+      },
+      {
+        "species": "Froslass",
+        "sets": [
+          "Froslass-3"
+        ]
+      },
+      {
+        "species": "Articuno",
+        "sets": [
+          "Articuno-2"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Vern",
+    "trainerClass": "Rancher",
+    "timestamp": "https://www.youtube.com/watch?v=J-XJbeAZKZs&t=1847",
+    "log": "logs/J-XJbeAZKZs/t1847",
+    "pokemon": [
+      {
+        "species": "Alakazam",
+        "sets": [
+          "Alakazam-4"
+        ]
+      },
+      {
+        "species": "Sceptile",
+        "sets": [
+          "Sceptile-4"
+        ]
+      },
+      {
+        "species": "Skarmory",
+        "sets": [
+          "Skarmory-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Fergus",
+    "trainerClass": "Black Belt",
+    "timestamp": "https://www.youtube.com/watch?v=J-XJbeAZKZs&t=1929",
+    "log": "logs/J-XJbeAZKZs/t1929",
+    "pokemon": [
+      {
+        "species": "Gallade",
+        "sets": [
+          "Gallade-2"
+        ]
+      },
+      {
+        "species": "Blaziken",
+        "sets": [
+          "Blaziken-3"
+        ]
+      },
+      {
+        "species": "Ninetales",
+        "sets": [
+          "Ninetales-3"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Daphne",
+    "trainerClass": "Ace Trainer",
+    "timestamp": "https://www.youtube.com/watch?v=J-XJbeAZKZs&t=1989",
+    "log": "logs/J-XJbeAZKZs/t1989",
+    "pokemon": [
+      {
+        "species": "Porygon2",
+        "sets": [
+          "Porygon2-4"
+        ]
+      },
+      {
+        "species": "Houndoom",
+        "sets": [
+          "Houndoom-4"
+        ]
+      },
+      {
+        "species": "Lucario",
+        "sets": [
+          "Lucario-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Ward",
+    "trainerClass": "Cyclist",
+    "timestamp": "https://www.youtube.com/watch?v=J-XJbeAZKZs&t=2075",
+    "log": "logs/J-XJbeAZKZs/t2075",
+    "pokemon": [
+      {
+        "species": "Staraptor",
+        "sets": [
+          "Staraptor-1"
+        ]
+      },
+      {
+        "species": "Infernape",
+        "sets": [
+          "Infernape-3"
+        ]
+      },
+      {
+        "species": "Articuno",
+        "sets": [
+          "Articuno-1",
+          "Articuno-2",
+          "Articuno-3",
+          "Articuno-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Ralph",
+    "trainerClass": "PI",
+    "timestamp": "https://www.youtube.com/watch?v=J-XJbeAZKZs&t=2137",
+    "log": "logs/J-XJbeAZKZs/t2137",
+    "pokemon": [
+      {
+        "species": "Muk",
+        "sets": [
+          "Muk-4"
+        ]
+      },
+      {
+        "species": "Bastiodon",
+        "sets": [
+          "Bastiodon-3"
+        ]
+      },
+      {
+        "species": "Claydol",
+        "sets": [
+          "Claydol-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Alfred",
+    "trainerClass": "Veteran",
+    "timestamp": "https://www.youtube.com/watch?v=J-XJbeAZKZs&t=2230",
+    "log": "logs/J-XJbeAZKZs/t2230",
+    "pokemon": [
+      {
+        "species": "Flareon",
+        "sets": [
+          "Flareon-3"
+        ]
+      },
+      {
+        "species": "Lucario",
+        "sets": [
+          "Lucario-3"
+        ]
+      },
+      {
+        "species": "Salamence",
+        "sets": [
+          "Salamence-3"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Kristi",
+    "trainerClass": "Idol",
+    "timestamp": "https://www.youtube.com/watch?v=J-XJbeAZKZs&t=2348",
+    "log": "logs/J-XJbeAZKZs/t2348",
+    "pokemon": [
+      {
+        "species": "Sceptile",
+        "sets": [
+          "Sceptile-4"
+        ]
+      },
+      {
+        "species": "Torterra",
+        "sets": [
+          "Torterra-1"
+        ]
+      },
+      {
+        "species": "Charizard",
+        "sets": [
+          "Charizard-1",
+          "Charizard-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Roget",
+    "trainerClass": "Guitarist",
+    "timestamp": "https://www.youtube.com/watch?v=J-XJbeAZKZs&t=2410",
+    "log": "logs/J-XJbeAZKZs/t2410",
+    "pokemon": [
+      {
+        "species": "Mismagius",
+        "sets": [
+          "Mismagius-1"
+        ]
+      },
+      {
+        "species": "Ampharos",
+        "sets": [
+          "Ampharos-1",
+          "Ampharos-2",
+          "Ampharos-3",
+          "Ampharos-4"
+        ]
+      },
+      {
+        "species": "Electrode",
+        "sets": [
+          "Electrode-1",
+          "Electrode-2",
+          "Electrode-3",
+          "Electrode-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Vanita",
+    "trainerClass": "Cyclist",
+    "timestamp": "https://www.youtube.com/watch?v=J-XJbeAZKZs&t=2627",
+    "log": "logs/J-XJbeAZKZs/t2627",
+    "pokemon": [
+      {
+        "species": "Medicham",
+        "sets": [
+          "Medicham-1"
+        ]
+      },
+      {
+        "species": "Staraptor",
+        "sets": [
+          "Staraptor-1",
+          "Staraptor-2",
+          "Staraptor-3",
+          "Staraptor-4"
+        ]
+      },
+      {
+        "species": "Moltres",
+        "sets": [
+          "Moltres-2"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Katie",
+    "trainerClass": "Reporter",
+    "timestamp": "https://www.youtube.com/watch?v=J-XJbeAZKZs&t=2692",
+    "log": "logs/J-XJbeAZKZs/t2692",
+    "pokemon": [
+      {
+        "species": "Jynx",
+        "sets": [
+          "Jynx-2"
+        ]
+      },
+      {
+        "species": "Metagross",
+        "sets": [
+          "Metagross-2"
+        ]
+      },
+      {
+        "species": "Exeggutor",
+        "sets": [
+          "Exeggutor-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Enzo",
+    "trainerClass": "Clown",
+    "timestamp": "https://www.youtube.com/watch?v=J-XJbeAZKZs&t=3367",
+    "log": "logs/J-XJbeAZKZs/t3367",
+    "pokemon": [
+      {
+        "species": "Jynx",
+        "sets": [
+          "Jynx-1",
+          "Jynx-2"
+        ]
+      },
+      {
+        "species": "Claydol",
+        "sets": [
+          "Claydol-1",
+          "Claydol-2",
+          "Claydol-3",
+          "Claydol-4"
+        ]
+      },
+      {
+        "species": "Starmie",
+        "sets": [
+          "Starmie-1",
+          "Starmie-2",
+          "Starmie-3",
+          "Starmie-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Freddy",
+    "trainerClass": "Camper",
+    "timestamp": "https://www.youtube.com/watch?v=J-XJbeAZKZs&t=3514",
+    "log": "logs/J-XJbeAZKZs/t3514",
+    "pokemon": [
+      {
+        "species": "Bronzong",
+        "sets": [
+          "Bronzong-4"
+        ]
+      },
+      {
+        "species": "Pinsir",
+        "sets": [
+          "Pinsir-4"
+        ]
+      },
+      {
+        "species": "Starmie",
+        "sets": [
+          "Starmie-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Karston",
+    "trainerClass": "Gentleman",
+    "timestamp": "https://www.youtube.com/watch?v=J-XJbeAZKZs&t=3561",
+    "log": "logs/J-XJbeAZKZs/t3561",
+    "pokemon": [
+      {
+        "species": "Ninetales",
+        "sets": [
+          "Ninetales-4"
+        ]
+      },
+      {
+        "species": "Gliscor",
+        "sets": [
+          "Gliscor-4"
+        ]
+      },
+      {
+        "species": "Lapras",
+        "sets": [
+          "Lapras-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Fergus",
+    "trainerClass": "Black Belt",
+    "timestamp": "https://www.youtube.com/watch?v=J-XJbeAZKZs&t=3691",
+    "log": "logs/J-XJbeAZKZs/t3691",
+    "pokemon": [
+      {
+        "species": "Blaziken",
+        "sets": [
+          "Blaziken-4"
+        ]
+      },
+      {
+        "species": "Charizard",
+        "sets": [
+          "Charizard-2",
+          "Charizard-3",
+          "Charizard-4"
+        ]
+      },
+      {
+        "species": "Infernape",
+        "sets": [
+          "Infernape-2",
+          "Infernape-3",
+          "Infernape-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Boris",
+    "trainerClass": "Rancher",
+    "timestamp": "https://www.youtube.com/watch?v=J-XJbeAZKZs&t=3755",
+    "log": "logs/J-XJbeAZKZs/t3755",
+    "pokemon": [
+      {
+        "species": "Infernape",
+        "sets": [
+          "Infernape-4"
+        ]
+      },
+      {
+        "species": "Froslass",
+        "sets": [
+          "Froslass-4"
+        ]
+      },
+      {
+        "species": "Mismagius",
+        "sets": [
+          "Mismagius-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Ronni",
+    "trainerClass": "Black Belt",
+    "timestamp": "https://www.youtube.com/watch?v=J-XJbeAZKZs&t=3811",
+    "log": "logs/J-XJbeAZKZs/t3811",
+    "pokemon": [
+      {
+        "species": "Charizard",
+        "sets": [
+          "Charizard-4"
+        ]
+      },
+      {
+        "species": "Entei",
+        "sets": [
+          "Entei-1",
+          "Entei-2",
+          "Entei-3",
+          "Entei-4"
+        ]
+      },
+      {
+        "species": "Lucario",
+        "sets": [
+          "Lucario-2"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Andre",
+    "trainerClass": "Camper",
+    "timestamp": "https://www.youtube.com/watch?v=J-XJbeAZKZs&t=3882",
+    "log": "logs/J-XJbeAZKZs/t3882",
+    "pokemon": [
+      {
+        "species": "Exeggutor",
+        "sets": [
+          "Exeggutor-4"
+        ]
+      },
+      {
+        "species": "Donphan",
+        "sets": [
+          "Donphan-4"
+        ]
+      },
+      {
+        "species": "Gardevoir",
+        "sets": [
+          "Gardevoir-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Elaine",
+    "trainerClass": "Reporter",
+    "timestamp": "https://www.youtube.com/watch?v=J-XJbeAZKZs&t=3940",
+    "log": "logs/J-XJbeAZKZs/t3940",
+    "pokemon": [
+      {
+        "species": "Electrode",
+        "sets": [
+          "Electrode-3"
+        ]
+      },
+      {
+        "species": "Jolteon",
+        "sets": [
+          "Jolteon-1",
+          "Jolteon-2",
+          "Jolteon-3",
+          "Jolteon-4"
+        ]
+      },
+      {
+        "species": "Gallade",
+        "sets": [
+          "Gallade-3"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Boris",
+    "trainerClass": "Rancher",
+    "timestamp": "https://www.youtube.com/watch?v=J-XJbeAZKZs&t=3987",
+    "log": "logs/J-XJbeAZKZs/t3987",
+    "pokemon": [
+      {
+        "species": "Feraligatr",
+        "sets": [
+          "Feraligatr-4"
+        ]
+      },
+      {
+        "species": "Nidoking",
+        "sets": [
+          "Nidoking-4"
+        ]
+      },
+      {
+        "species": "Electrode",
+        "sets": [
+          "Electrode-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Lyle",
+    "trainerClass": "Hiker",
+    "timestamp": "https://www.youtube.com/watch?v=J-XJbeAZKZs&t=4081",
+    "log": "logs/J-XJbeAZKZs/t4081",
+    "pokemon": [
+      {
+        "species": "Steelix",
+        "sets": [
+          "Steelix-4"
+        ]
+      },
+      {
+        "species": "Dugtrio",
+        "sets": [
+          "Dugtrio-1",
+          "Dugtrio-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Nicolas",
+    "trainerClass": "Dragon Tamer",
+    "timestamp": "https://www.youtube.com/watch?v=J-XJbeAZKZs&t=4151",
+    "log": "logs/J-XJbeAZKZs/t4151",
+    "pokemon": [
+      {
+        "species": "Sceptile",
+        "sets": [
+          "Sceptile-2"
+        ]
+      },
+      {
+        "species": "Aggron",
+        "sets": [
+          "Aggron-1",
+          "Aggron-2",
+          "Aggron-3",
+          "Aggron-4"
+        ]
+      },
+      {
+        "species": "Dragonite",
+        "sets": [
+          "Dragonite-1"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Frank",
+    "trainerClass": "Clown",
+    "timestamp": "https://www.youtube.com/watch?v=J-XJbeAZKZs&t=4230",
+    "log": "logs/J-XJbeAZKZs/t4230",
+    "pokemon": [
+      {
+        "species": "Alakazam",
+        "sets": [
+          "Alakazam-3"
+        ]
+      },
+      {
+        "species": "Hypno",
+        "sets": [
+          "Hypno-1",
+          "Hypno-2",
+          "Hypno-3",
+          "Hypno-4"
+        ]
+      },
+      {
+        "species": "Mismagius",
+        "sets": [
+          "Mismagius-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Pandora",
+    "trainerClass": "Pokéfan",
+    "timestamp": "https://www.youtube.com/watch?v=J-XJbeAZKZs&t=4316",
+    "log": "logs/J-XJbeAZKZs/t4316",
+    "pokemon": [
+      {
+        "species": "Golduck",
+        "sets": [
+          "Golduck-4"
+        ]
+      },
+      {
+        "species": "Floatzel",
+        "sets": [
+          "Floatzel-4"
+        ]
+      },
+      {
+        "species": "Victreebel",
+        "sets": [
+          "Victreebel-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Janice",
+    "trainerClass": "Socialite",
+    "timestamp": "https://www.youtube.com/watch?v=J-XJbeAZKZs&t=4376",
+    "log": "logs/J-XJbeAZKZs/t4376",
+    "pokemon": [
+      {
+        "species": "Mismagius",
+        "sets": [
+          "Mismagius-3"
+        ]
+      },
+      {
+        "species": "Manectric",
+        "sets": [
+          "Manectric-3"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Fergus",
+    "trainerClass": "Black Belt",
+    "timestamp": "https://www.youtube.com/watch?v=J-XJbeAZKZs&t=4562",
+    "log": "logs/J-XJbeAZKZs/t4562",
+    "pokemon": [
+      {
+        "species": "Heracross",
+        "sets": [
+          "Heracross-4"
+        ]
+      },
+      {
+        "species": "Infernape",
+        "sets": [
+          "Infernape-3"
+        ]
+      },
+      {
+        "species": "Lucario",
+        "sets": [
+          "Lucario-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Kathy",
+    "trainerClass": "Waitress",
+    "timestamp": "https://www.youtube.com/watch?v=J-XJbeAZKZs&t=4647",
+    "log": "logs/J-XJbeAZKZs/t4647",
+    "pokemon": [
+      {
+        "species": "Sceptile",
+        "sets": [
+          "Sceptile-2"
+        ]
+      },
+      {
+        "species": "Rhydon",
+        "sets": [
+          "Rhydon-2"
+        ]
+      },
+      {
+        "species": "Charizard",
+        "sets": [
+          "Charizard-2"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Leslie",
+    "trainerClass": "Waitress",
+    "timestamp": "https://www.youtube.com/watch?v=J-XJbeAZKZs&t=4744",
+    "log": "logs/J-XJbeAZKZs/t4744",
+    "pokemon": [
+      {
+        "species": "Tangrowth",
+        "sets": [
+          "Tangrowth-2"
+        ]
+      },
+      {
+        "species": "Steelix",
+        "sets": [
+          "Steelix-2"
+        ]
+      },
+      {
+        "species": "Togekiss",
+        "sets": [
+          "Togekiss-2"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Chester",
+    "trainerClass": "PI",
+    "timestamp": "https://www.youtube.com/watch?v=J-XJbeAZKZs&t=4828",
+    "log": "logs/J-XJbeAZKZs/t4828",
+    "pokemon": [
+      {
+        "species": "Dugtrio",
+        "sets": [
+          "Dugtrio-3"
+        ]
+      },
+      {
+        "species": "Walrein",
+        "sets": [
+          "Walrein-3"
+        ]
+      },
+      {
+        "species": "Electrode",
+        "sets": [
+          "Electrode-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Warren",
+    "trainerClass": "Waiter",
+    "timestamp": "https://www.youtube.com/watch?v=J-XJbeAZKZs&t=4935",
+    "log": "logs/J-XJbeAZKZs/t4935",
+    "pokemon": [
+      {
+        "species": "Nidoking",
+        "sets": [
+          "Nidoking-2"
+        ]
+      },
+      {
+        "species": "Forretress",
+        "sets": [
+          "Forretress-2"
+        ]
+      },
+      {
+        "species": "Charizard",
+        "sets": [
+          "Charizard-2"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Conway",
+    "trainerClass": "PI",
+    "timestamp": "https://www.youtube.com/watch?v=J-XJbeAZKZs&t=5142",
+    "log": "logs/J-XJbeAZKZs/t5142",
+    "pokemon": [
+      {
+        "species": "Walrein",
+        "sets": [
+          "Walrein-3"
+        ]
+      },
+      {
+        "species": "Muk",
+        "sets": [
+          "Muk-4"
+        ]
+      },
+      {
+        "species": "Articuno",
+        "sets": [
+          "Articuno-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Geoff",
+    "trainerClass": "PKMN Ranger",
+    "timestamp": "https://www.youtube.com/watch?v=J-XJbeAZKZs&t=5239",
+    "log": "logs/J-XJbeAZKZs/t5239",
+    "pokemon": [
+      {
+        "species": "Moltres",
+        "sets": [
+          "Moltres-3"
+        ]
+      },
+      {
+        "species": "Entei",
+        "sets": [
+          "Entei-3"
+        ]
+      },
+      {
+        "species": "Zapdos",
+        "sets": [
+          "Zapdos-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Ward",
+    "trainerClass": "Cyclist",
+    "timestamp": "https://www.youtube.com/watch?v=J-XJbeAZKZs&t=5640",
+    "log": "logs/J-XJbeAZKZs/t5640",
+    "pokemon": [
+      {
+        "species": "Altaria",
+        "sets": [
+          "Altaria-2"
+        ]
+      },
+      {
+        "species": "Heracross",
+        "sets": [
+          "Heracross-4"
+        ]
+      },
+      {
+        "species": "Lucario",
+        "sets": [
+          "Lucario-2"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Becky",
+    "trainerClass": "Beauty",
+    "timestamp": "https://www.youtube.com/watch?v=J-XJbeAZKZs&t=5811",
+    "log": "logs/J-XJbeAZKZs/t5811",
+    "pokemon": [
+      {
+        "species": "Muk",
+        "sets": [
+          "Muk-3"
+        ]
+      },
+      {
+        "species": "Dugtrio",
+        "sets": [
+          "Dugtrio-3"
+        ]
+      },
+      {
+        "species": "Glalie",
+        "sets": [
+          "Glalie-3"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Freddy",
+    "trainerClass": "Camper",
+    "timestamp": "https://www.youtube.com/watch?v=J-XJbeAZKZs&t=5893",
+    "log": "logs/J-XJbeAZKZs/t5893",
+    "pokemon": [
+      {
+        "species": "Jolteon",
+        "sets": [
+          "Jolteon-4"
+        ]
+      },
+      {
+        "species": "Claydol",
+        "sets": [
+          "Claydol-4"
+        ]
+      },
+      {
+        "species": "Blissey",
+        "sets": [
+          "Blissey-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Chloe",
+    "trainerClass": "Ace Trainer",
+    "timestamp": "https://www.youtube.com/watch?v=J-XJbeAZKZs&t=5975",
+    "log": "logs/J-XJbeAZKZs/t5975",
+    "pokemon": [
+      {
+        "species": "Regice",
+        "sets": [
+          "Regice-4"
+        ]
+      },
+      {
+        "species": "Latias",
+        "sets": [
+          "Latias-1",
+          "Latias-2",
+          "Latias-3",
+          "Latias-4"
+        ]
+      },
+      {
+        "species": "Zapdos",
+        "sets": [
+          "Zapdos-1"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Angie",
+    "trainerClass": "Parasol Lady",
+    "timestamp": "https://www.youtube.com/watch?v=J-XJbeAZKZs&t=6083",
+    "log": "logs/J-XJbeAZKZs/t6083",
+    "pokemon": [
+      {
+        "species": "Rotom",
+        "sets": [
+          "Rotom-2"
+        ]
+      },
+      {
+        "species": "Sealeo",
+        "sets": [
+          "Sealeo-2"
+        ]
+      },
+      {
+        "species": "Shelgon",
+        "sets": [
+          "Shelgon-2"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Hilda",
+    "trainerClass": "Cyclist",
+    "timestamp": "https://www.youtube.com/watch?v=J-XJbeAZKZs&t=6147",
+    "log": "logs/J-XJbeAZKZs/t6147",
+    "pokemon": [
+      {
+        "species": "Aerodactyl",
+        "sets": [
+          "Aerodactyl-4"
+        ]
+      },
+      {
+        "species": "Medicham",
+        "sets": [
+          "Medicham-1",
+          "Medicham-2",
+          "Medicham-3",
+          "Medicham-4"
+        ]
+      },
+      {
+        "species": "Blaziken",
+        "sets": [
+          "Blaziken-2"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "River",
+    "trainerClass": "PI",
+    "timestamp": "https://www.youtube.com/watch?v=J-XJbeAZKZs&t=6212",
+    "log": "logs/J-XJbeAZKZs/t6212",
+    "pokemon": [
+      {
+        "species": "Walrein",
+        "sets": [
+          "Walrein-3"
+        ]
+      },
+      {
+        "species": "Gastrodon",
+        "sets": [
+          "Gastrodon-3"
+        ]
+      },
+      {
+        "species": "Shiftry",
+        "sets": [
+          "Shiftry-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Geoff",
+    "trainerClass": "PKMN Ranger",
+    "timestamp": "https://www.youtube.com/watch?v=HaJ-1ZaDWcE&t=66",
+    "log": "logs/HaJ-1ZaDWcE/t66",
+    "pokemon": [
+      {
+        "species": "Zapdos",
+        "sets": [
+          "Zapdos-1"
+        ]
+      },
+      {
+        "species": "Moltres",
+        "sets": [
+          "Moltres-3"
+        ]
+      },
+      {
+        "species": "Latias",
+        "sets": [
+          "Latias-1",
+          "Latias-2",
+          "Latias-3",
+          "Latias-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Cecil",
+    "trainerClass": "Guitarist",
+    "timestamp": "https://www.youtube.com/watch?v=HaJ-1ZaDWcE&t=131",
+    "log": "logs/HaJ-1ZaDWcE/t131",
+    "pokemon": [
+      {
+        "species": "Bronzong",
+        "sets": [
+          "Bronzong-4"
+        ]
+      },
+      {
+        "species": "Honchkrow",
+        "sets": [
+          "Honchkrow-4"
+        ]
+      },
+      {
+        "species": "Houndoom",
+        "sets": [
+          "Houndoom-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Nissa",
+    "trainerClass": "Idol",
+    "timestamp": "https://www.youtube.com/watch?v=HaJ-1ZaDWcE&t=213",
+    "log": "logs/HaJ-1ZaDWcE/t213",
+    "pokemon": [
+      {
+        "species": "Jolteon",
+        "sets": [
+          "Jolteon-1"
+        ]
+      },
+      {
+        "species": "Espeon",
+        "sets": [
+          "Espeon-3"
+        ]
+      },
+      {
+        "species": "Glaceon",
+        "sets": [
+          "Glaceon-1",
+          "Glaceon-2",
+          "Glaceon-3",
+          "Glaceon-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Tyrell",
+    "trainerClass": "Worker",
+    "timestamp": "https://www.youtube.com/watch?v=HaJ-1ZaDWcE&t=285",
+    "log": "logs/HaJ-1ZaDWcE/t285",
+    "pokemon": [
+      {
+        "species": "Toxicroak",
+        "sets": [
+          "Toxicroak-4"
+        ]
+      },
+      {
+        "species": "Heracross",
+        "sets": [
+          "Heracross-1",
+          "Heracross-3",
+          "Heracross-4"
+        ]
+      },
+      {
+        "species": "Medicham",
+        "sets": [
+          "Medicham-2"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Glen",
+    "trainerClass": "Hiker",
+    "timestamp": "https://www.youtube.com/watch?v=HaJ-1ZaDWcE&t=340",
+    "log": "logs/HaJ-1ZaDWcE/t340",
+    "pokemon": [
+      {
+        "species": "Nidoking",
+        "sets": [
+          "Nidoking-3"
+        ]
+      },
+      {
+        "species": "Dugtrio",
+        "sets": [
+          "Dugtrio-1",
+          "Dugtrio-2",
+          "Dugtrio-3",
+          "Dugtrio-4"
+        ]
+      },
+      {
+        "species": "Steelix",
+        "sets": [
+          "Steelix-1",
+          "Steelix-2",
+          "Steelix-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Mariane",
+    "trainerClass": "Battle Girl",
+    "timestamp": "https://www.youtube.com/watch?v=HaJ-1ZaDWcE&t=499",
+    "log": "logs/HaJ-1ZaDWcE/t499",
+    "pokemon": [
+      {
+        "species": "Infernape",
+        "sets": [
+          "Infernape-2"
+        ]
+      },
+      {
+        "species": "Rapidash",
+        "sets": [
+          "Rapidash-2",
+          "Rapidash-3",
+          "Rapidash-4"
+        ]
+      },
+      {
+        "species": "Medicham",
+        "sets": [
+          "Medicham-2",
+          "Medicham-3",
+          "Medicham-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Helene",
+    "trainerClass": "Idol",
+    "timestamp": "https://www.youtube.com/watch?v=HaJ-1ZaDWcE&t=556",
+    "log": "logs/HaJ-1ZaDWcE/t556",
+    "pokemon": [
+      {
+        "species": "Lopunny",
+        "sets": [
+          "Lopunny-4"
+        ]
+      },
+      {
+        "species": "Togekiss",
+        "sets": [
+          "Togekiss-4"
+        ]
+      },
+      {
+        "species": "Exploud",
+        "sets": [
+          "Exploud-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Fergus",
+    "trainerClass": "Black Belt",
+    "timestamp": "https://www.youtube.com/watch?v=HaJ-1ZaDWcE&t=627",
+    "log": "logs/HaJ-1ZaDWcE/t627",
+    "pokemon": [
+      {
+        "species": "Toxicroak",
+        "sets": [
+          "Toxicroak-3"
+        ]
+      },
+      {
+        "species": "Poliwrath",
+        "sets": [
+          "Poliwrath-3"
+        ]
+      },
+      {
+        "species": "Moltres",
+        "sets": [
+          "Moltres-1"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Antonia",
+    "trainerClass": "PKMN Breeder",
+    "timestamp": "https://www.youtube.com/watch?v=HaJ-1ZaDWcE&t=684",
+    "log": "logs/HaJ-1ZaDWcE/t684",
+    "pokemon": [
+      {
+        "species": "Flareon",
+        "sets": [
+          "Flareon-4"
+        ]
+      },
+      {
+        "species": "Gallade",
+        "sets": [
+          "Gallade-4"
+        ]
+      },
+      {
+        "species": "Blissey",
+        "sets": [
+          "Blissey-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Turner",
+    "trainerClass": "Pokéfan",
+    "timestamp": "https://www.youtube.com/watch?v=HaJ-1ZaDWcE&t=772",
+    "log": "logs/HaJ-1ZaDWcE/t772",
+    "pokemon": [
+      {
+        "species": "Manectric",
+        "sets": [
+          "Manectric-4"
+        ]
+      },
+      {
+        "species": "Gastrodon",
+        "sets": [
+          "Gastrodon-4"
+        ]
+      },
+      {
+        "species": "Alakazam",
+        "sets": [
+          "Alakazam-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Irene",
+    "trainerClass": "Psychic",
+    "timestamp": "https://www.youtube.com/watch?v=HaJ-1ZaDWcE&t=813",
+    "log": "logs/HaJ-1ZaDWcE/t813",
+    "pokemon": [
+      {
+        "species": "Latios",
+        "sets": [
+          "Latios-4"
+        ]
+      },
+      {
+        "species": "Claydol",
+        "sets": [
+          "Claydol-1",
+          "Claydol-2",
+          "Claydol-3",
+          "Claydol-4"
+        ]
+      },
+      {
+        "species": "Girafarig",
+        "sets": [
+          "Girafarig-2"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Isadore",
+    "trainerClass": "Ruin Maniac",
+    "timestamp": "https://www.youtube.com/watch?v=HaJ-1ZaDWcE&t=872",
+    "log": "logs/HaJ-1ZaDWcE/t872",
+    "pokemon": [
+      {
+        "species": "Sudowoodo",
+        "sets": [
+          "Sudowoodo-2"
+        ]
+      },
+      {
+        "species": "Tyranitar",
+        "sets": [
+          "Tyranitar-4"
+        ]
+      },
+      {
+        "species": "Magnezone",
+        "sets": [
+          "Magnezone-3"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Trista",
+    "trainerClass": "Idol",
+    "timestamp": "https://www.youtube.com/watch?v=HaJ-1ZaDWcE&t=1283",
+    "log": "logs/HaJ-1ZaDWcE/t1283",
+    "pokemon": [
+      {
+        "species": "Sceptile",
+        "sets": [
+          "Sceptile-3"
+        ]
+      },
+      {
+        "species": "Infernape",
+        "sets": [
+          "Infernape-4"
+        ]
+      },
+      {
+        "species": "Charizard",
+        "sets": [
+          "Charizard-1",
+          "Charizard-2",
+          "Charizard-3",
+          "Charizard-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Lew",
+    "trainerClass": "Ace Trainer",
+    "timestamp": "https://www.youtube.com/watch?v=HaJ-1ZaDWcE&t=1332",
+    "log": "logs/HaJ-1ZaDWcE/t1332",
+    "pokemon": [
+      {
+        "species": "Abomasnow",
+        "sets": [
+          "Abomasnow-2"
+        ]
+      },
+      {
+        "species": "Jynx",
+        "sets": [
+          "Jynx-1",
+          "Jynx-2",
+          "Jynx-3",
+          "Jynx-4"
+        ]
+      },
+      {
+        "species": "Regice",
+        "sets": [
+          "Regice-3"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Tobias",
+    "trainerClass": "Guitarist",
+    "timestamp": "https://www.youtube.com/watch?v=HaJ-1ZaDWcE&t=1474",
+    "log": "logs/HaJ-1ZaDWcE/t1474",
+    "pokemon": [
+      {
+        "species": "Heracross",
+        "sets": [
+          "Heracross-4"
+        ]
+      },
+      {
+        "species": "Machamp",
+        "sets": [
+          "Machamp-4"
+        ]
+      },
+      {
+        "species": "Honchkrow",
+        "sets": [
+          "Honchkrow-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Andre",
+    "trainerClass": "Camper",
+    "timestamp": "https://www.youtube.com/watch?v=HaJ-1ZaDWcE&t=1540",
+    "log": "logs/HaJ-1ZaDWcE/t1540",
+    "pokemon": [
+      {
+        "species": "Gyarados",
+        "sets": [
+          "Gyarados-4"
+        ]
+      },
+      {
+        "species": "Weavile",
+        "sets": [
+          "Weavile-4"
+        ]
+      },
+      {
+        "species": "Houndoom",
+        "sets": [
+          "Houndoom-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Leroy",
+    "trainerClass": "Collector",
+    "timestamp": "https://www.youtube.com/watch?v=HaJ-1ZaDWcE&t=1616",
+    "log": "logs/HaJ-1ZaDWcE/t1616",
+    "pokemon": [
+      {
+        "species": "Drifblim",
+        "sets": [
+          "Drifblim-1"
+        ]
+      },
+      {
+        "species": "Torterra",
+        "sets": [
+          "Torterra-1"
+        ]
+      },
+      {
+        "species": "Ludicolo",
+        "sets": [
+          "Ludicolo-1"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Kristi",
+    "trainerClass": "Idol",
+    "timestamp": "https://www.youtube.com/watch?v=HaJ-1ZaDWcE&t=1741",
+    "log": "logs/HaJ-1ZaDWcE/t1741",
+    "pokemon": [
+      {
+        "species": "Swampert",
+        "sets": [
+          "Swampert-4"
+        ]
+      },
+      {
+        "species": "Feraligatr",
+        "sets": [
+          "Feraligatr-1",
+          "Feraligatr-2",
+          "Feraligatr-3",
+          "Feraligatr-4"
+        ]
+      },
+      {
+        "species": "Blastoise",
+        "sets": [
+          "Blastoise-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Thad",
+    "trainerClass": "Ace Trainer",
+    "timestamp": "https://www.youtube.com/watch?v=HaJ-1ZaDWcE&t=1804",
+    "log": "logs/HaJ-1ZaDWcE/t1804",
+    "pokemon": [
+      {
+        "species": "Mamoswine",
+        "sets": [
+          "Mamoswine-4"
+        ]
+      },
+      {
+        "species": "Lapras",
+        "sets": [
+          "Lapras-3"
+        ]
+      },
+      {
+        "species": "Jynx",
+        "sets": [
+          "Jynx-1",
+          "Jynx-2",
+          "Jynx-3",
+          "Jynx-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Roget",
+    "trainerClass": "Guitarist",
+    "timestamp": "https://www.youtube.com/watch?v=HaJ-1ZaDWcE&t=2366",
+    "log": "logs/HaJ-1ZaDWcE/t2366",
+    "pokemon": [
+      {
+        "species": "Luxray",
+        "sets": [
+          "Luxray-2"
+        ]
+      },
+      {
+        "species": "Raichu",
+        "sets": [
+          "Raichu-1",
+          "Raichu-2",
+          "Raichu-3",
+          "Raichu-4"
+        ]
+      },
+      {
+        "species": "Manectric",
+        "sets": [
+          "Manectric-1",
+          "Manectric-3"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Denver",
+    "trainerClass": "Psychic",
+    "timestamp": "https://www.youtube.com/watch?v=HaJ-1ZaDWcE&t=2429",
+    "log": "logs/HaJ-1ZaDWcE/t2429",
+    "pokemon": [
+      {
+        "species": "Slowking",
+        "sets": [
+          "Slowking-1"
+        ]
+      },
+      {
+        "species": "Bronzong",
+        "sets": [
+          "Bronzong-4"
+        ]
+      },
+      {
+        "species": "Cresselia",
+        "sets": [
+          "Cresselia-2"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Berkley",
+    "trainerClass": "Psychic",
+    "timestamp": "https://www.youtube.com/watch?v=HaJ-1ZaDWcE&t=2521",
+    "log": "logs/HaJ-1ZaDWcE/t2521",
+    "pokemon": [
+      {
+        "species": "Medicham",
+        "sets": [
+          "Medicham-1"
+        ]
+      },
+      {
+        "species": "Latias",
+        "sets": [
+          "Latias-1",
+          "Latias-2",
+          "Latias-3",
+          "Latias-4"
+        ]
+      },
+      {
+        "species": "Exeggutor",
+        "sets": [
+          "Exeggutor-1",
+          "Exeggutor-2",
+          "Exeggutor-3",
+          "Exeggutor-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Alfred",
+    "trainerClass": "Veteran",
+    "timestamp": "https://www.youtube.com/watch?v=HaJ-1ZaDWcE&t=2580",
+    "log": "logs/HaJ-1ZaDWcE/t2580",
+    "pokemon": [
+      {
+        "species": "Claydol",
+        "sets": [
+          "Claydol-3"
+        ]
+      },
+      {
+        "species": "Ninetales",
+        "sets": [
+          "Ninetales-3"
+        ]
+      },
+      {
+        "species": "Ursaring",
+        "sets": [
+          "Ursaring-3"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Newman",
+    "trainerClass": "Collector",
+    "timestamp": "https://www.youtube.com/watch?v=HaJ-1ZaDWcE&t=2748",
+    "log": "logs/HaJ-1ZaDWcE/t2748",
+    "pokemon": [
+      {
+        "species": "Ursaring",
+        "sets": [
+          "Ursaring-1"
+        ]
+      },
+      {
+        "species": "Walrein",
+        "sets": [
+          "Walrein-1"
+        ]
+      },
+      {
+        "species": "Tangrowth",
+        "sets": [
+          "Tangrowth-1"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Becky",
+    "trainerClass": "Beauty",
+    "timestamp": "https://www.youtube.com/watch?v=HaJ-1ZaDWcE&t=2803",
+    "log": "logs/HaJ-1ZaDWcE/t2803",
+    "pokemon": [
+      {
+        "species": "Skarmory",
+        "sets": [
+          "Skarmory-3"
+        ]
+      },
+      {
+        "species": "Golem",
+        "sets": [
+          "Golem-3"
+        ]
+      },
+      {
+        "species": "Electrode",
+        "sets": [
+          "Electrode-3"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Dimitri",
+    "trainerClass": "Jogger",
+    "timestamp": "https://www.youtube.com/watch?v=HaJ-1ZaDWcE&t=2856",
+    "log": "logs/HaJ-1ZaDWcE/t2856",
+    "pokemon": [
+      {
+        "species": "Kingdra",
+        "sets": [
+          "Kingdra-3"
+        ]
+      },
+      {
+        "species": "Mamoswine",
+        "sets": [
+          "Mamoswine-3"
+        ]
+      },
+      {
+        "species": "Wailord",
+        "sets": [
+          "Wailord-3"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Kristi",
+    "trainerClass": "Idol",
+    "timestamp": "https://www.youtube.com/watch?v=HaJ-1ZaDWcE&t=2936",
+    "log": "logs/HaJ-1ZaDWcE/t2936",
+    "pokemon": [
+      {
+        "species": "Typhlosion",
+        "sets": [
+          "Typhlosion-3"
+        ]
+      },
+      {
+        "species": "Empoleon",
+        "sets": [
+          "Empoleon-3"
+        ]
+      },
+      {
+        "species": "Blastoise",
+        "sets": [
+          "Blastoise-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Conway",
+    "trainerClass": "PI",
+    "timestamp": "https://www.youtube.com/watch?v=HaJ-1ZaDWcE&t=2990",
+    "log": "logs/HaJ-1ZaDWcE/t2990",
+    "pokemon": [
+      {
+        "species": "Abomasnow",
+        "sets": [
+          "Abomasnow-2"
+        ]
+      },
+      {
+        "species": "Weezing",
+        "sets": [
+          "Weezing-3"
+        ]
+      },
+      {
+        "species": "Articuno",
+        "sets": [
+          "Articuno-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Chester",
+    "trainerClass": "PI",
+    "timestamp": "https://www.youtube.com/watch?v=HaJ-1ZaDWcE&t=3111",
+    "log": "logs/HaJ-1ZaDWcE/t3111",
+    "pokemon": [
+      {
+        "species": "Heatran",
+        "sets": [
+          "Heatran-4"
+        ]
+      },
+      {
+        "species": "Gastrodon",
+        "sets": [
+          "Gastrodon-3"
+        ]
+      },
+      {
+        "species": "Nidoking",
+        "sets": [
+          "Nidoking-2"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Chloe",
+    "trainerClass": "Ace Trainer",
+    "timestamp": "https://www.youtube.com/watch?v=HaJ-1ZaDWcE&t=3314",
+    "log": "logs/HaJ-1ZaDWcE/t3314",
+    "pokemon": [
+      {
+        "species": "Raikou",
+        "sets": [
+          "Raikou-1"
+        ]
+      },
+      {
+        "species": "Zapdos",
+        "sets": [
+          "Zapdos-2",
+          "Zapdos-4"
+        ]
+      },
+      {
+        "species": "Moltres",
+        "sets": [
+          "Moltres-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Zorya",
+    "trainerClass": "PKMN Breeder",
+    "timestamp": "https://www.youtube.com/watch?v=HaJ-1ZaDWcE&t=3378",
+    "log": "logs/HaJ-1ZaDWcE/t3378",
+    "pokemon": [
+      {
+        "species": "Arcanine",
+        "sets": [
+          "Arcanine-4"
+        ]
+      },
+      {
+        "species": "Flareon",
+        "sets": [
+          "Flareon-4"
+        ]
+      },
+      {
+        "species": "Shuckle",
+        "sets": [
+          "Shuckle-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Isadore",
+    "trainerClass": "Ruin Maniac",
+    "timestamp": "https://www.youtube.com/watch?v=HaJ-1ZaDWcE&t=3513",
+    "log": "logs/HaJ-1ZaDWcE/t3513",
+    "pokemon": [
+      {
+        "species": "Steelix",
+        "sets": [
+          "Steelix-2"
+        ]
+      },
+      {
+        "species": "Relicanth",
+        "sets": [
+          "Relicanth-2"
+        ]
+      },
+      {
+        "species": "Scizor",
+        "sets": [
+          "Scizor-1",
+          "Scizor-2",
+          "Scizor-3",
+          "Scizor-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Joachim",
+    "trainerClass": "Gentleman",
+    "timestamp": "https://www.youtube.com/watch?v=HaJ-1ZaDWcE&t=3619",
+    "log": "logs/HaJ-1ZaDWcE/t3619",
+    "pokemon": [
+      {
+        "species": "Registeel",
+        "sets": [
+          "Registeel-1"
+        ]
+      },
+      {
+        "species": "Entei",
+        "sets": [
+          "Entei-3"
+        ]
+      },
+      {
+        "species": "Regigigas",
+        "sets": [
+          "Regigigas-2"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Trista",
+    "trainerClass": "Idol",
+    "timestamp": "https://www.youtube.com/watch?v=HaJ-1ZaDWcE&t=3755",
+    "log": "logs/HaJ-1ZaDWcE/t3755",
+    "pokemon": [
+      {
+        "species": "Sceptile",
+        "sets": [
+          "Sceptile-4"
+        ]
+      },
+      {
+        "species": "Swampert",
+        "sets": [
+          "Swampert-4"
+        ]
+      },
+      {
+        "species": "Torterra",
+        "sets": [
+          "Torterra-1"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Leroy",
+    "trainerClass": "Collector",
+    "timestamp": "https://www.youtube.com/watch?v=HaJ-1ZaDWcE&t=3820",
+    "log": "logs/HaJ-1ZaDWcE/t3820",
+    "pokemon": [
+      {
+        "species": "Mismagius",
+        "sets": [
+          "Mismagius-1"
+        ]
+      },
+      {
+        "species": "Alakazam",
+        "sets": [
+          "Alakazam-1"
+        ]
+      },
+      {
+        "species": "Glalie",
+        "sets": [
+          "Glalie-1"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Ron",
+    "trainerClass": "Roughneck",
+    "timestamp": "https://www.youtube.com/watch?v=HaJ-1ZaDWcE&t=4017",
+    "log": "logs/HaJ-1ZaDWcE/t4017",
+    "pokemon": [
+      {
+        "species": "Weavile",
+        "sets": [
+          "Weavile-1"
+        ]
+      },
+      {
+        "species": "Skuntank",
+        "sets": [
+          "Skuntank-1"
+        ]
+      },
+      {
+        "species": "Mismagius",
+        "sets": [
+          "Mismagius-1",
+          "Mismagius-2",
+          "Mismagius-3",
+          "Mismagius-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Denver",
+    "trainerClass": "Psychic",
+    "timestamp": "https://www.youtube.com/watch?v=HaJ-1ZaDWcE&t=4406",
+    "log": "logs/HaJ-1ZaDWcE/t4406",
+    "pokemon": [
+      {
+        "species": "Latias",
+        "sets": [
+          "Latias-3"
+        ]
+      },
+      {
+        "species": "Bronzong",
+        "sets": [
+          "Bronzong-1",
+          "Bronzong-2",
+          "Bronzong-3",
+          "Bronzong-4"
+        ]
+      },
+      {
+        "species": "Alakazam",
+        "sets": [
+          "Alakazam-1",
+          "Alakazam-2",
+          "Alakazam-3",
+          "Alakazam-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Lew",
+    "trainerClass": "Ace Trainer",
+    "timestamp": "https://www.youtube.com/watch?v=HaJ-1ZaDWcE&t=4499",
+    "log": "logs/HaJ-1ZaDWcE/t4499",
+    "pokemon": [
+      {
+        "species": "Articuno",
+        "sets": [
+          "Articuno-3"
+        ]
+      },
+      {
+        "species": "Mamoswine",
+        "sets": [
+          "Mamoswine-1",
+          "Mamoswine-2",
+          "Mamoswine-3",
+          "Mamoswine-4"
+        ]
+      },
+      {
+        "species": "Weavile",
+        "sets": [
+          "Weavile-1"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Pandora",
+    "trainerClass": "Pokéfan",
+    "timestamp": "https://www.youtube.com/watch?v=HaJ-1ZaDWcE&t=4633",
+    "log": "logs/HaJ-1ZaDWcE/t4633",
+    "pokemon": [
+      {
+        "species": "Hariyama",
+        "sets": [
+          "Hariyama-4"
+        ]
+      },
+      {
+        "species": "Ludicolo",
+        "sets": [
+          "Ludicolo-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Karston",
+    "trainerClass": "Gentleman",
+    "timestamp": "https://www.youtube.com/watch?v=HaJ-1ZaDWcE&t=4755",
+    "log": "logs/HaJ-1ZaDWcE/t4755",
+    "pokemon": [
+      {
+        "species": "Garchomp",
+        "sets": [
+          "Garchomp-4"
+        ]
+      },
+      {
+        "species": "Flygon",
+        "sets": [
+          "Flygon-4"
+        ]
+      },
+      {
+        "species": "Wailord",
+        "sets": [
+          "Wailord-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Eve",
+    "trainerClass": "Battle Girl",
+    "timestamp": "https://www.youtube.com/watch?v=HaJ-1ZaDWcE&t=4943",
+    "log": "logs/HaJ-1ZaDWcE/t4943",
+    "pokemon": [
+      {
+        "species": "Blaziken",
+        "sets": [
+          "Blaziken-3"
+        ]
+      },
+      {
+        "species": "Infernape",
+        "sets": [
+          "Infernape-2"
+        ]
+      },
+      {
+        "species": "Medicham",
+        "sets": [
+          "Medicham-2",
+          "Medicham-3",
+          "Medicham-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Elise",
+    "trainerClass": "PKMN Ranger",
+    "timestamp": "https://www.youtube.com/watch?v=HaJ-1ZaDWcE&t=5161",
+    "log": "logs/HaJ-1ZaDWcE/t5161",
+    "pokemon": [
+      {
+        "species": "Dugtrio",
+        "sets": [
+          "Dugtrio-4"
+        ]
+      },
+      {
+        "species": "Nidoqueen",
+        "sets": [
+          "Nidoqueen-4"
+        ]
+      },
+      {
+        "species": "Raichu",
+        "sets": [
+          "Raichu-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Trista",
+    "trainerClass": "Idol",
+    "timestamp": "https://www.youtube.com/watch?v=HaJ-1ZaDWcE&t=5302",
+    "log": "logs/HaJ-1ZaDWcE/t5302",
+    "pokemon": [
+      {
+        "species": "Meganium",
+        "sets": [
+          "Meganium-2"
+        ]
+      },
+      {
+        "species": "Infernape",
+        "sets": [
+          "Infernape-1",
+          "Infernape-2",
+          "Infernape-3",
+          "Infernape-4"
+        ]
+      },
+      {
+        "species": "Charizard",
+        "sets": [
+          "Charizard-1"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Elise",
+    "trainerClass": "PKMN Ranger",
+    "timestamp": "https://www.youtube.com/watch?v=HaJ-1ZaDWcE&t=5450",
+    "log": "logs/HaJ-1ZaDWcE/t5450",
+    "pokemon": [
+      {
+        "species": "Poliwrath",
+        "sets": [
+          "Poliwrath-4"
+        ]
+      },
+      {
+        "species": "Altaria",
+        "sets": [
+          "Altaria-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Daphne",
+    "trainerClass": "Ace Trainer",
+    "timestamp": "https://www.youtube.com/watch?v=HaJ-1ZaDWcE&t=5515",
+    "log": "logs/HaJ-1ZaDWcE/t5515",
+    "pokemon": [
+      {
+        "species": "Mamoswine",
+        "sets": [
+          "Mamoswine-4"
+        ]
+      },
+      {
+        "species": "Porygon2",
+        "sets": [
+          "Porygon2-4"
+        ]
+      },
+      {
+        "species": "Jolteon",
+        "sets": [
+          "Jolteon-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Leslie",
+    "trainerClass": "Waitress",
+    "timestamp": "https://www.youtube.com/watch?v=HaJ-1ZaDWcE&t=5770",
+    "log": "logs/HaJ-1ZaDWcE/t5770",
+    "pokemon": [
+      {
+        "species": "Machamp",
+        "sets": [
+          "Machamp-2"
+        ]
+      },
+      {
+        "species": "Porygon-Z",
+        "sets": [
+          "Porygon-Z-2"
+        ]
+      },
+      {
+        "species": "Gengar",
+        "sets": [
+          "Gengar-2"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Leda",
+    "trainerClass": "Ace Trainer",
+    "timestamp": "https://www.youtube.com/watch?v=HaJ-1ZaDWcE&t=5834",
+    "log": "logs/HaJ-1ZaDWcE/t5834",
+    "pokemon": [
+      {
+        "species": "Articuno",
+        "sets": [
+          "Articuno-3"
+        ]
+      },
+      {
+        "species": "Walrein",
+        "sets": [
+          "Walrein-1",
+          "Walrein-2",
+          "Walrein-3",
+          "Walrein-4"
+        ]
+      },
+      {
+        "species": "Jynx",
+        "sets": [
+          "Jynx-1",
+          "Jynx-2",
+          "Jynx-3",
+          "Jynx-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Frank",
+    "trainerClass": "Clown",
+    "timestamp": "https://www.youtube.com/watch?v=HaJ-1ZaDWcE&t=5915",
+    "log": "logs/HaJ-1ZaDWcE/t5915",
+    "pokemon": [
+      {
+        "species": "Gardevoir",
+        "sets": [
+          "Gardevoir-1"
+        ]
+      },
+      {
+        "species": "Slowking",
+        "sets": [
+          "Slowking-1",
+          "Slowking-2",
+          "Slowking-3",
+          "Slowking-4"
+        ]
+      },
+      {
+        "species": "Exeggutor",
+        "sets": [
+          "Exeggutor-1",
+          "Exeggutor-2",
+          "Exeggutor-3",
+          "Exeggutor-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Alma",
+    "trainerClass": "PKMN Ranger",
+    "timestamp": "https://www.youtube.com/watch?v=HaJ-1ZaDWcE&t=5979",
+    "log": "logs/HaJ-1ZaDWcE/t5979",
+    "pokemon": [
+      {
+        "species": "Latios",
+        "sets": [
+          "Latios-3"
+        ]
+      },
+      {
+        "species": "Regice",
+        "sets": [
+          "Regice-4"
+        ]
+      },
+      {
+        "species": "Moltres",
+        "sets": [
+          "Moltres-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Fergus",
+    "trainerClass": "Black Belt",
+    "timestamp": "https://www.youtube.com/watch?v=HaJ-1ZaDWcE&t=6118",
+    "log": "logs/HaJ-1ZaDWcE/t6118",
+    "pokemon": [
+      {
+        "species": "Arcanine",
+        "sets": [
+          "Arcanine-4"
+        ]
+      },
+      {
+        "species": "Magmortar",
+        "sets": [
+          "Magmortar-4"
+        ]
+      },
+      {
+        "species": "Gallade",
+        "sets": [
+          "Gallade-2"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Warren",
+    "trainerClass": "Waiter",
+    "timestamp": "https://www.youtube.com/watch?v=HaJ-1ZaDWcE&t=6173",
+    "log": "logs/HaJ-1ZaDWcE/t6173",
+    "pokemon": [
+      {
+        "species": "Charizard",
+        "sets": [
+          "Charizard-2"
+        ]
+      },
+      {
+        "species": "Froslass",
+        "sets": [
+          "Froslass-2"
+        ]
+      },
+      {
+        "species": "Shiftry",
+        "sets": [
+          "Shiftry-2"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Gunther",
+    "trainerClass": "PKMN Ranger",
+    "timestamp": "https://www.youtube.com/watch?v=HaJ-1ZaDWcE&t=6242",
+    "log": "logs/HaJ-1ZaDWcE/t6242",
+    "pokemon": [
+      {
+        "species": "Ursaring",
+        "sets": [
+          "Ursaring-4"
+        ]
+      },
+      {
+        "species": "Tangrowth",
+        "sets": [
+          "Tangrowth-4"
+        ]
+      },
+      {
+        "species": "Walrein",
+        "sets": [
+          "Walrein-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Pandora",
+    "trainerClass": "Pokéfan",
+    "timestamp": "https://www.youtube.com/watch?v=HaJ-1ZaDWcE&t=6302",
+    "log": "logs/HaJ-1ZaDWcE/t6302",
+    "pokemon": [
+      {
+        "species": "Marowak",
+        "sets": [
+          "Marowak-4"
+        ]
+      },
+      {
+        "species": "Whiscash",
+        "sets": [
+          "Whiscash-4"
+        ]
+      },
+      {
+        "species": "Blaziken",
+        "sets": [
+          "Blaziken-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Eve",
+    "trainerClass": "Battle Girl",
+    "timestamp": "https://www.youtube.com/watch?v=HaJ-1ZaDWcE&t=6386",
+    "log": "logs/HaJ-1ZaDWcE/t6386",
+    "pokemon": [
+      {
+        "species": "Ninetales",
+        "sets": [
+          "Ninetales-4"
+        ]
+      },
+      {
+        "species": "Moltres",
+        "sets": [
+          "Moltres-2"
+        ]
+      },
+      {
+        "species": "Arcanine",
+        "sets": [
+          "Arcanine-2",
+          "Arcanine-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Austin",
+    "trainerClass": "Jogger",
+    "timestamp": "https://www.youtube.com/watch?v=HaJ-1ZaDWcE&t=6452",
+    "log": "logs/HaJ-1ZaDWcE/t6452",
+    "pokemon": [
+      {
+        "species": "Nidoking",
+        "sets": [
+          "Nidoking-3"
+        ]
+      },
+      {
+        "species": "Blastoise",
+        "sets": [
+          "Blastoise-3"
+        ]
+      },
+      {
+        "species": "Absol",
+        "sets": [
+          "Absol-3"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Dimitri",
+    "trainerClass": "Jogger",
+    "timestamp": "https://www.youtube.com/watch?v=HaJ-1ZaDWcE&t=6634",
+    "log": "logs/HaJ-1ZaDWcE/t6634",
+    "pokemon": [
+      {
+        "species": "Starmie",
+        "sets": [
+          "Starmie-3"
+        ]
+      },
+      {
+        "species": "Machamp",
+        "sets": [
+          "Machamp-3"
+        ]
+      },
+      {
+        "species": "Dragonite",
+        "sets": [
+          "Dragonite-3"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Alfred",
+    "trainerClass": "Veteran",
+    "timestamp": "https://www.youtube.com/watch?v=HaJ-1ZaDWcE&t=6731",
+    "log": "logs/HaJ-1ZaDWcE/t6731",
+    "pokemon": [
+      {
+        "species": "Ursaring",
+        "sets": [
+          "Ursaring-3"
+        ]
+      },
+      {
+        "species": "Drapion",
+        "sets": [
+          "Drapion-3"
+        ]
+      },
+      {
+        "species": "Donphan",
+        "sets": [
+          "Donphan-3"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Joachim",
+    "trainerClass": "Gentleman",
+    "timestamp": "https://www.youtube.com/watch?v=HaJ-1ZaDWcE&t=7277",
+    "log": "logs/HaJ-1ZaDWcE/t7277",
+    "pokemon": [
+      {
+        "species": "Regice",
+        "sets": [
+          "Regice-2"
+        ]
+      },
+      {
+        "species": "Raikou",
+        "sets": [
+          "Raikou-3"
+        ]
+      },
+      {
+        "species": "Heatran",
+        "sets": [
+          "Heatran-1"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Tonya",
+    "trainerClass": "Picnicker",
+    "timestamp": "https://www.youtube.com/watch?v=HaJ-1ZaDWcE&t=7372",
+    "log": "logs/HaJ-1ZaDWcE/t7372",
+    "pokemon": [
+      {
+        "species": "Probopass",
+        "sets": [
+          "Probopass-4"
+        ]
+      },
+      {
+        "species": "Houndoom",
+        "sets": [
+          "Houndoom-4"
+        ]
+      },
+      {
+        "species": "Exeggutor",
+        "sets": [
+          "Exeggutor-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Enzo",
+    "trainerClass": "Clown",
+    "timestamp": "https://www.youtube.com/watch?v=HaJ-1ZaDWcE&t=7437",
+    "log": "logs/HaJ-1ZaDWcE/t7437",
+    "pokemon": [
+      {
+        "species": "Froslass",
+        "sets": [
+          "Froslass-1"
+        ]
+      },
+      {
+        "species": "Slowking",
+        "sets": [
+          "Slowking-1",
+          "Slowking-2",
+          "Slowking-3",
+          "Slowking-4"
+        ]
+      },
+      {
+        "species": "Dusknoir",
+        "sets": [
+          "Dusknoir-1"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Andre",
+    "trainerClass": "Camper",
+    "timestamp": "https://www.youtube.com/watch?v=HaJ-1ZaDWcE&t=7550",
+    "log": "logs/HaJ-1ZaDWcE/t7550",
+    "pokemon": [
+      {
+        "species": "Tangrowth",
+        "sets": [
+          "Tangrowth-4"
+        ]
+      },
+      {
+        "species": "Weavile",
+        "sets": [
+          "Weavile-4"
+        ]
+      },
+      {
+        "species": "Shuckle",
+        "sets": [
+          "Shuckle-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Hugh",
+    "trainerClass": "Policeman",
+    "timestamp": "https://www.youtube.com/watch?v=HaJ-1ZaDWcE&t=7618",
+    "log": "logs/HaJ-1ZaDWcE/t7618",
+    "pokemon": [
+      {
+        "species": "Aggron",
+        "sets": [
+          "Aggron-3"
+        ]
+      },
+      {
+        "species": "Machamp",
+        "sets": [
+          "Machamp-1",
+          "Machamp-2",
+          "Machamp-3",
+          "Machamp-4"
+        ]
+      },
+      {
+        "species": "Hariyama",
+        "sets": [
+          "Hariyama-1",
+          "Hariyama-2",
+          "Hariyama-3",
+          "Hariyama-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Ronni",
+    "trainerClass": "Black Belt",
+    "timestamp": "https://www.youtube.com/watch?v=HaJ-1ZaDWcE&t=7690",
+    "log": "logs/HaJ-1ZaDWcE/t7690",
+    "pokemon": [
+      {
+        "species": "Infernape",
+        "sets": [
+          "Infernape-3"
+        ]
+      },
+      {
+        "species": "Poliwrath",
+        "sets": [
+          "Poliwrath-4"
+        ]
+      },
+      {
+        "species": "Arcanine",
+        "sets": [
+          "Arcanine-2",
+          "Arcanine-3",
+          "Arcanine-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Angie",
+    "trainerClass": "Parasol Lady",
+    "timestamp": "https://www.youtube.com/watch?v=HaJ-1ZaDWcE&t=7823",
+    "log": "logs/HaJ-1ZaDWcE/t7823",
+    "pokemon": [
+      {
+        "species": "Kabutops",
+        "sets": [
+          "Kabutops-2"
+        ]
+      },
+      {
+        "species": "Metang",
+        "sets": [
+          "Metang-2"
+        ]
+      },
+      {
+        "species": "Dusclops",
+        "sets": [
+          "Dusclops-2"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Ambre",
+    "trainerClass": "Aroma Lady",
+    "timestamp": "https://www.youtube.com/watch?v=HaJ-1ZaDWcE&t=7876",
+    "log": "logs/HaJ-1ZaDWcE/t7876",
+    "pokemon": [
+      {
+        "species": "Victreebel",
+        "sets": [
+          "Victreebel-2"
+        ]
+      },
+      {
+        "species": "Breloom",
+        "sets": [
+          "Breloom-3"
+        ]
+      },
+      {
+        "species": "Sceptile",
+        "sets": [
+          "Sceptile-2",
+          "Sceptile-3",
+          "Sceptile-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Costin",
+    "trainerClass": "Veteran",
+    "timestamp": "https://www.youtube.com/watch?v=HaJ-1ZaDWcE&t=7943",
+    "log": "logs/HaJ-1ZaDWcE/t7943",
+    "pokemon": [
+      {
+        "species": "Suicune",
+        "sets": [
+          "Suicune-3"
+        ]
+      },
+      {
+        "species": "Latias",
+        "sets": [
+          "Latias-1",
+          "Latias-2",
+          "Latias-3",
+          "Latias-4"
+        ]
+      },
+      {
+        "species": "Moltres",
+        "sets": [
+          "Moltres-1",
+          "Moltres-2",
+          "Moltres-3",
+          "Moltres-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Keaton",
+    "trainerClass": "Fisherman",
+    "timestamp": "https://www.youtube.com/watch?v=HaJ-1ZaDWcE&t=8101",
+    "log": "logs/HaJ-1ZaDWcE/t8101",
+    "pokemon": [
+      {
+        "species": "Lanturn",
+        "sets": [
+          "Lanturn-1"
+        ]
+      },
+      {
+        "species": "Starmie",
+        "sets": [
+          "Starmie-1",
+          "Starmie-2",
+          "Starmie-3",
+          "Starmie-4"
+        ]
+      },
+      {
+        "species": "Gyarados",
+        "sets": [
+          "Gyarados-1"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Sylvie",
+    "trainerClass": "Psychic",
+    "timestamp": "https://www.youtube.com/watch?v=HaJ-1ZaDWcE&t=8212",
+    "log": "logs/HaJ-1ZaDWcE/t8212",
+    "pokemon": [
+      {
+        "species": "Slowking",
+        "sets": [
+          "Slowking-2"
+        ]
+      },
+      {
+        "species": "Gallade",
+        "sets": [
+          "Gallade-4"
+        ]
+      },
+      {
+        "species": "Jynx",
+        "sets": [
+          "Jynx-1",
+          "Jynx-2",
+          "Jynx-3",
+          "Jynx-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Harvey",
+    "trainerClass": "Dragon Tamer",
+    "timestamp": "https://www.youtube.com/watch?v=HaJ-1ZaDWcE&t=8300",
+    "log": "logs/HaJ-1ZaDWcE/t8300",
+    "pokemon": [
+      {
+        "species": "Rampardos",
+        "sets": [
+          "Rampardos-1"
+        ]
+      },
+      {
+        "species": "Aggron",
+        "sets": [
+          "Aggron-1",
+          "Aggron-2",
+          "Aggron-3",
+          "Aggron-4"
+        ]
+      },
+      {
+        "species": "Milotic",
+        "sets": [
+          "Milotic-1"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Tobias",
+    "trainerClass": "Guitarist",
+    "timestamp": "https://www.youtube.com/watch?v=HaJ-1ZaDWcE&t=8712",
+    "log": "logs/HaJ-1ZaDWcE/t8712",
+    "pokemon": [
+      {
+        "species": "Lucario",
+        "sets": [
+          "Lucario-4"
+        ]
+      },
+      {
+        "species": "Bronzong",
+        "sets": [
+          "Bronzong-4"
+        ]
+      },
+      {
+        "species": "Mr. Mime",
+        "sets": [
+          "Mr. Mime-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Sawyer",
+    "trainerClass": "Ace Trainer",
+    "timestamp": "https://www.youtube.com/watch?v=HaJ-1ZaDWcE&t=8810",
+    "log": "logs/HaJ-1ZaDWcE/t8810",
+    "pokemon": [
+      {
+        "species": "Zapdos",
+        "sets": [
+          "Zapdos-1"
+        ]
+      },
+      {
+        "species": "Suicune",
+        "sets": [
+          "Suicune-1"
+        ]
+      },
+      {
+        "species": "Cresselia",
+        "sets": [
+          "Cresselia-1",
+          "Cresselia-2",
+          "Cresselia-3",
+          "Cresselia-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Enzo",
+    "trainerClass": "Clown",
+    "timestamp": "https://www.youtube.com/watch?v=HaJ-1ZaDWcE&t=8909",
+    "log": "logs/HaJ-1ZaDWcE/t8909",
+    "pokemon": [
+      {
+        "species": "Mismagius",
+        "sets": [
+          "Mismagius-3"
+        ]
+      },
+      {
+        "species": "Starmie",
+        "sets": [
+          "Starmie-1",
+          "Starmie-2",
+          "Starmie-3",
+          "Starmie-4"
+        ]
+      },
+      {
+        "species": "Exeggutor",
+        "sets": [
+          "Exeggutor-1",
+          "Exeggutor-2",
+          "Exeggutor-3",
+          "Exeggutor-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Nadia",
+    "trainerClass": "Beauty",
+    "timestamp": "https://www.youtube.com/watch?v=HaJ-1ZaDWcE&t=9028",
+    "log": "logs/HaJ-1ZaDWcE/t9028",
+    "pokemon": [
+      {
+        "species": "Solrock",
+        "sets": [
+          "Solrock-2"
+        ]
+      },
+      {
+        "species": "Torkoal",
+        "sets": [
+          "Torkoal-2"
+        ]
+      },
+      {
+        "species": "Zangoose",
+        "sets": [
+          "Zangoose-2"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Ward",
+    "trainerClass": "Cyclist",
+    "timestamp": "https://www.youtube.com/watch?v=HaJ-1ZaDWcE&t=9118",
+    "log": "logs/HaJ-1ZaDWcE/t9118",
+    "pokemon": [
+      {
+        "species": "Staraptor",
+        "sets": [
+          "Staraptor-2"
+        ]
+      },
+      {
+        "species": "Heracross",
+        "sets": [
+          "Heracross-4"
+        ]
+      },
+      {
+        "species": "Breloom",
+        "sets": [
+          "Breloom-2"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Kristi",
+    "trainerClass": "Idol",
+    "timestamp": "https://www.youtube.com/watch?v=HaJ-1ZaDWcE&t=9198",
+    "log": "logs/HaJ-1ZaDWcE/t9198",
+    "pokemon": [
+      {
+        "species": "Torterra",
+        "sets": [
+          "Torterra-3"
+        ]
+      },
+      {
+        "species": "Empoleon",
+        "sets": [
+          "Empoleon-3"
+        ]
+      },
+      {
+        "species": "Venusaur",
+        "sets": [
+          "Venusaur-1",
+          "Venusaur-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Hugh",
+    "trainerClass": "Policeman",
+    "timestamp": "https://www.youtube.com/watch?v=HaJ-1ZaDWcE&t=9645",
+    "log": "logs/HaJ-1ZaDWcE/t9645",
+    "pokemon": [
+      {
+        "species": "Bastiodon",
+        "sets": [
+          "Bastiodon-2"
+        ]
+      },
+      {
+        "species": "Breloom",
+        "sets": [
+          "Breloom-1",
+          "Breloom-2",
+          "Breloom-3",
+          "Breloom-4"
+        ]
+      },
+      {
+        "species": "Lucario",
+        "sets": [
+          "Lucario-1",
+          "Lucario-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Sylvie",
+    "trainerClass": "Psychic",
+    "timestamp": "https://www.youtube.com/watch?v=HaJ-1ZaDWcE&t=9704",
+    "log": "logs/HaJ-1ZaDWcE/t9704",
+    "pokemon": [
+      {
+        "species": "Slowbro",
+        "sets": [
+          "Slowbro-2"
+        ]
+      },
+      {
+        "species": "Claydol",
+        "sets": [
+          "Claydol-1",
+          "Claydol-2",
+          "Claydol-3",
+          "Claydol-4"
+        ]
+      },
+      {
+        "species": "Espeon",
+        "sets": [
+          "Espeon-1",
+          "Espeon-2",
+          "Espeon-3",
+          "Espeon-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Tyron",
+    "trainerClass": "PKMN Breeder",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=84",
+    "log": "logs/YBLUcrJA5ys/t84",
+    "pokemon": [
+      {
+        "species": "Porygon-Z",
+        "sets": [
+          "Porygon-Z-4"
+        ]
+      },
+      {
+        "species": "Mamoswine",
+        "sets": [
+          "Mamoswine-4"
+        ]
+      },
+      {
+        "species": "Metagross",
+        "sets": [
+          "Metagross-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Turner",
+    "trainerClass": "Pokéfan",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=171",
+    "log": "logs/YBLUcrJA5ys/t171",
+    "pokemon": [
+      {
+        "species": "Medicham",
+        "sets": [
+          "Medicham-4"
+        ]
+      },
+      {
+        "species": "Charizard",
+        "sets": [
+          "Charizard-4"
+        ]
+      },
+      {
+        "species": "Mismagius",
+        "sets": [
+          "Mismagius-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Lew",
+    "trainerClass": "Ace Trainer",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=216",
+    "log": "logs/YBLUcrJA5ys/t216",
+    "pokemon": [
+      {
+        "species": "Lapras",
+        "sets": [
+          "Lapras-1"
+        ]
+      },
+      {
+        "species": "Articuno",
+        "sets": [
+          "Articuno-1",
+          "Articuno-2",
+          "Articuno-3",
+          "Articuno-4"
+        ]
+      },
+      {
+        "species": "Abomasnow",
+        "sets": [
+          "Abomasnow-1",
+          "Abomasnow-2"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Peter",
+    "trainerClass": "PKMN Breeder",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=324",
+    "log": "logs/YBLUcrJA5ys/t324",
+    "pokemon": [
+      {
+        "species": "Crobat",
+        "sets": [
+          "Crobat-4"
+        ]
+      },
+      {
+        "species": "Bronzong",
+        "sets": [
+          "Bronzong-4"
+        ]
+      },
+      {
+        "species": "Milotic",
+        "sets": [
+          "Milotic-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Vanita",
+    "trainerClass": "Cyclist",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=371",
+    "log": "logs/YBLUcrJA5ys/t371",
+    "pokemon": [
+      {
+        "species": "Gliscor",
+        "sets": [
+          "Gliscor-2"
+        ]
+      },
+      {
+        "species": "Charizard",
+        "sets": [
+          "Charizard-2"
+        ]
+      },
+      {
+        "species": "Blaziken",
+        "sets": [
+          "Blaziken-2"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Sawyer",
+    "trainerClass": "Ace Trainer",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=468",
+    "log": "logs/YBLUcrJA5ys/t468",
+    "pokemon": [
+      {
+        "species": "Suicune",
+        "sets": [
+          "Suicune-1"
+        ]
+      },
+      {
+        "species": "Regigigas",
+        "sets": [
+          "Regigigas-4"
+        ]
+      },
+      {
+        "species": "Raikou",
+        "sets": [
+          "Raikou-3"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Elisha",
+    "trainerClass": "Aroma Lady",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=538",
+    "log": "logs/YBLUcrJA5ys/t538",
+    "pokemon": [
+      {
+        "species": "Cradily",
+        "sets": [
+          "Cradily-3"
+        ]
+      },
+      {
+        "species": "Abomasnow",
+        "sets": [
+          "Abomasnow-4"
+        ]
+      },
+      {
+        "species": "Exeggutor",
+        "sets": [
+          "Exeggutor-2",
+          "Exeggutor-3",
+          "Exeggutor-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Thad",
+    "trainerClass": "Ace Trainer",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=612",
+    "log": "logs/YBLUcrJA5ys/t612",
+    "pokemon": [
+      {
+        "species": "Articuno",
+        "sets": [
+          "Articuno-3"
+        ]
+      },
+      {
+        "species": "Mamoswine",
+        "sets": [
+          "Mamoswine-1",
+          "Mamoswine-2",
+          "Mamoswine-3",
+          "Mamoswine-4"
+        ]
+      },
+      {
+        "species": "Abomasnow",
+        "sets": [
+          "Abomasnow-3"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Irene",
+    "trainerClass": "Psychic",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=673",
+    "log": "logs/YBLUcrJA5ys/t673",
+    "pokemon": [
+      {
+        "species": "Medicham",
+        "sets": [
+          "Medicham-2"
+        ]
+      },
+      {
+        "species": "Mr. Mime",
+        "sets": [
+          "Mr. Mime-1",
+          "Mr. Mime-2",
+          "Mr. Mime-3",
+          "Mr. Mime-4"
+        ]
+      },
+      {
+        "species": "Slowbro",
+        "sets": [
+          "Slowbro-1",
+          "Slowbro-2",
+          "Slowbro-3",
+          "Slowbro-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Roget",
+    "trainerClass": "Guitarist",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=708",
+    "log": "logs/YBLUcrJA5ys/t708",
+    "pokemon": [
+      {
+        "species": "Electrode",
+        "sets": [
+          "Electrode-4"
+        ]
+      },
+      {
+        "species": "Jolteon",
+        "sets": [
+          "Jolteon-1",
+          "Jolteon-2",
+          "Jolteon-3",
+          "Jolteon-4"
+        ]
+      },
+      {
+        "species": "Drifblim",
+        "sets": [
+          "Drifblim-1",
+          "Drifblim-2",
+          "Drifblim-3",
+          "Drifblim-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Sylvie",
+    "trainerClass": "Psychic",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=769",
+    "log": "logs/YBLUcrJA5ys/t769",
+    "pokemon": [
+      {
+        "species": "Gallade",
+        "sets": [
+          "Gallade-3"
+        ]
+      },
+      {
+        "species": "Latias",
+        "sets": [
+          "Latias-1",
+          "Latias-2",
+          "Latias-3",
+          "Latias-4"
+        ]
+      },
+      {
+        "species": "Medicham",
+        "sets": [
+          "Medicham-1",
+          "Medicham-2",
+          "Medicham-3",
+          "Medicham-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Daphne",
+    "trainerClass": "Ace Trainer",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=825",
+    "log": "logs/YBLUcrJA5ys/t825",
+    "pokemon": [
+      {
+        "species": "Tyranitar",
+        "sets": [
+          "Tyranitar-4"
+        ]
+      },
+      {
+        "species": "Snorlax",
+        "sets": [
+          "Snorlax-4"
+        ]
+      },
+      {
+        "species": "Gengar",
+        "sets": [
+          "Gengar-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Harvey",
+    "trainerClass": "Dragon Tamer",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=978",
+    "log": "logs/YBLUcrJA5ys/t978",
+    "pokemon": [
+      {
+        "species": "Kangaskhan",
+        "sets": [
+          "Kangaskhan-4"
+        ]
+      },
+      {
+        "species": "Aerodactyl",
+        "sets": [
+          "Aerodactyl-1",
+          "Aerodactyl-2",
+          "Aerodactyl-3",
+          "Aerodactyl-4"
+        ]
+      },
+      {
+        "species": "Bastiodon",
+        "sets": [
+          "Bastiodon-1"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Berkley",
+    "trainerClass": "Psychic",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=1045",
+    "log": "logs/YBLUcrJA5ys/t1045",
+    "pokemon": [
+      {
+        "species": "Medicham",
+        "sets": [
+          "Medicham-1"
+        ]
+      },
+      {
+        "species": "Latias",
+        "sets": [
+          "Latias-1",
+          "Latias-2",
+          "Latias-3",
+          "Latias-4"
+        ]
+      },
+      {
+        "species": "Espeon",
+        "sets": [
+          "Espeon-1",
+          "Espeon-2",
+          "Espeon-3",
+          "Espeon-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Geoff",
+    "trainerClass": "PKMN Ranger",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=1106",
+    "log": "logs/YBLUcrJA5ys/t1106",
+    "pokemon": [
+      {
+        "species": "Cresselia",
+        "sets": [
+          "Cresselia-1"
+        ]
+      },
+      {
+        "species": "Registeel",
+        "sets": [
+          "Registeel-4"
+        ]
+      },
+      {
+        "species": "Latias",
+        "sets": [
+          "Latias-1",
+          "Latias-2",
+          "Latias-3",
+          "Latias-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Antonia",
+    "trainerClass": "PKMN Breeder",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=1152",
+    "log": "logs/YBLUcrJA5ys/t1152",
+    "pokemon": [
+      {
+        "species": "Pinsir",
+        "sets": [
+          "Pinsir-4"
+        ]
+      },
+      {
+        "species": "Donphan",
+        "sets": [
+          "Donphan-4"
+        ]
+      },
+      {
+        "species": "Walrein",
+        "sets": [
+          "Walrein-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Cecil",
+    "trainerClass": "Guitarist",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=1262",
+    "log": "logs/YBLUcrJA5ys/t1262",
+    "pokemon": [
+      {
+        "species": "Houndoom",
+        "sets": [
+          "Houndoom-4"
+        ]
+      },
+      {
+        "species": "Medicham",
+        "sets": [
+          "Medicham-4"
+        ]
+      },
+      {
+        "species": "Gardevoir",
+        "sets": [
+          "Gardevoir-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Ralph",
+    "trainerClass": "PI",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=1317",
+    "log": "logs/YBLUcrJA5ys/t1317",
+    "pokemon": [
+      {
+        "species": "Metagross",
+        "sets": [
+          "Metagross-4"
+        ]
+      },
+      {
+        "species": "Weezing",
+        "sets": [
+          "Weezing-3"
+        ]
+      },
+      {
+        "species": "Abomasnow",
+        "sets": [
+          "Abomasnow-2"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Roget",
+    "trainerClass": "Guitarist",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=1512",
+    "log": "logs/YBLUcrJA5ys/t1512",
+    "pokemon": [
+      {
+        "species": "Raichu",
+        "sets": [
+          "Raichu-2"
+        ]
+      },
+      {
+        "species": "Electrode",
+        "sets": [
+          "Electrode-1",
+          "Electrode-4"
+        ]
+      },
+      {
+        "species": "Drifblim",
+        "sets": [
+          "Drifblim-1",
+          "Drifblim-2",
+          "Drifblim-3",
+          "Drifblim-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Opal",
+    "trainerClass": "Ace Trainer",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=1619",
+    "log": "logs/YBLUcrJA5ys/t1619",
+    "pokemon": [
+      {
+        "species": "Glalie",
+        "sets": [
+          "Glalie-3"
+        ]
+      },
+      {
+        "species": "Dewgong",
+        "sets": [
+          "Dewgong-2",
+          "Dewgong-4"
+        ]
+      },
+      {
+        "species": "Walrein",
+        "sets": [
+          "Walrein-1"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Alfred",
+    "trainerClass": "Veteran",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=1691",
+    "log": "logs/YBLUcrJA5ys/t1691",
+    "pokemon": [
+      {
+        "species": "Machamp",
+        "sets": [
+          "Machamp-3"
+        ]
+      },
+      {
+        "species": "Luxray",
+        "sets": [
+          "Luxray-3"
+        ]
+      },
+      {
+        "species": "Ampharos",
+        "sets": [
+          "Ampharos-3"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Chloe",
+    "trainerClass": "Ace Trainer",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=1786",
+    "log": "logs/YBLUcrJA5ys/t1786",
+    "pokemon": [
+      {
+        "species": "Cresselia",
+        "sets": [
+          "Cresselia-3"
+        ]
+      },
+      {
+        "species": "Latios",
+        "sets": [
+          "Latios-1",
+          "Latios-2",
+          "Latios-3",
+          "Latios-4"
+        ]
+      },
+      {
+        "species": "Moltres",
+        "sets": [
+          "Moltres-2"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Boyce",
+    "trainerClass": "Worker",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=1875",
+    "log": "logs/YBLUcrJA5ys/t1875",
+    "pokemon": [
+      {
+        "species": "Medicham",
+        "sets": [
+          "Medicham-4"
+        ]
+      },
+      {
+        "species": "Armaldo",
+        "sets": [
+          "Armaldo-1",
+          "Armaldo-2",
+          "Armaldo-3",
+          "Armaldo-4"
+        ]
+      },
+      {
+        "species": "Rampardos",
+        "sets": [
+          "Rampardos-1",
+          "Rampardos-2",
+          "Rampardos-3",
+          "Rampardos-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Helene",
+    "trainerClass": "Idol",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=1923",
+    "log": "logs/YBLUcrJA5ys/t1923",
+    "pokemon": [
+      {
+        "species": "Granbull",
+        "sets": [
+          "Granbull-4"
+        ]
+      },
+      {
+        "species": "Porygon2",
+        "sets": [
+          "Porygon2-4"
+        ]
+      },
+      {
+        "species": "Blissey",
+        "sets": [
+          "Blissey-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Eve",
+    "trainerClass": "Battle Girl",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=2031",
+    "log": "logs/YBLUcrJA5ys/t2031",
+    "pokemon": [
+      {
+        "species": "Infernape",
+        "sets": [
+          "Infernape-4"
+        ]
+      },
+      {
+        "species": "Machamp",
+        "sets": [
+          "Machamp-2",
+          "Machamp-3",
+          "Machamp-4"
+        ]
+      },
+      {
+        "species": "Flareon",
+        "sets": [
+          "Flareon-2",
+          "Flareon-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Trista",
+    "trainerClass": "Idol",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=2097",
+    "log": "logs/YBLUcrJA5ys/t2097",
+    "pokemon": [
+      {
+        "species": "Infernape",
+        "sets": [
+          "Infernape-2"
+        ]
+      },
+      {
+        "species": "Sceptile",
+        "sets": [
+          "Sceptile-1",
+          "Sceptile-2",
+          "Sceptile-3",
+          "Sceptile-4"
+        ]
+      },
+      {
+        "species": "Meganium",
+        "sets": [
+          "Meganium-3"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Kira",
+    "trainerClass": "Bird Keeper",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=2163",
+    "log": "logs/YBLUcrJA5ys/t2163",
+    "pokemon": [
+      {
+        "species": "Staraptor",
+        "sets": [
+          "Staraptor-2"
+        ]
+      },
+      {
+        "species": "Altaria",
+        "sets": [
+          "Altaria-1",
+          "Altaria-2",
+          "Altaria-3",
+          "Altaria-4"
+        ]
+      },
+      {
+        "species": "Drifblim",
+        "sets": [
+          "Drifblim-1",
+          "Drifblim-2",
+          "Drifblim-3",
+          "Drifblim-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Opal",
+    "trainerClass": "Ace Trainer",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=2236",
+    "log": "logs/YBLUcrJA5ys/t2236",
+    "pokemon": [
+      {
+        "species": "Regice",
+        "sets": [
+          "Regice-2"
+        ]
+      },
+      {
+        "species": "Walrein",
+        "sets": [
+          "Walrein-2"
+        ]
+      },
+      {
+        "species": "Glaceon",
+        "sets": [
+          "Glaceon-1",
+          "Glaceon-2",
+          "Glaceon-3",
+          "Glaceon-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Elisha",
+    "trainerClass": "Aroma Lady",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=2320",
+    "log": "logs/YBLUcrJA5ys/t2320",
+    "pokemon": [
+      {
+        "species": "Breloom",
+        "sets": [
+          "Breloom-3"
+        ]
+      },
+      {
+        "species": "Leafeon",
+        "sets": [
+          "Leafeon-2",
+          "Leafeon-3",
+          "Leafeon-4"
+        ]
+      },
+      {
+        "species": "Victreebel",
+        "sets": [
+          "Victreebel-2",
+          "Victreebel-3",
+          "Victreebel-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Geoff",
+    "trainerClass": "PKMN Ranger",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=2377",
+    "log": "logs/YBLUcrJA5ys/t2377",
+    "pokemon": [
+      {
+        "species": "Raikou",
+        "sets": [
+          "Raikou-3"
+        ]
+      },
+      {
+        "species": "Heatran",
+        "sets": [
+          "Heatran-3",
+          "Heatran-4"
+        ]
+      },
+      {
+        "species": "Latias",
+        "sets": [
+          "Latias-1",
+          "Latias-2",
+          "Latias-3",
+          "Latias-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Iggy",
+    "trainerClass": "Guitarist",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=2462",
+    "log": "logs/YBLUcrJA5ys/t2462",
+    "pokemon": [
+      {
+        "species": "Electrode",
+        "sets": [
+          "Electrode-4"
+        ]
+      },
+      {
+        "species": "Jolteon",
+        "sets": [
+          "Jolteon-1",
+          "Jolteon-2"
+        ]
+      },
+      {
+        "species": "Drifblim",
+        "sets": [
+          "Drifblim-1",
+          "Drifblim-2",
+          "Drifblim-3",
+          "Drifblim-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Ambre",
+    "trainerClass": "Aroma Lady",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=2522",
+    "log": "logs/YBLUcrJA5ys/t2522",
+    "pokemon": [
+      {
+        "species": "Cradily",
+        "sets": [
+          "Cradily-4"
+        ]
+      },
+      {
+        "species": "Torterra",
+        "sets": [
+          "Torterra-2",
+          "Torterra-3"
+        ]
+      },
+      {
+        "species": "Ludicolo",
+        "sets": [
+          "Ludicolo-3"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Eliza",
+    "trainerClass": "Bird Keeper",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=2568",
+    "log": "logs/YBLUcrJA5ys/t2568",
+    "pokemon": [
+      {
+        "species": "Togekiss",
+        "sets": [
+          "Togekiss-4"
+        ]
+      },
+      {
+        "species": "Zapdos",
+        "sets": [
+          "Zapdos-2"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Freddy",
+    "trainerClass": "Camper",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=2762",
+    "log": "logs/YBLUcrJA5ys/t2762",
+    "pokemon": [
+      {
+        "species": "Exeggutor",
+        "sets": [
+          "Exeggutor-4"
+        ]
+      },
+      {
+        "species": "Wailord",
+        "sets": [
+          "Wailord-4"
+        ]
+      },
+      {
+        "species": "Kingdra",
+        "sets": [
+          "Kingdra-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Fergus",
+    "trainerClass": "Black Belt",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=2803",
+    "log": "logs/YBLUcrJA5ys/t2803",
+    "pokemon": [
+      {
+        "species": "Breloom",
+        "sets": [
+          "Breloom-4"
+        ]
+      },
+      {
+        "species": "Hariyama",
+        "sets": [
+          "Hariyama-3"
+        ]
+      },
+      {
+        "species": "Houndoom",
+        "sets": [
+          "Houndoom-2"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Xander",
+    "trainerClass": "Waiter",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=2884",
+    "log": "logs/YBLUcrJA5ys/t2884",
+    "pokemon": [
+      {
+        "species": "Salamence",
+        "sets": [
+          "Salamence-2"
+        ]
+      },
+      {
+        "species": "Gallade",
+        "sets": [
+          "Gallade-2"
+        ]
+      },
+      {
+        "species": "Tentacruel",
+        "sets": [
+          "Tentacruel-2"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Trista",
+    "trainerClass": "Idol",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=2978",
+    "log": "logs/YBLUcrJA5ys/t2978",
+    "pokemon": [
+      {
+        "species": "Torterra",
+        "sets": [
+          "Torterra-2"
+        ]
+      },
+      {
+        "species": "Blastoise",
+        "sets": [
+          "Blastoise-3"
+        ]
+      },
+      {
+        "species": "Venusaur",
+        "sets": [
+          "Venusaur-1",
+          "Venusaur-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Kira",
+    "trainerClass": "Bird Keeper",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=3055",
+    "log": "logs/YBLUcrJA5ys/t3055",
+    "pokemon": [
+      {
+        "species": "Gliscor",
+        "sets": [
+          "Gliscor-2"
+        ]
+      },
+      {
+        "species": "Salamence",
+        "sets": [
+          "Salamence-1",
+          "Salamence-2",
+          "Salamence-3",
+          "Salamence-4"
+        ]
+      },
+      {
+        "species": "Crobat",
+        "sets": [
+          "Crobat-2",
+          "Crobat-3"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Irene",
+    "trainerClass": "Psychic",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=3133",
+    "log": "logs/YBLUcrJA5ys/t3133",
+    "pokemon": [
+      {
+        "species": "Metagross",
+        "sets": [
+          "Metagross-3"
+        ]
+      },
+      {
+        "species": "Gardevoir",
+        "sets": [
+          "Gardevoir-1",
+          "Gardevoir-2",
+          "Gardevoir-3",
+          "Gardevoir-4"
+        ]
+      },
+      {
+        "species": "Exeggutor",
+        "sets": [
+          "Exeggutor-1",
+          "Exeggutor-2",
+          "Exeggutor-3",
+          "Exeggutor-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Pandora",
+    "trainerClass": "Pokéfan",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=3209",
+    "log": "logs/YBLUcrJA5ys/t3209",
+    "pokemon": [
+      {
+        "species": "Electrode",
+        "sets": [
+          "Electrode-4"
+        ]
+      },
+      {
+        "species": "Empoleon",
+        "sets": [
+          "Empoleon-4"
+        ]
+      },
+      {
+        "species": "Granbull",
+        "sets": [
+          "Granbull-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Maranda",
+    "trainerClass": "Idol",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=3263",
+    "log": "logs/YBLUcrJA5ys/t3263",
+    "pokemon": [
+      {
+        "species": "Ursaring",
+        "sets": [
+          "Ursaring-4"
+        ]
+      },
+      {
+        "species": "Jolteon",
+        "sets": [
+          "Jolteon-4"
+        ]
+      },
+      {
+        "species": "Blissey",
+        "sets": [
+          "Blissey-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Antonia",
+    "trainerClass": "PKMN Breeder",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=3351",
+    "log": "logs/YBLUcrJA5ys/t3351",
+    "pokemon": [
+      {
+        "species": "Ninetales",
+        "sets": [
+          "Ninetales-4"
+        ]
+      },
+      {
+        "species": "Drapion",
+        "sets": [
+          "Drapion-4"
+        ]
+      },
+      {
+        "species": "Yanmega",
+        "sets": [
+          "Yanmega-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Sawyer",
+    "trainerClass": "Ace Trainer",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=3436",
+    "log": "logs/YBLUcrJA5ys/t3436",
+    "pokemon": [
+      {
+        "species": "Articuno",
+        "sets": [
+          "Articuno-3"
+        ]
+      },
+      {
+        "species": "Regigigas",
+        "sets": [
+          "Regigigas-1"
+        ]
+      },
+      {
+        "species": "Cresselia",
+        "sets": [
+          "Cresselia-2"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Trista",
+    "trainerClass": "Idol",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=3515",
+    "log": "logs/YBLUcrJA5ys/t3515",
+    "pokemon": [
+      {
+        "species": "Charizard",
+        "sets": [
+          "Charizard-1"
+        ]
+      },
+      {
+        "species": "Infernape",
+        "sets": [
+          "Infernape-1",
+          "Infernape-2",
+          "Infernape-3",
+          "Infernape-4"
+        ]
+      },
+      {
+        "species": "Empoleon",
+        "sets": [
+          "Empoleon-1"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Flynn",
+    "trainerClass": "Scientist",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=3576",
+    "log": "logs/YBLUcrJA5ys/t3576",
+    "pokemon": [
+      {
+        "species": "Glaceon",
+        "sets": [
+          "Glaceon-2"
+        ]
+      },
+      {
+        "species": "Porygon2",
+        "sets": [
+          "Porygon2-2"
+        ]
+      },
+      {
+        "species": "Arcanine",
+        "sets": [
+          "Arcanine-2"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Vern",
+    "trainerClass": "Rancher",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=3714",
+    "log": "logs/YBLUcrJA5ys/t3714",
+    "pokemon": [
+      {
+        "species": "Hypno",
+        "sets": [
+          "Hypno-4"
+        ]
+      },
+      {
+        "species": "Marowak",
+        "sets": [
+          "Marowak-4"
+        ]
+      },
+      {
+        "species": "Froslass",
+        "sets": [
+          "Froslass-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Ambre",
+    "trainerClass": "Aroma Lady",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=3774",
+    "log": "logs/YBLUcrJA5ys/t3774",
+    "pokemon": [
+      {
+        "species": "Meganium",
+        "sets": [
+          "Meganium-3"
+        ]
+      },
+      {
+        "species": "Ludicolo",
+        "sets": [
+          "Ludicolo-2",
+          "Ludicolo-3",
+          "Ludicolo-4"
+        ]
+      },
+      {
+        "species": "Cradily",
+        "sets": [
+          "Cradily-3"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Fergus",
+    "trainerClass": "Black Belt",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=3830",
+    "log": "logs/YBLUcrJA5ys/t3830",
+    "pokemon": [
+      {
+        "species": "Entei",
+        "sets": [
+          "Entei-2"
+        ]
+      },
+      {
+        "species": "Breloom",
+        "sets": [
+          "Breloom-4"
+        ]
+      },
+      {
+        "species": "Medicham",
+        "sets": [
+          "Medicham-2",
+          "Medicham-3",
+          "Medicham-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Turner",
+    "trainerClass": "Pokéfan",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=3879",
+    "log": "logs/YBLUcrJA5ys/t3879",
+    "pokemon": [
+      {
+        "species": "Forretress",
+        "sets": [
+          "Forretress-4"
+        ]
+      },
+      {
+        "species": "Dewgong",
+        "sets": [
+          "Dewgong-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Elaine",
+    "trainerClass": "Reporter",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=3955",
+    "log": "logs/YBLUcrJA5ys/t3955",
+    "pokemon": [
+      {
+        "species": "Gardevoir",
+        "sets": [
+          "Gardevoir-4"
+        ]
+      },
+      {
+        "species": "Mr. Mime",
+        "sets": [
+          "Mr. Mime-1",
+          "Mr. Mime-2",
+          "Mr. Mime-3",
+          "Mr. Mime-4"
+        ]
+      },
+      {
+        "species": "Metagross",
+        "sets": [
+          "Metagross-1",
+          "Metagross-2",
+          "Metagross-3",
+          "Metagross-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Denver",
+    "trainerClass": "Psychic",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=4019",
+    "log": "logs/YBLUcrJA5ys/t4019",
+    "pokemon": [
+      {
+        "species": "Slowking",
+        "sets": [
+          "Slowking-3"
+        ]
+      },
+      {
+        "species": "Jynx",
+        "sets": [
+          "Jynx-1",
+          "Jynx-2",
+          "Jynx-3",
+          "Jynx-4"
+        ]
+      },
+      {
+        "species": "Medicham",
+        "sets": [
+          "Medicham-2"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Kristi",
+    "trainerClass": "Idol",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=4070",
+    "log": "logs/YBLUcrJA5ys/t4070",
+    "pokemon": [
+      {
+        "species": "Meganium",
+        "sets": [
+          "Meganium-3"
+        ]
+      },
+      {
+        "species": "Torterra",
+        "sets": [
+          "Torterra-1"
+        ]
+      },
+      {
+        "species": "Infernape",
+        "sets": [
+          "Infernape-1"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Ambre",
+    "trainerClass": "Aroma Lady",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=4111",
+    "log": "logs/YBLUcrJA5ys/t4111",
+    "pokemon": [
+      {
+        "species": "Shiftry",
+        "sets": [
+          "Shiftry-2"
+        ]
+      },
+      {
+        "species": "Victreebel",
+        "sets": [
+          "Victreebel-2",
+          "Victreebel-3",
+          "Victreebel-4"
+        ]
+      },
+      {
+        "species": "Exeggutor",
+        "sets": [
+          "Exeggutor-2",
+          "Exeggutor-3",
+          "Exeggutor-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Ross",
+    "trainerClass": "Roughneck",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=4195",
+    "log": "logs/YBLUcrJA5ys/t4195",
+    "pokemon": [
+      {
+        "species": "Sharpedo",
+        "sets": [
+          "Sharpedo-2"
+        ]
+      },
+      {
+        "species": "Shiftry",
+        "sets": [
+          "Shiftry-1",
+          "Shiftry-2",
+          "Shiftry-3",
+          "Shiftry-4"
+        ]
+      },
+      {
+        "species": "Weavile",
+        "sets": [
+          "Weavile-2"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Boris",
+    "trainerClass": "Rancher",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=4339",
+    "log": "logs/YBLUcrJA5ys/t4339",
+    "pokemon": [
+      {
+        "species": "Forretress",
+        "sets": [
+          "Forretress-4"
+        ]
+      },
+      {
+        "species": "Dewgong",
+        "sets": [
+          "Dewgong-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Cocoa",
+    "trainerClass": "Idol",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=4387",
+    "log": "logs/YBLUcrJA5ys/t4387",
+    "pokemon": [
+      {
+        "species": "Umbreon",
+        "sets": [
+          "Umbreon-1",
+          "Umbreon-4"
+        ]
+      },
+      {
+        "species": "Jolteon",
+        "sets": [
+          "Jolteon-1",
+          "Jolteon-2",
+          "Jolteon-3",
+          "Jolteon-4"
+        ]
+      },
+      {
+        "species": "Espeon",
+        "sets": [
+          "Espeon-1",
+          "Espeon-2",
+          "Espeon-3",
+          "Espeon-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Frank",
+    "trainerClass": "Clown",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=4505",
+    "log": "logs/YBLUcrJA5ys/t4505",
+    "pokemon": [
+      {
+        "species": "Gallade",
+        "sets": [
+          "Gallade-4"
+        ]
+      },
+      {
+        "species": "Espeon",
+        "sets": [
+          "Espeon-1",
+          "Espeon-2",
+          "Espeon-3",
+          "Espeon-4"
+        ]
+      },
+      {
+        "species": "Gengar",
+        "sets": [
+          "Gengar-1",
+          "Gengar-2",
+          "Gengar-3",
+          "Gengar-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Elise",
+    "trainerClass": "PKMN Ranger",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=4543",
+    "log": "logs/YBLUcrJA5ys/t4543",
+    "pokemon": [
+      {
+        "species": "Blaziken",
+        "sets": [
+          "Blaziken-4"
+        ]
+      },
+      {
+        "species": "Whiscash",
+        "sets": [
+          "Whiscash-4"
+        ]
+      },
+      {
+        "species": "Glalie",
+        "sets": [
+          "Glalie-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Leroy",
+    "trainerClass": "Collector",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=4633",
+    "log": "logs/YBLUcrJA5ys/t4633",
+    "pokemon": [
+      {
+        "species": "Miltank",
+        "sets": [
+          "Miltank-1"
+        ]
+      },
+      {
+        "species": "Tauros",
+        "sets": [
+          "Tauros-1"
+        ]
+      },
+      {
+        "species": "Glalie",
+        "sets": [
+          "Glalie-1"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Walton",
+    "trainerClass": "Ruin Maniac",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=4717",
+    "log": "logs/YBLUcrJA5ys/t4717",
+    "pokemon": [
+      {
+        "species": "Shuckle",
+        "sets": [
+          "Shuckle-4"
+        ]
+      },
+      {
+        "species": "Metagross",
+        "sets": [
+          "Metagross-1"
+        ]
+      },
+      {
+        "species": "Magnezone",
+        "sets": [
+          "Magnezone-3"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Alma",
+    "trainerClass": "PKMN Ranger",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=4802",
+    "log": "logs/YBLUcrJA5ys/t4802",
+    "pokemon": [
+      {
+        "species": "Raikou",
+        "sets": [
+          "Raikou-4"
+        ]
+      },
+      {
+        "species": "Suicune",
+        "sets": [
+          "Suicune-2"
+        ]
+      },
+      {
+        "species": "Articuno",
+        "sets": [
+          "Articuno-2"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Berkley",
+    "trainerClass": "Psychic",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=4880",
+    "log": "logs/YBLUcrJA5ys/t4880",
+    "pokemon": [
+      {
+        "species": "Mr. Mime",
+        "sets": [
+          "Mr. Mime-2"
+        ]
+      },
+      {
+        "species": "Alakazam",
+        "sets": [
+          "Alakazam-1",
+          "Alakazam-2",
+          "Alakazam-3",
+          "Alakazam-4"
+        ]
+      },
+      {
+        "species": "Gardevoir",
+        "sets": [
+          "Gardevoir-1",
+          "Gardevoir-2",
+          "Gardevoir-3",
+          "Gardevoir-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Elisha",
+    "trainerClass": "Aroma Lady",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=4916",
+    "log": "logs/YBLUcrJA5ys/t4916",
+    "pokemon": [
+      {
+        "species": "Meganium",
+        "sets": [
+          "Meganium-4"
+        ]
+      },
+      {
+        "species": "Breloom",
+        "sets": [
+          "Breloom-2",
+          "Breloom-3",
+          "Breloom-4"
+        ]
+      },
+      {
+        "species": "Cradily",
+        "sets": [
+          "Cradily-3"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Pandora",
+    "trainerClass": "Pokéfan",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=4972",
+    "log": "logs/YBLUcrJA5ys/t4972",
+    "pokemon": [
+      {
+        "species": "Bastiodon",
+        "sets": [
+          "Bastiodon-4"
+        ]
+      },
+      {
+        "species": "Empoleon",
+        "sets": [
+          "Empoleon-4"
+        ]
+      },
+      {
+        "species": "Hypno",
+        "sets": [
+          "Hypno-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Xander",
+    "trainerClass": "Waiter",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=5059",
+    "log": "logs/YBLUcrJA5ys/t5059",
+    "pokemon": [
+      {
+        "species": "Aerodactyl",
+        "sets": [
+          "Aerodactyl-2"
+        ]
+      },
+      {
+        "species": "Lapras",
+        "sets": [
+          "Lapras-2"
+        ]
+      },
+      {
+        "species": "Slaking",
+        "sets": [
+          "Slaking-2"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Flynn",
+    "trainerClass": "Scientist",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=5129",
+    "log": "logs/YBLUcrJA5ys/t5129",
+    "pokemon": [
+      {
+        "species": "Aggron",
+        "sets": [
+          "Aggron-2"
+        ]
+      },
+      {
+        "species": "Hippowdon",
+        "sets": [
+          "Hippowdon-2"
+        ]
+      },
+      {
+        "species": "Tentacruel",
+        "sets": [
+          "Tentacruel-2"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Leda",
+    "trainerClass": "Ace Trainer",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=5213",
+    "log": "logs/YBLUcrJA5ys/t5213",
+    "pokemon": [
+      {
+        "species": "Froslass",
+        "sets": [
+          "Froslass-2"
+        ]
+      },
+      {
+        "species": "Weavile",
+        "sets": [
+          "Weavile-1"
+        ]
+      },
+      {
+        "species": "Lapras",
+        "sets": [
+          "Lapras-1",
+          "Lapras-2",
+          "Lapras-3",
+          "Lapras-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Carlo",
+    "trainerClass": "Sailor",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=5295",
+    "log": "logs/YBLUcrJA5ys/t5295",
+    "pokemon": [
+      {
+        "species": "Breloom",
+        "sets": [
+          "Breloom-4"
+        ]
+      },
+      {
+        "species": "Gastrodon",
+        "sets": [
+          "Gastrodon-4"
+        ]
+      },
+      {
+        "species": "Milotic",
+        "sets": [
+          "Milotic-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Hilda",
+    "trainerClass": "Cyclist",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=5353",
+    "log": "logs/YBLUcrJA5ys/t5353",
+    "pokemon": [
+      {
+        "species": "Blaziken",
+        "sets": [
+          "Blaziken-3"
+        ]
+      },
+      {
+        "species": "Aerodactyl",
+        "sets": [
+          "Aerodactyl-2"
+        ]
+      },
+      {
+        "species": "Lucario",
+        "sets": [
+          "Lucario-1",
+          "Lucario-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Ward",
+    "trainerClass": "Cyclist",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=5475",
+    "log": "logs/YBLUcrJA5ys/t5475",
+    "pokemon": [
+      {
+        "species": "Toxicroak",
+        "sets": [
+          "Toxicroak-1"
+        ]
+      },
+      {
+        "species": "Staraptor",
+        "sets": [
+          "Staraptor-1",
+          "Staraptor-2",
+          "Staraptor-3",
+          "Staraptor-4"
+        ]
+      },
+      {
+        "species": "Zapdos",
+        "sets": [
+          "Zapdos-1",
+          "Zapdos-2",
+          "Zapdos-3",
+          "Zapdos-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Kristi",
+    "trainerClass": "Idol",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=5539",
+    "log": "logs/YBLUcrJA5ys/t5539",
+    "pokemon": [
+      {
+        "species": "Venusaur",
+        "sets": [
+          "Venusaur-3"
+        ]
+      },
+      {
+        "species": "Torterra",
+        "sets": [
+          "Torterra-3"
+        ]
+      },
+      {
+        "species": "Charizard",
+        "sets": [
+          "Charizard-1",
+          "Charizard-2",
+          "Charizard-3",
+          "Charizard-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Gunther",
+    "trainerClass": "PKMN Ranger",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=5614",
+    "log": "logs/YBLUcrJA5ys/t5614",
+    "pokemon": [
+      {
+        "species": "Kingdra",
+        "sets": [
+          "Kingdra-4"
+        ]
+      },
+      {
+        "species": "Lickilicky",
+        "sets": [
+          "Lickilicky-4"
+        ]
+      },
+      {
+        "species": "Lucario",
+        "sets": [
+          "Lucario-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Cocoa",
+    "trainerClass": "Idol",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=5667",
+    "log": "logs/YBLUcrJA5ys/t5667",
+    "pokemon": [
+      {
+        "species": "Leafeon",
+        "sets": [
+          "Leafeon-3"
+        ]
+      },
+      {
+        "species": "Jolteon",
+        "sets": [
+          "Jolteon-1"
+        ]
+      },
+      {
+        "species": "Espeon",
+        "sets": [
+          "Espeon-1",
+          "Espeon-2",
+          "Espeon-3",
+          "Espeon-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Ward",
+    "trainerClass": "Cyclist",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=5725",
+    "log": "logs/YBLUcrJA5ys/t5725",
+    "pokemon": [
+      {
+        "species": "Heracross",
+        "sets": [
+          "Heracross-1"
+        ]
+      },
+      {
+        "species": "Medicham",
+        "sets": [
+          "Medicham-2"
+        ]
+      },
+      {
+        "species": "Honchkrow",
+        "sets": [
+          "Honchkrow-1"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Ambre",
+    "trainerClass": "Aroma Lady",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=5921",
+    "log": "logs/YBLUcrJA5ys/t5921",
+    "pokemon": [
+      {
+        "species": "Vileplume",
+        "sets": [
+          "Vileplume-2",
+          "Vileplume-3",
+          "Vileplume-4"
+        ]
+      },
+      {
+        "species": "Victreebel",
+        "sets": [
+          "Victreebel-2",
+          "Victreebel-3",
+          "Victreebel-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Conway",
+    "trainerClass": "PI",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=5961",
+    "log": "logs/YBLUcrJA5ys/t5961",
+    "pokemon": [
+      {
+        "species": "Muk",
+        "sets": [
+          "Muk-4"
+        ]
+      },
+      {
+        "species": "Gastrodon",
+        "sets": [
+          "Gastrodon-3"
+        ]
+      },
+      {
+        "species": "Heatran",
+        "sets": [
+          "Heatran-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Janice",
+    "trainerClass": "Socialite",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=6296",
+    "log": "logs/YBLUcrJA5ys/t6296",
+    "pokemon": [
+      {
+        "species": "Ambipom",
+        "sets": [
+          "Ambipom-3"
+        ]
+      },
+      {
+        "species": "Vileplume",
+        "sets": [
+          "Vileplume-3"
+        ]
+      },
+      {
+        "species": "Raichu",
+        "sets": [
+          "Raichu-3"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Hilda",
+    "trainerClass": "Cyclist",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=6379",
+    "log": "logs/YBLUcrJA5ys/t6379",
+    "pokemon": [
+      {
+        "species": "Lucario",
+        "sets": [
+          "Lucario-3"
+        ]
+      },
+      {
+        "species": "Poliwrath",
+        "sets": [
+          "Poliwrath-1",
+          "Poliwrath-2",
+          "Poliwrath-3",
+          "Poliwrath-4"
+        ]
+      },
+      {
+        "species": "Blaziken",
+        "sets": [
+          "Blaziken-1",
+          "Blaziken-2",
+          "Blaziken-3",
+          "Blaziken-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Walton",
+    "trainerClass": "Ruin Maniac",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=6437",
+    "log": "logs/YBLUcrJA5ys/t6437",
+    "pokemon": [
+      {
+        "species": "Rhyperior",
+        "sets": [
+          "Rhyperior-4"
+        ]
+      },
+      {
+        "species": "Steelix",
+        "sets": [
+          "Steelix-1",
+          "Steelix-2",
+          "Steelix-3",
+          "Steelix-4"
+        ]
+      },
+      {
+        "species": "Aggron",
+        "sets": [
+          "Aggron-2"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Skip",
+    "trainerClass": "Cameraman",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=6572",
+    "log": "logs/YBLUcrJA5ys/t6572",
+    "pokemon": [
+      {
+        "species": "Jynx",
+        "sets": [
+          "Jynx-4"
+        ]
+      },
+      {
+        "species": "Espeon",
+        "sets": [
+          "Espeon-1",
+          "Espeon-2",
+          "Espeon-3",
+          "Espeon-4"
+        ]
+      },
+      {
+        "species": "Bronzong",
+        "sets": [
+          "Bronzong-1",
+          "Bronzong-2",
+          "Bronzong-3",
+          "Bronzong-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Joachim",
+    "trainerClass": "Gentleman",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=6655",
+    "log": "logs/YBLUcrJA5ys/t6655",
+    "pokemon": [
+      {
+        "species": "Regice",
+        "sets": [
+          "Regice-2"
+        ]
+      },
+      {
+        "species": "Heatran",
+        "sets": [
+          "Heatran-1",
+          "Heatran-2",
+          "Heatran-3",
+          "Heatran-4"
+        ]
+      },
+      {
+        "species": "Cresselia",
+        "sets": [
+          "Cresselia-3"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Elise",
+    "trainerClass": "PKMN Ranger",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=6721",
+    "log": "logs/YBLUcrJA5ys/t6721",
+    "pokemon": [
+      {
+        "species": "Slowbro",
+        "sets": [
+          "Slowbro-4"
+        ]
+      },
+      {
+        "species": "Ludicolo",
+        "sets": [
+          "Ludicolo-4"
+        ]
+      },
+      {
+        "species": "Medicham",
+        "sets": [
+          "Medicham-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Berkley",
+    "trainerClass": "Psychic",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=6772",
+    "log": "logs/YBLUcrJA5ys/t6772",
+    "pokemon": [
+      {
+        "species": "Bronzong",
+        "sets": [
+          "Bronzong-2"
+        ]
+      },
+      {
+        "species": "Slowbro",
+        "sets": [
+          "Slowbro-1",
+          "Slowbro-2",
+          "Slowbro-3",
+          "Slowbro-4"
+        ]
+      },
+      {
+        "species": "Metagross",
+        "sets": [
+          "Metagross-1",
+          "Metagross-2",
+          "Metagross-3",
+          "Metagross-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Europa",
+    "trainerClass": "Pokéfan",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=6830",
+    "log": "logs/YBLUcrJA5ys/t6830",
+    "pokemon": [
+      {
+        "species": "Nidoking",
+        "sets": [
+          "Nidoking-4"
+        ]
+      },
+      {
+        "species": "Toxicroak",
+        "sets": [
+          "Toxicroak-4"
+        ]
+      },
+      {
+        "species": "Froslass",
+        "sets": [
+          "Froslass-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Maranda",
+    "trainerClass": "Idol",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=6917",
+    "log": "logs/YBLUcrJA5ys/t6917",
+    "pokemon": [
+      {
+        "species": "Luxray",
+        "sets": [
+          "Luxray-4"
+        ]
+      },
+      {
+        "species": "Granbull",
+        "sets": [
+          "Granbull-4"
+        ]
+      },
+      {
+        "species": "Lickilicky",
+        "sets": [
+          "Lickilicky-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Tobias",
+    "trainerClass": "Guitarist",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=6980",
+    "log": "logs/YBLUcrJA5ys/t6980",
+    "pokemon": [
+      {
+        "species": "Manectric",
+        "sets": [
+          "Manectric-4"
+        ]
+      },
+      {
+        "species": "Slowking",
+        "sets": [
+          "Slowking-4"
+        ]
+      },
+      {
+        "species": "Honchkrow",
+        "sets": [
+          "Honchkrow-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Boris",
+    "trainerClass": "Rancher",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=7038",
+    "log": "logs/YBLUcrJA5ys/t7038",
+    "pokemon": [
+      {
+        "species": "Blaziken",
+        "sets": [
+          "Blaziken-4"
+        ]
+      },
+      {
+        "species": "Abomasnow",
+        "sets": [
+          "Abomasnow-4"
+        ]
+      },
+      {
+        "species": "Lopunny",
+        "sets": [
+          "Lopunny-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Costin",
+    "trainerClass": "Veteran",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=7081",
+    "log": "logs/YBLUcrJA5ys/t7081",
+    "pokemon": [
+      {
+        "species": "Cresselia",
+        "sets": [
+          "Cresselia-2"
+        ]
+      },
+      {
+        "species": "Articuno",
+        "sets": [
+          "Articuno-3",
+          "Articuno-4"
+        ]
+      },
+      {
+        "species": "Suicune",
+        "sets": [
+          "Suicune-2"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Ross",
+    "trainerClass": "Roughneck",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=7121",
+    "log": "logs/YBLUcrJA5ys/t7121",
+    "pokemon": [
+      {
+        "species": "Skuntank",
+        "sets": [
+          "Skuntank-1"
+        ]
+      },
+      {
+        "species": "Drapion",
+        "sets": [
+          "Drapion-1",
+          "Drapion-2",
+          "Drapion-3",
+          "Drapion-4"
+        ]
+      },
+      {
+        "species": "Froslass",
+        "sets": [
+          "Froslass-1",
+          "Froslass-2",
+          "Froslass-3",
+          "Froslass-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Daphne",
+    "trainerClass": "Ace Trainer",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=7185",
+    "log": "logs/YBLUcrJA5ys/t7185",
+    "pokemon": [
+      {
+        "species": "Gliscor",
+        "sets": [
+          "Gliscor-4"
+        ]
+      },
+      {
+        "species": "Probopass",
+        "sets": [
+          "Probopass-4"
+        ]
+      },
+      {
+        "species": "Tentacruel",
+        "sets": [
+          "Tentacruel-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Janice",
+    "trainerClass": "Socialite",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=7255",
+    "log": "logs/YBLUcrJA5ys/t7255",
+    "pokemon": [
+      {
+        "species": "Ludicolo",
+        "sets": [
+          "Ludicolo-3"
+        ]
+      },
+      {
+        "species": "Medicham",
+        "sets": [
+          "Medicham-3"
+        ]
+      },
+      {
+        "species": "Skarmory",
+        "sets": [
+          "Skarmory-3"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Turner",
+    "trainerClass": "Pokéfan",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=7325",
+    "log": "logs/YBLUcrJA5ys/t7325",
+    "pokemon": [
+      {
+        "species": "Cradily",
+        "sets": [
+          "Cradily-4"
+        ]
+      },
+      {
+        "species": "Infernape",
+        "sets": [
+          "Infernape-4"
+        ]
+      },
+      {
+        "species": "Venusaur",
+        "sets": [
+          "Venusaur-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Vanita",
+    "trainerClass": "Cyclist",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=7363",
+    "log": "logs/YBLUcrJA5ys/t7363",
+    "pokemon": [
+      {
+        "species": "Staraptor",
+        "sets": [
+          "Staraptor-2"
+        ]
+      },
+      {
+        "species": "Medicham",
+        "sets": [
+          "Medicham-1"
+        ]
+      },
+      {
+        "species": "Altaria",
+        "sets": [
+          "Altaria-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Nissa",
+    "trainerClass": "Idol",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=7409",
+    "log": "logs/YBLUcrJA5ys/t7409",
+    "pokemon": [
+      {
+        "species": "Leafeon",
+        "sets": [
+          "Leafeon-2"
+        ]
+      },
+      {
+        "species": "Flareon",
+        "sets": [
+          "Flareon-2"
+        ]
+      },
+      {
+        "species": "Vaporeon",
+        "sets": [
+          "Vaporeon-1",
+          "Vaporeon-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Maranda",
+    "trainerClass": "Idol",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=7484",
+    "log": "logs/YBLUcrJA5ys/t7484",
+    "pokemon": [
+      {
+        "species": "Blissey",
+        "sets": [
+          "Blissey-4"
+        ]
+      },
+      {
+        "species": "Granbull",
+        "sets": [
+          "Granbull-4"
+        ]
+      },
+      {
+        "species": "Luxray",
+        "sets": [
+          "Luxray-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Hilda",
+    "trainerClass": "Cyclist",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=7606",
+    "log": "logs/YBLUcrJA5ys/t7606",
+    "pokemon": [
+      {
+        "species": "Dragonite",
+        "sets": [
+          "Dragonite-2"
+        ]
+      },
+      {
+        "species": "Skarmory",
+        "sets": [
+          "Skarmory-2"
+        ]
+      },
+      {
+        "species": "Breloom",
+        "sets": [
+          "Breloom-1"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Lew",
+    "trainerClass": "Ace Trainer",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=7660",
+    "log": "logs/YBLUcrJA5ys/t7660",
+    "pokemon": [
+      {
+        "species": "Glaceon",
+        "sets": [
+          "Glaceon-3"
+        ]
+      },
+      {
+        "species": "Froslass",
+        "sets": [
+          "Froslass-1",
+          "Froslass-2",
+          "Froslass-3",
+          "Froslass-4"
+        ]
+      },
+      {
+        "species": "Walrein",
+        "sets": [
+          "Walrein-1"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Leslie",
+    "trainerClass": "Waitress",
+    "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=7749",
+    "log": "logs/YBLUcrJA5ys/t7749",
+    "pokemon": [
+      {
+        "species": "Arcanine",
+        "sets": [
+          "Arcanine-2"
+        ]
+      },
+      {
+        "species": "Salamence",
+        "sets": [
+          "Salamence-2"
+        ]
+      },
+      {
+        "species": "Espeon",
+        "sets": [
+          "Espeon-2"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Iggy",
+    "trainerClass": "Guitarist",
+    "timestamp": "https://www.youtube.com/watch?v=0M3BkbstmVY&t=27",
+    "log": "logs/0M3BkbstmVY/t27",
+    "pokemon": [
+      {
+        "species": "Electrode",
+        "sets": [
+          "Electrode-1"
+        ]
+      },
+      {
+        "species": "Drifblim",
+        "sets": [
+          "Drifblim-1",
+          "Drifblim-4"
+        ]
+      },
+      {
+        "species": "Dusknoir",
+        "sets": [
+          "Dusknoir-1",
+          "Dusknoir-2",
+          "Dusknoir-3",
+          "Dusknoir-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "River",
+    "trainerClass": "PI",
+    "timestamp": "https://www.youtube.com/watch?v=0M3BkbstmVY&t=159",
+    "log": "logs/0M3BkbstmVY/t159",
+    "pokemon": [
+      {
+        "species": "Flygon",
+        "sets": [
+          "Flygon-2"
+        ]
+      },
+      {
+        "species": "Weezing",
+        "sets": [
+          "Weezing-3"
+        ]
+      },
+      {
+        "species": "Rhyperior",
+        "sets": [
+          "Rhyperior-3"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Chloe",
+    "trainerClass": "Ace Trainer",
+    "timestamp": "https://www.youtube.com/watch?v=0M3BkbstmVY&t=238",
+    "log": "logs/0M3BkbstmVY/t238",
+    "pokemon": [
+      {
+        "species": "Registeel",
+        "sets": [
+          "Registeel-2"
+        ]
+      },
+      {
+        "species": "Regice",
+        "sets": [
+          "Regice-1"
+        ]
+      },
+      {
+        "species": "Regigigas",
+        "sets": [
+          "Regigigas-1"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Nicolas",
+    "trainerClass": "Dragon Tamer",
+    "timestamp": "https://www.youtube.com/watch?v=0M3BkbstmVY&t=285",
+    "log": "logs/0M3BkbstmVY/t285",
+    "pokemon": [
+      {
+        "species": "Kingdra",
+        "sets": [
+          "Kingdra-4"
+        ]
+      },
+      {
+        "species": "Garchomp",
+        "sets": [
+          "Garchomp-1"
+        ]
+      },
+      {
+        "species": "Latias",
+        "sets": [
+          "Latias-1"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Freddy",
+    "trainerClass": "Camper",
+    "timestamp": "https://www.youtube.com/watch?v=0M3BkbstmVY&t=351",
+    "log": "logs/0M3BkbstmVY/t351",
+    "pokemon": [
+      {
+        "species": "Magnezone",
+        "sets": [
+          "Magnezone-4"
+        ]
+      },
+      {
+        "species": "Pinsir",
+        "sets": [
+          "Pinsir-4"
+        ]
+      },
+      {
+        "species": "Gardevoir",
+        "sets": [
+          "Gardevoir-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Gunther",
+    "trainerClass": "PKMN Ranger",
+    "timestamp": "https://www.youtube.com/watch?v=0M3BkbstmVY&t=446",
+    "log": "logs/0M3BkbstmVY/t446",
+    "pokemon": [
+      {
+        "species": "Ursaring",
+        "sets": [
+          "Ursaring-4"
+        ]
+      },
+      {
+        "species": "Arcanine",
+        "sets": [
+          "Arcanine-4"
+        ]
+      },
+      {
+        "species": "Gengar",
+        "sets": [
+          "Gengar-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Inga",
+    "trainerClass": "Picnicker",
+    "timestamp": "https://www.youtube.com/watch?v=0M3BkbstmVY&t=506",
+    "log": "logs/0M3BkbstmVY/t506",
+    "pokemon": [
+      {
+        "species": "Yanmega",
+        "sets": [
+          "Yanmega-4"
+        ]
+      },
+      {
+        "species": "Salamence",
+        "sets": [
+          "Salamence-4"
+        ]
+      },
+      {
+        "species": "Umbreon",
+        "sets": [
+          "Umbreon-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Antonia",
+    "trainerClass": "PKMN Breeder",
+    "timestamp": "https://www.youtube.com/watch?v=0M3BkbstmVY&t=590",
+    "log": "logs/0M3BkbstmVY/t590",
+    "pokemon": [
+      {
+        "species": "Gengar",
+        "sets": [
+          "Gengar-4"
+        ]
+      },
+      {
+        "species": "Machamp",
+        "sets": [
+          "Machamp-4"
+        ]
+      },
+      {
+        "species": "Starmie",
+        "sets": [
+          "Starmie-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Vern",
+    "trainerClass": "Rancher",
+    "timestamp": "https://www.youtube.com/watch?v=0M3BkbstmVY&t=655",
+    "log": "logs/0M3BkbstmVY/t655",
+    "pokemon": [
+      {
+        "species": "Empoleon",
+        "sets": [
+          "Empoleon-4"
+        ]
+      },
+      {
+        "species": "Swampert",
+        "sets": [
+          "Swampert-4"
+        ]
+      },
+      {
+        "species": "Blaziken",
+        "sets": [
+          "Blaziken-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Sawyer",
+    "trainerClass": "Ace Trainer",
+    "timestamp": "https://www.youtube.com/watch?v=0M3BkbstmVY&t=728",
+    "log": "logs/0M3BkbstmVY/t728",
+    "pokemon": [
+      {
+        "species": "Regirock",
+        "sets": [
+          "Regirock-4"
+        ]
+      },
+      {
+        "species": "Articuno",
+        "sets": [
+          "Articuno-3",
+          "Articuno-4"
+        ]
+      },
+      {
+        "species": "Raikou",
+        "sets": [
+          "Raikou-1"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Dimitri",
+    "trainerClass": "Jogger",
+    "timestamp": "https://www.youtube.com/watch?v=0M3BkbstmVY&t=863",
+    "log": "logs/0M3BkbstmVY/t863",
+    "pokemon": [
+      {
+        "species": "Exeggutor",
+        "sets": [
+          "Exeggutor-3"
+        ]
+      },
+      {
+        "species": "Roserade",
+        "sets": [
+          "Roserade-3"
+        ]
+      },
+      {
+        "species": "Yanmega",
+        "sets": [
+          "Yanmega-3"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Costin",
+    "trainerClass": "Veteran",
+    "timestamp": "https://www.youtube.com/watch?v=0M3BkbstmVY&t=955",
+    "log": "logs/0M3BkbstmVY/t955",
+    "pokemon": [
+      {
+        "species": "Regirock",
+        "sets": [
+          "Regirock-2"
+        ]
+      },
+      {
+        "species": "Regigigas",
+        "sets": [
+          "Regigigas-3"
+        ]
+      },
+      {
+        "species": "Entei",
+        "sets": [
+          "Entei-1"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Newman",
+    "trainerClass": "Collector",
+    "timestamp": "https://www.youtube.com/watch?v=0M3BkbstmVY&t=1028",
+    "log": "logs/0M3BkbstmVY/t1028",
+    "pokemon": [
+      {
+        "species": "Drapion",
+        "sets": [
+          "Drapion-1"
+        ]
+      },
+      {
+        "species": "Gliscor",
+        "sets": [
+          "Gliscor-1"
+        ]
+      },
+      {
+        "species": "Rhyperior",
+        "sets": [
+          "Rhyperior-1"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Clive",
+    "trainerClass": "Cyclist",
+    "timestamp": "https://www.youtube.com/watch?v=0M3BkbstmVY&t=1121",
+    "log": "logs/0M3BkbstmVY/t1121",
+    "pokemon": [
+      {
+        "species": "Togekiss",
+        "sets": [
+          "Togekiss-2"
+        ]
+      },
+      {
+        "species": "Toxicroak",
+        "sets": [
+          "Toxicroak-1",
+          "Toxicroak-2",
+          "Toxicroak-3",
+          "Toxicroak-4"
+        ]
+      },
+      {
+        "species": "Aerodactyl",
+        "sets": [
+          "Aerodactyl-1",
+          "Aerodactyl-2",
+          "Aerodactyl-3",
+          "Aerodactyl-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "River",
+    "trainerClass": "PI",
+    "timestamp": "https://www.youtube.com/watch?v=0M3BkbstmVY&t=1194",
+    "log": "logs/0M3BkbstmVY/t1194",
+    "pokemon": [
+      {
+        "species": "Metagross",
+        "sets": [
+          "Metagross-4"
+        ]
+      },
+      {
+        "species": "Walrein",
+        "sets": [
+          "Walrein-3"
+        ]
+      },
+      {
+        "species": "Shiftry",
+        "sets": [
+          "Shiftry-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Thad",
+    "trainerClass": "Ace Trainer",
+    "timestamp": "https://www.youtube.com/watch?v=0M3BkbstmVY&t=1753",
+    "log": "logs/0M3BkbstmVY/t1753",
+    "pokemon": [
+      {
+        "species": "Walrein",
+        "sets": [
+          "Walrein-2"
+        ]
+      },
+      {
+        "species": "Dewgong",
+        "sets": [
+          "Dewgong-1",
+          "Dewgong-2",
+          "Dewgong-3",
+          "Dewgong-4"
+        ]
+      },
+      {
+        "species": "Articuno",
+        "sets": [
+          "Articuno-3",
+          "Articuno-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Warren",
+    "trainerClass": "Waiter",
+    "timestamp": "https://www.youtube.com/watch?v=0M3BkbstmVY&t=1905",
+    "log": "logs/0M3BkbstmVY/t1905",
+    "pokemon": [
+      {
+        "species": "Altaria",
+        "sets": [
+          "Altaria-2"
+        ]
+      },
+      {
+        "species": "Staraptor",
+        "sets": [
+          "Staraptor-2"
+        ]
+      },
+      {
+        "species": "Mr. Mime",
+        "sets": [
+          "Mr. Mime-2"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Andre",
+    "trainerClass": "Camper",
+    "timestamp": "https://www.youtube.com/watch?v=0M3BkbstmVY&t=2052",
+    "log": "logs/0M3BkbstmVY/t2052",
+    "pokemon": [
+      {
+        "species": "Machamp",
+        "sets": [
+          "Machamp-4"
+        ]
+      },
+      {
+        "species": "Flareon",
+        "sets": [
+          "Flareon-4"
+        ]
+      },
+      {
+        "species": "Scizor",
+        "sets": [
+          "Scizor-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Nissa",
+    "trainerClass": "Idol",
+    "timestamp": "https://www.youtube.com/watch?v=0M3BkbstmVY&t=2112",
+    "log": "logs/0M3BkbstmVY/t2112",
+    "pokemon": [
+      {
+        "species": "Glaceon",
+        "sets": [
+          "Glaceon-1"
+        ]
+      },
+      {
+        "species": "Espeon",
+        "sets": [
+          "Espeon-1",
+          "Espeon-2",
+          "Espeon-3",
+          "Espeon-4"
+        ]
+      },
+      {
+        "species": "Vaporeon",
+        "sets": [
+          "Vaporeon-1"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Flynn",
+    "trainerClass": "Scientist",
+    "timestamp": "https://www.youtube.com/watch?v=0M3BkbstmVY&t=2303",
+    "log": "logs/0M3BkbstmVY/t2303",
+    "pokemon": [
+      {
+        "species": "Lickilicky",
+        "sets": [
+          "Lickilicky-2"
+        ]
+      },
+      {
+        "species": "Kingdra",
+        "sets": [
+          "Kingdra-2"
+        ]
+      },
+      {
+        "species": "Shuckle",
+        "sets": [
+          "Shuckle-2"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Kira",
+    "trainerClass": "Bird Keeper",
+    "timestamp": "https://www.youtube.com/watch?v=0M3BkbstmVY&t=2366",
+    "log": "logs/0M3BkbstmVY/t2366",
+    "pokemon": [
+      {
+        "species": "Gyarados",
+        "sets": [
+          "Gyarados-1"
+        ]
+      },
+      {
+        "species": "Aerodactyl",
+        "sets": [
+          "Aerodactyl-1",
+          "Aerodactyl-2",
+          "Aerodactyl-3",
+          "Aerodactyl-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "River",
+    "trainerClass": "PI",
+    "timestamp": "https://www.youtube.com/watch?v=0M3BkbstmVY&t=2466",
+    "log": "logs/0M3BkbstmVY/t2466",
+    "pokemon": [
+      {
+        "species": "Dugtrio",
+        "sets": [
+          "Dugtrio-3"
+        ]
+      },
+      {
+        "species": "Donphan",
+        "sets": [
+          "Donphan-4"
+        ]
+      },
+      {
+        "species": "Skuntank",
+        "sets": [
+          "Skuntank-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Leroy",
+    "trainerClass": "Collector",
+    "timestamp": "https://www.youtube.com/watch?v=0M3BkbstmVY&t=2528",
+    "log": "logs/0M3BkbstmVY/t2528",
+    "pokemon": [
+      {
+        "species": "Blastoise",
+        "sets": [
+          "Blastoise-1"
+        ]
+      },
+      {
+        "species": "Dewgong",
+        "sets": [
+          "Dewgong-1"
+        ]
+      },
+      {
+        "species": "Electrode",
+        "sets": [
+          "Electrode-1"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Ross",
+    "trainerClass": "Roughneck",
+    "timestamp": "https://www.youtube.com/watch?v=0M3BkbstmVY&t=2585",
+    "log": "logs/0M3BkbstmVY/t2585",
+    "pokemon": [
+      {
+        "species": "Gengar",
+        "sets": [
+          "Gengar-3"
+        ]
+      },
+      {
+        "species": "Mismagius",
+        "sets": [
+          "Mismagius-4"
+        ]
+      },
+      {
+        "species": "Absol",
+        "sets": [
+          "Absol-3"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Newman",
+    "trainerClass": "Collector",
+    "timestamp": "https://www.youtube.com/watch?v=0M3BkbstmVY&t=2659",
+    "log": "logs/0M3BkbstmVY/t2659",
+    "pokemon": [
+      {
+        "species": "Porygon2",
+        "sets": [
+          "Porygon2-1"
+        ]
+      },
+      {
+        "species": "Tangrowth",
+        "sets": [
+          "Tangrowth-1"
+        ]
+      },
+      {
+        "species": "Ursaring",
+        "sets": [
+          "Ursaring-1"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Nissa",
+    "trainerClass": "Idol",
+    "timestamp": "https://www.youtube.com/watch?v=0M3BkbstmVY&t=2804",
+    "log": "logs/0M3BkbstmVY/t2804",
+    "pokemon": [
+      {
+        "species": "Flareon",
+        "sets": [
+          "Flareon-4"
+        ]
+      },
+      {
+        "species": "Leafeon",
+        "sets": [
+          "Leafeon-1",
+          "Leafeon-2",
+          "Leafeon-3",
+          "Leafeon-4"
+        ]
+      },
+      {
+        "species": "Umbreon",
+        "sets": [
+          "Umbreon-3"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Frank",
+    "trainerClass": "Clown",
+    "timestamp": "https://www.youtube.com/watch?v=0M3BkbstmVY&t=2863",
+    "log": "logs/0M3BkbstmVY/t2863",
+    "pokemon": [
+      {
+        "species": "Bronzong",
+        "sets": [
+          "Bronzong-2"
+        ]
+      },
+      {
+        "species": "Slowbro",
+        "sets": [
+          "Slowbro-1",
+          "Slowbro-2",
+          "Slowbro-3",
+          "Slowbro-4"
+        ]
+      },
+      {
+        "species": "Jynx",
+        "sets": [
+          "Jynx-1",
+          "Jynx-2",
+          "Jynx-3",
+          "Jynx-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Rioha",
+    "trainerClass": "Socialite",
+    "timestamp": "https://www.youtube.com/watch?v=0M3BkbstmVY&t=2929",
+    "log": "logs/0M3BkbstmVY/t2929",
+    "pokemon": [
+      {
+        "species": "Zapdos",
+        "sets": [
+          "Zapdos-1"
+        ]
+      },
+      {
+        "species": "Regigigas",
+        "sets": [
+          "Regigigas-4"
+        ]
+      },
+      {
+        "species": "Regice",
+        "sets": [
+          "Regice-1",
+          "Regice-2",
+          "Regice-3",
+          "Regice-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Alfred",
+    "trainerClass": "Veteran",
+    "timestamp": "https://www.youtube.com/watch?v=0M3BkbstmVY&t=3064",
+    "log": "logs/0M3BkbstmVY/t3064",
+    "pokemon": [
+      {
+        "species": "Arcanine",
+        "sets": [
+          "Arcanine-3"
+        ]
+      },
+      {
+        "species": "Steelix",
+        "sets": [
+          "Steelix-3"
+        ]
+      },
+      {
+        "species": "Ninetales",
+        "sets": [
+          "Ninetales-3"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Zorya",
+    "trainerClass": "PKMN Breeder",
+    "timestamp": "https://www.youtube.com/watch?v=0M3BkbstmVY&t=3118",
+    "log": "logs/0M3BkbstmVY/t3118",
+    "pokemon": [
+      {
+        "species": "Leafeon",
+        "sets": [
+          "Leafeon-4"
+        ]
+      },
+      {
+        "species": "Aggron",
+        "sets": [
+          "Aggron-4"
+        ]
+      },
+      {
+        "species": "Lapras",
+        "sets": [
+          "Lapras-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Becky",
+    "trainerClass": "Beauty",
+    "timestamp": "https://www.youtube.com/watch?v=0M3BkbstmVY&t=3163",
+    "log": "logs/0M3BkbstmVY/t3163",
+    "pokemon": [
+      {
+        "species": "Hariyama",
+        "sets": [
+          "Hariyama-3"
+        ]
+      },
+      {
+        "species": "Dugtrio",
+        "sets": [
+          "Dugtrio-3"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Karston",
+    "trainerClass": "Gentleman",
+    "timestamp": "https://www.youtube.com/watch?v=0M3BkbstmVY&t=3228",
+    "log": "logs/0M3BkbstmVY/t3228",
+    "pokemon": [
+      {
+        "species": "Arcanine",
+        "sets": [
+          "Arcanine-4"
+        ]
+      },
+      {
+        "species": "Ursaring",
+        "sets": [
+          "Ursaring-4"
+        ]
+      },
+      {
+        "species": "Probopass",
+        "sets": [
+          "Probopass-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Ginger",
+    "trainerClass": "Cowgirl",
+    "timestamp": "https://www.youtube.com/watch?v=0M3BkbstmVY&t=3294",
+    "log": "logs/0M3BkbstmVY/t3294",
+    "pokemon": [
+      {
+        "species": "Skuntank",
+        "sets": [
+          "Skuntank-4"
+        ]
+      },
+      {
+        "species": "Ambipom",
+        "sets": [
+          "Ambipom-4"
+        ]
+      },
+      {
+        "species": "Lanturn",
+        "sets": [
+          "Lanturn-4"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Lew",
+    "trainerClass": "Ace Trainer",
+    "timestamp": "https://www.youtube.com/watch?v=0M3BkbstmVY&t=3387",
+    "log": "logs/0M3BkbstmVY/t3387",
+    "pokemon": [
+      {
+        "species": "Articuno",
+        "sets": [
+          "Articuno-4"
+        ]
+      },
+      {
+        "species": "Lapras",
+        "sets": [
+          "Lapras-1",
+          "Lapras-2",
+          "Lapras-3",
+          "Lapras-4"
+        ]
+      },
+      {
+        "species": "Abomasnow",
+        "sets": [
+          "Abomasnow-1"
+        ]
+      }
+    ]
+  },
+  {
+    "trainerName": "Turner",
+    "trainerClass": "Pokéfan",
+    "timestamp": "https://www.youtube.com/watch?v=0M3BkbstmVY&t=3487",
+    "log": "logs/0M3BkbstmVY/t3487",
+    "pokemon": [
+      {
+        "species": "Rapidash",
+        "sets": [
+          "Rapidash-4"
+        ]
+      },
+      {
+        "species": "Staraptor",
+        "sets": [
+          "Staraptor-4"
+        ]
+      }
+    ]
   }
 ]
