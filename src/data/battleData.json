@@ -194,6 +194,12 @@
         ]
       },
       {
+        "species": "Cyndaquil",
+        "sets": [
+          "Cyndaquil-1"
+        ]
+      },
+      {
         "species": "Starly",
         "sets": [
           "Starly-1"
@@ -556,6 +562,12 @@
         "sets": [
           "Jynx-1"
         ]
+      },
+      {
+        "species": "Quagsire",
+        "sets": [
+          "Quagsire-1"
+        ]
       }
     ]
   },
@@ -855,6 +867,12 @@
         "species": "Forretress",
         "sets": [
           "Forretress-2"
+        ]
+      },
+      {
+        "species": "Quagsire",
+        "sets": [
+          "Quagsire-2"
         ]
       },
       {
@@ -1168,6 +1186,12 @@
         "sets": [
           "Flygon-3"
         ]
+      },
+      {
+        "species": "Nidoqueen",
+        "sets": [
+          "Nidoqueen-3"
+        ]
       }
     ]
   },
@@ -1187,6 +1211,12 @@
         "species": "Salamence",
         "sets": [
           "Salamence-3"
+        ]
+      },
+      {
+        "species": "Vespiquen",
+        "sets": [
+          "Vespiquen-3"
         ]
       }
     ]
@@ -1729,6 +1759,12 @@
         "species": "Seadra",
         "sets": [
           "Seadra-2"
+        ]
+      },
+      {
+        "species": "Quilava",
+        "sets": [
+          "Quilava-2"
         ]
       }
     ]
@@ -4429,6 +4465,12 @@
         ]
       },
       {
+        "species": "Nidoqueen",
+        "sets": [
+          "Nidoqueen-2"
+        ]
+      },
+      {
         "species": "Skuntank",
         "sets": [
           "Skuntank-3"
@@ -4911,6 +4953,15 @@
           "Gliscor-3",
           "Gliscor-4"
         ]
+      },
+      {
+        "species": "Vespiquen",
+        "sets": [
+          "Vespiquen-1",
+          "Vespiquen-2",
+          "Vespiquen-3",
+          "Vespiquen-4"
+        ]
       }
     ]
   },
@@ -4951,6 +5002,12 @@
         "species": "Dugtrio",
         "sets": [
           "Dugtrio-4"
+        ]
+      },
+      {
+        "species": "Vespiquen",
+        "sets": [
+          "Vespiquen-4"
         ]
       },
       {
@@ -5182,6 +5239,12 @@
     "log": "logs/JhP89MwRhmA/t2447",
     "pokemon": [
       {
+        "species": "Quagsire",
+        "sets": [
+          "Quagsire-4"
+        ]
+      },
+      {
         "species": "Granbull",
         "sets": [
           "Granbull-4"
@@ -5253,6 +5316,12 @@
     "timestamp": "https://www.youtube.com/watch?v=JhP89MwRhmA&t=2990",
     "log": "logs/JhP89MwRhmA/t2990",
     "pokemon": [
+      {
+        "species": "Bronzong",
+        "sets": [
+          "Bronzong-4"
+        ]
+      },
       {
         "species": "Drapion",
         "sets": [
@@ -5623,6 +5692,12 @@
         "species": "Skuntank",
         "sets": [
           "Skuntank-4"
+        ]
+      },
+      {
+        "species": "Vespiquen",
+        "sets": [
+          "Vespiquen-4"
         ]
       }
     ]
@@ -6192,6 +6267,12 @@
         "species": "Mamoswine",
         "sets": [
           "Mamoswine-2"
+        ]
+      },
+      {
+        "species": "Nidoqueen",
+        "sets": [
+          "Nidoqueen-2"
         ]
       }
     ]
@@ -6976,6 +7057,12 @@
         "sets": [
           "Torterra-4"
         ]
+      },
+      {
+        "species": "Vespiquen",
+        "sets": [
+          "Vespiquen-4"
+        ]
       }
     ]
   },
@@ -7540,6 +7627,15 @@
           "Latios-3",
           "Latios-4"
         ]
+      },
+      {
+        "species": "Regice",
+        "sets": [
+          "Regice-1",
+          "Regice-2",
+          "Regice-3",
+          "Regice-4"
+        ]
       }
     ]
   },
@@ -7609,6 +7705,12 @@
     "timestamp": "https://www.youtube.com/watch?v=JhP89MwRhmA&t=14257",
     "log": "logs/JhP89MwRhmA/t14257",
     "pokemon": [
+      {
+        "species": "Quagsire",
+        "sets": [
+          "Quagsire-4"
+        ]
+      },
       {
         "species": "Wailord",
         "sets": [
@@ -7892,6 +7994,12 @@
         "species": "Drifblim",
         "sets": [
           "Drifblim-4"
+        ]
+      },
+      {
+        "species": "Flygon",
+        "sets": [
+          "Flygon-2"
         ]
       }
     ]
@@ -9099,9 +9207,6 @@
       {
         "species": "Metagross",
         "sets": [
-          "Metagross-1",
-          "Metagross-2",
-          "Metagross-3",
           "Metagross-4"
         ]
       }
@@ -9282,6 +9387,12 @@
     "timestamp": "https://www.youtube.com/watch?v=fMnDfcWo5RI&t=6709",
     "log": "logs/fMnDfcWo5RI/t6709",
     "pokemon": [
+      {
+        "species": "Quagsire",
+        "sets": [
+          "Quagsire-4"
+        ]
+      },
       {
         "species": "Torterra",
         "sets": [
@@ -9846,6 +9957,12 @@
     "log": "logs/fMnDfcWo5RI/t9117",
     "pokemon": [
       {
+        "species": "Quagsire",
+        "sets": [
+          "Quagsire-4"
+        ]
+      },
+      {
         "species": "Breloom",
         "sets": [
           "Breloom-4"
@@ -10102,6 +10219,12 @@
     "timestamp": "https://www.youtube.com/watch?v=fMnDfcWo5RI&t=10259",
     "log": "logs/fMnDfcWo5RI/t10259",
     "pokemon": [
+      {
+        "species": "Vespiquen",
+        "sets": [
+          "Vespiquen-4"
+        ]
+      },
       {
         "species": "Whiscash",
         "sets": [
@@ -10536,6 +10659,12 @@
     "log": "logs/fMnDfcWo5RI/t12109",
     "pokemon": [
       {
+        "species": "Quagsire",
+        "sets": [
+          "Quagsire-3"
+        ]
+      },
+      {
         "species": "Golem",
         "sets": [
           "Golem-3"
@@ -10674,6 +10803,15 @@
         "species": "Kingdra",
         "sets": [
           "Kingdra-4"
+        ]
+      },
+      {
+        "species": "Slowbro",
+        "sets": [
+          "Slowbro-1",
+          "Slowbro-2",
+          "Slowbro-3",
+          "Slowbro-4"
         ]
       },
       {
@@ -12236,6 +12374,12 @@
         ]
       },
       {
+        "species": "Nidoqueen",
+        "sets": [
+          "Nidoqueen-1"
+        ]
+      },
+      {
         "species": "Mismagius",
         "sets": [
           "Mismagius-1",
@@ -12447,6 +12591,12 @@
     "timestamp": "https://www.youtube.com/watch?v=5uuo59cidnc&t=8169",
     "log": "logs/5uuo59cidnc/t8169",
     "pokemon": [
+      {
+        "species": "Vespiquen",
+        "sets": [
+          "Vespiquen-1"
+        ]
+      },
       {
         "species": "Yanmega",
         "sets": [
@@ -14759,6 +14909,12 @@
           "Rhyperior-3",
           "Rhyperior-4"
         ]
+      },
+      {
+        "species": "Nidoqueen",
+        "sets": [
+          "Nidoqueen-2"
+        ]
       }
     ]
   },
@@ -14794,6 +14950,12 @@
     "timestamp": "https://www.youtube.com/watch?v=Wj_vbD5jaXo&t=9256",
     "log": "logs/Wj_vbD5jaXo/t9256",
     "pokemon": [
+      {
+        "species": "Flareon",
+        "sets": [
+          "Flareon-4"
+        ]
+      },
       {
         "species": "Hippowdon",
         "sets": [
@@ -15066,6 +15228,12 @@
     "timestamp": "https://www.youtube.com/watch?v=Wj_vbD5jaXo&t=9951",
     "log": "logs/Wj_vbD5jaXo/t9951",
     "pokemon": [
+      {
+        "species": "Cradily",
+        "sets": [
+          "Cradily-4"
+        ]
+      },
       {
         "species": "Forretress",
         "sets": [
@@ -15869,6 +16037,12 @@
         "species": "Kingdra",
         "sets": [
           "Kingdra-4"
+        ]
+      },
+      {
+        "species": "Quagsire",
+        "sets": [
+          "Quagsire-3"
         ]
       },
       {
@@ -17764,6 +17938,12 @@
         ]
       },
       {
+        "species": "Lopunny",
+        "sets": [
+          "Lopunny-4"
+        ]
+      },
+      {
         "species": "Blaziken",
         "sets": [
           "Blaziken-4"
@@ -18120,9 +18300,7 @@
         "species": "Lanturn",
         "sets": [
           "Lanturn-1",
-          "Lanturn-2",
-          "Lanturn-3",
-          "Lanturn-4"
+          "Lanturn-2"
         ]
       }
     ]
@@ -18307,6 +18485,12 @@
         "species": "Donphan",
         "sets": [
           "Donphan-4"
+        ]
+      },
+      {
+        "species": "Shiftry",
+        "sets": [
+          "Shiftry-4"
         ]
       }
     ]
@@ -18927,6 +19111,12 @@
     "timestamp": "https://www.youtube.com/watch?v=DrK-Cq76yzM&t=8310",
     "log": "logs/DrK-Cq76yzM/t8310",
     "pokemon": [
+      {
+        "species": "Quagsire",
+        "sets": [
+          "Quagsire-4"
+        ]
+      },
       {
         "species": "Toxicroak",
         "sets": [
@@ -19573,6 +19763,12 @@
     "log": "logs/DrK-Cq76yzM/t11362",
     "pokemon": [
       {
+        "species": "Vespiquen",
+        "sets": [
+          "Vespiquen-3"
+        ]
+      },
+      {
         "species": "Salamence",
         "sets": [
           "Salamence-1",
@@ -20041,9 +20237,7 @@
       {
         "species": "Cradily",
         "sets": [
-          "Cradily-2",
-          "Cradily-3",
-          "Cradily-4"
+          "Cradily-2"
         ]
       }
     ]
@@ -21202,6 +21396,12 @@
         ]
       },
       {
+        "species": "Nidoqueen",
+        "sets": [
+          "Nidoqueen-3"
+        ]
+      },
+      {
         "species": "Shiftry",
         "sets": [
           "Shiftry-3"
@@ -21510,9 +21710,7 @@
         "species": "Lanturn",
         "sets": [
           "Lanturn-1",
-          "Lanturn-2",
-          "Lanturn-3",
-          "Lanturn-4"
+          "Lanturn-2"
         ]
       }
     ]
@@ -21890,6 +22088,12 @@
     "log": "logs/NZfSPjRaukM/t1122",
     "pokemon": [
       {
+        "species": "Quagsire",
+        "sets": [
+          "Quagsire-2"
+        ]
+      },
+      {
         "species": "Dewgong",
         "sets": [
           "Dewgong-2"
@@ -22077,8 +22281,7 @@
       {
         "species": "Registeel",
         "sets": [
-          "Registeel-2",
-          "Registeel-4"
+          "Registeel-2"
         ]
       },
       {
@@ -23497,6 +23700,12 @@
         ]
       },
       {
+        "species": "Quagsire",
+        "sets": [
+          "Quagsire-4"
+        ]
+      },
+      {
         "species": "Sceptile",
         "sets": [
           "Sceptile-4"
@@ -24455,6 +24664,12 @@
     "log": "logs/0IPq_kOXGvY/t5127",
     "pokemon": [
       {
+        "species": "Quagsire",
+        "sets": [
+          "Quagsire-4"
+        ]
+      },
+      {
         "species": "Feraligatr",
         "sets": [
           "Feraligatr-4"
@@ -24913,6 +25128,12 @@
     "timestamp": "https://www.youtube.com/watch?v=0IPq_kOXGvY&t=7311",
     "log": "logs/0IPq_kOXGvY/t7311",
     "pokemon": [
+      {
+        "species": "Nidoqueen",
+        "sets": [
+          "Nidoqueen-2"
+        ]
+      },
       {
         "species": "Golem",
         "sets": [
@@ -25841,6 +26062,12 @@
     "log": "logs/Noejk0Rm9wk/t1351",
     "pokemon": [
       {
+        "species": "Nidoqueen",
+        "sets": [
+          "Nidoqueen-4"
+        ]
+      },
+      {
         "species": "Floatzel",
         "sets": [
           "Floatzel-4"
@@ -26105,6 +26332,12 @@
     "timestamp": "https://www.youtube.com/watch?v=Noejk0Rm9wk&t=2649",
     "log": "logs/Noejk0Rm9wk/t2649",
     "pokemon": [
+      {
+        "species": "Quagsire",
+        "sets": [
+          "Quagsire-2"
+        ]
+      },
       {
         "species": "Gyarados",
         "sets": [
@@ -26459,6 +26692,12 @@
     "timestamp": "https://www.youtube.com/watch?v=Noejk0Rm9wk&t=4166",
     "log": "logs/Noejk0Rm9wk/t4166",
     "pokemon": [
+      {
+        "species": "Vespiquen",
+        "sets": [
+          "Vespiquen-3"
+        ]
+      },
       {
         "species": "Bastiodon",
         "sets": [
@@ -27013,6 +27252,12 @@
         ]
       },
       {
+        "species": "Qwilfish",
+        "sets": [
+          "Qwilfish-2"
+        ]
+      },
+      {
         "species": "Wormadam",
         "sets": [
           "Wormadam-2"
@@ -27217,6 +27462,12 @@
     "timestamp": "https://www.youtube.com/watch?v=Noejk0Rm9wk&t=6741",
     "log": "logs/Noejk0Rm9wk/t6741",
     "pokemon": [
+      {
+        "species": "Vespiquen",
+        "sets": [
+          "Vespiquen-2"
+        ]
+      },
       {
         "species": "Crobat",
         "sets": [
@@ -28859,10 +29110,7 @@
       {
         "species": "Articuno",
         "sets": [
-          "Articuno-1",
-          "Articuno-2",
-          "Articuno-3",
-          "Articuno-4"
+          "Articuno-1"
         ]
       },
       {
@@ -28945,6 +29193,12 @@
         "species": "Miltank",
         "sets": [
           "Miltank-2"
+        ]
+      },
+      {
+        "species": "Shiftry",
+        "sets": [
+          "Shiftry-2"
         ]
       }
     ]
@@ -29091,6 +29345,12 @@
     "timestamp": "https://www.youtube.com/watch?v=VezzWCWYFgw&t=6000",
     "log": "logs/VezzWCWYFgw/t6000",
     "pokemon": [
+      {
+        "species": "Nidoqueen",
+        "sets": [
+          "Nidoqueen-4"
+        ]
+      },
       {
         "species": "Poliwrath",
         "sets": [
@@ -29638,6 +29898,12 @@
         ]
       },
       {
+        "species": "Charizard",
+        "sets": [
+          "Charizard-4"
+        ]
+      },
+      {
         "species": "Breloom",
         "sets": [
           "Breloom-2"
@@ -29680,6 +29946,12 @@
     "timestamp": "https://www.youtube.com/watch?v=VezzWCWYFgw&t=7903",
     "log": "logs/VezzWCWYFgw/t7903",
     "pokemon": [
+      {
+        "species": "Quagsire",
+        "sets": [
+          "Quagsire-1"
+        ]
+      },
       {
         "species": "Floatzel",
         "sets": [
@@ -30735,9 +31007,7 @@
         "species": "Jolteon",
         "sets": [
           "Jolteon-1",
-          "Jolteon-2",
-          "Jolteon-3",
-          "Jolteon-4"
+          "Jolteon-2"
         ]
       },
       {
@@ -30791,6 +31061,15 @@
         "sets": [
           "Dugtrio-1",
           "Dugtrio-4"
+        ]
+      },
+      {
+        "species": "Nidoqueen",
+        "sets": [
+          "Nidoqueen-1",
+          "Nidoqueen-2",
+          "Nidoqueen-3",
+          "Nidoqueen-4"
         ]
       }
     ]
@@ -30889,6 +31168,12 @@
         "species": "Mismagius",
         "sets": [
           "Mismagius-3"
+        ]
+      },
+      {
+        "species": "Nidoqueen",
+        "sets": [
+          "Nidoqueen-3"
         ]
       },
       {
@@ -32328,6 +32613,12 @@
         ]
       },
       {
+        "species": "Vespiquen",
+        "sets": [
+          "Vespiquen-4"
+        ]
+      },
+      {
         "species": "Ludicolo",
         "sets": [
           "Ludicolo-4"
@@ -32460,6 +32751,12 @@
         "species": "Altaria",
         "sets": [
           "Altaria-4"
+        ]
+      },
+      {
+        "species": "Venusaur",
+        "sets": [
+          "Venusaur-4"
         ]
       }
     ]
@@ -34303,6 +34600,12 @@
     "log": "logs/YBLUcrJA5ys/t2568",
     "pokemon": [
       {
+        "species": "Vespiquen",
+        "sets": [
+          "Vespiquen-3"
+        ]
+      },
+      {
         "species": "Togekiss",
         "sets": [
           "Togekiss-4"
@@ -34731,6 +35034,12 @@
     "log": "logs/YBLUcrJA5ys/t3879",
     "pokemon": [
       {
+        "species": "Quagsire",
+        "sets": [
+          "Quagsire-4"
+        ]
+      },
+      {
         "species": "Forretress",
         "sets": [
           "Forretress-4"
@@ -34896,6 +35205,12 @@
     "timestamp": "https://www.youtube.com/watch?v=YBLUcrJA5ys&t=4339",
     "log": "logs/YBLUcrJA5ys/t4339",
     "pokemon": [
+      {
+        "species": "Quagsire",
+        "sets": [
+          "Quagsire-4"
+        ]
+      },
       {
         "species": "Forretress",
         "sets": [
@@ -35448,6 +35763,12 @@
     "log": "logs/YBLUcrJA5ys/t5921",
     "pokemon": [
       {
+        "species": "Exeggutor",
+        "sets": [
+          "Exeggutor-4"
+        ]
+      },
+      {
         "species": "Vileplume",
         "sets": [
           "Vileplume-2",
@@ -35532,19 +35853,14 @@
       {
         "species": "Poliwrath",
         "sets": [
-          "Poliwrath-1",
-          "Poliwrath-2",
-          "Poliwrath-3",
-          "Poliwrath-4"
+          "Poliwrath-2"
         ]
       },
       {
         "species": "Blaziken",
         "sets": [
           "Blaziken-1",
-          "Blaziken-2",
-          "Blaziken-3",
-          "Blaziken-4"
+          "Blaziken-3"
         ]
       }
     ]
@@ -36656,6 +36972,15 @@
           "Aerodactyl-3",
           "Aerodactyl-4"
         ]
+      },
+      {
+        "species": "Yanmega",
+        "sets": [
+          "Yanmega-1",
+          "Yanmega-2",
+          "Yanmega-3",
+          "Yanmega-4"
+        ]
       }
     ]
   },
@@ -36922,6 +37247,12 @@
         "sets": [
           "Dugtrio-3"
         ]
+      },
+      {
+        "species": "Nidoqueen",
+        "sets": [
+          "Nidoqueen-3"
+        ]
       }
     ]
   },
@@ -37016,6 +37347,12 @@
         "species": "Rapidash",
         "sets": [
           "Rapidash-4"
+        ]
+      },
+      {
+        "species": "Nidoqueen",
+        "sets": [
+          "Nidoqueen-4"
         ]
       },
       {
