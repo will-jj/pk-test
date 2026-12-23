@@ -7,7 +7,6 @@ import {
 import useBaseUrl from '@docusaurus/useBaseUrl';
 
 import setsJson from '@site/src/data/setData.json';
-import battlesJson from '@site/src/data/battleData.json';
 //example data type
 
 //nested data is ok, see accessorKeys in ColumnDef below
@@ -50,13 +49,12 @@ type PokemonSet = {
 };
 
 const sets: PokemonSet[] = setsJson;
-const data: BattleRaw[] = battlesJson;
 
 const pokemonSetMap2 = new Map(
     sets.map((set) => [set.setName, set])
 );
 
-const tableData2: Battle2[] = data.map((battle) => ({
+const resolveSets = (battle: BattleRaw): Battle2 => ({
     ...battle,
     pokemon: battle.pokemon.map((pokemon) => ({
         ...pokemon,
@@ -64,20 +62,11 @@ const tableData2: Battle2[] = data.map((battle) => ({
             .map((setName) => pokemonSetMap2.get(setName))
             .filter((set): set is PokemonSet => set !== undefined),
     })),
-}));
+});
 
-
-const TowerTable = ({ video }: { video?: string | string[] }) => {
+const TowerTable = ({ battleData }: { battleData: BattleRaw[] }) => {
     const logBase = useBaseUrl('/');
-    const tableData = useMemo(
-        () => {
-            if (!video) return tableData2;
-            const ids = Array.isArray(video) ? video : [video];
-            return tableData2.filter((battle) =>
-                ids.some((id) => battle.timestamp.includes(id)));
-        },
-        [video],
-    );
+    const tableData = useMemo(() => battleData.map(resolveSets), [battleData]);
     //should be memoized or stable
     const columns = useMemo<MRT_ColumnDef<Battle2>[]>(
         () => [

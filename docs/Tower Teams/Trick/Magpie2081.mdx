@@ -5,36 +5,7 @@ title: Magpie [2081]
 import YouTubeLogo from '/img/yt_logo_rgb_light.png';
 import TwitchLogo from '/img/twitch_wordmark_extruded_purple.png';
 import TowerTable from '@site/src/components/pokemon';
-
-export const vods = [
-  '_WfDh1YOoWc', // 0-21
-  'VhJWp_HNna4', // 21-91
-  'pSjujcEO-AU', // 91-182
-  'JhP89MwRhmA', // 182-301
-  'fMnDfcWo5RI', // 301-406
-  '5uuo59cidnc', // 406-476
-  'Wj_vbD5jaXo', // 476-567
-  'FPVCjtmD8gg', // 567-644
-  'DrK-Cq76yzM', // 644-749
-  '80_ppz4kTq8', // 749-798
-  'NZfSPjRaukM', // 798-861
-  '0IPq_kOXGvY', // 861-938
-  'Noejk0Rm9wk', // 938-1008
-  'VezzWCWYFgw', // 1008-1092
-  'J-XJbeAZKZs', // 1092-1148
-  'HaJ-1ZaDWcE', // 1148-1225
-  'YBLUcrJA5ys', // 1225-1323
-  '0M3BkbstmVY', // 1323-1358
-  '4819K01bPZA', // 1358-1435
-  'dE-wVV8LaMws', // 1435-1498
-  'LJ2Aq-Iam78s', // 1498-1533
-  'XAPj-KovwLYs', // 1533-1582
-  '3vDWfakUbeMs', // 1582-1624
-  '9f5Jnw_UrQ4s', // 1624-1715
-  'MQCIq847T8gs', // 1715-1792
-  'nOLbbOSzE0ws', // 1792-1911
-  'HFzK0fVyxMs', // 1911-1988
-];
+import battleData from '@site/src/data/battleData.json';
 
 [<img src={YouTubeLogo} width="100" />](https://www.youtube.com/@magpielabs)
 
@@ -46,4 +17,4 @@ export const vods = [
 
 ## Battles
 
-<TowerTable video={vods} />
+<TowerTable battleData={battleData} />
